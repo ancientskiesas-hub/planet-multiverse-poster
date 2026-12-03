@@ -1,0 +1,8 @@
+cover-a.jpg https://bleedingcool.com/wp-content/uploads/2026/11/pva-f79dbcf28296e34c0c54f3e429ae3e2d.jpg
+cover-d.jpg https://bleedingcool.com/wp-content/uploads/2026/11/pva-65bb0bffa13159c875ac5df4f1216b48.jpg
+cover-b.jpg https://bleedingcool.com/wp-content/uploads/2026/11/pva-5ed14d09c4669f1f8b8fce943cd8ca74.jpg
+int-1.jpg https://bleedingcool.com/wp-content/uploads/2026/11/pva-3a27fa1a8eaf89e21e27fcd5a616801d.jpg
+int-2.jpg https://bleedingcool.com/wp-content/uploads/2026/11/pva-804202b90f8003a78db8eb1894527344.jpg
+int-3.jpg https://bleedingcool.com/wp-content/uploads/2026/11/pva-b6a82b68f5b533f9147c6cc4146629e5.jpg
+gp-1.jpg https://graphicpolicy.com/wp-content/uploads/2026/11/IM2026012_Preview-page-001.jpg
+gp-2.jpg https://graphicpolicy.com/wp-content/uploads/2026/11/IM2026012_Preview-page-002-674x1024.jpg
