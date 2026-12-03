@@ -1,0 +1,41 @@
+{
+ "x": {
+  "pill": "MARVEL RIVALS",
+  "headline": "Deadpool Jeff<br>hits <t>Twitch</t>",
+  "sub": "&ldquo;The wildest badge on Twitch&rdquo; for Rivals&rsquo; 2nd anniversary. Dec 4 &ndash; 19.",
+  "panels": [
+   {
+    "img": "promo.jpg"
+   }
+  ],
+  "sub_top": 470
+ },
+ "slides": [
+  {
+   "pill": "MARVEL RIVALS",
+   "headline": "Deadpool Jeff hits <t>Twitch</t>",
+   "sub": "A new chat badge to celebrate 2 years of Marvel Rivals.",
+   "img": "promo.jpg"
+  },
+  {
+   "pill": "THE BADGE",
+   "headline": "Jeff, but make it <t>Deadpool</t>",
+   "size": 72,
+   "sub": "Mask, tongue out, fourth wall: gone. Marvel Rivals calls it &ldquo;the wildest badge on Twitch.&rdquo;",
+   "img": "jeff.jpg"
+  },
+  {
+   "pill": "HOW TO GET IT",
+   "headline": "Sub or <t>gift a sub</t>",
+   "sub": "Subscribe or gift a sub to any Marvel Rivals channel on Twitch, Dec 4 &ndash; Dec 19 (8:00 AM &ndash; 7:59 AM UTC).",
+   "img": "howto.jpg"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Who are you <t>subbing to?</t>",
+   "size": 72,
+   "sub": "Drop your favorite Rivals streamer 👇",
+   "img": "jeff-close.jpg"
+  }
+ ]
+}
