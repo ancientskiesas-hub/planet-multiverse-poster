@@ -1,0 +1,19 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Doom&rsquo;s hood <t>swallows</t> the heroes",
+  "size": 58,
+  "sub": "New China poster. Doomsday opens there Dec 16, two days before the US.",
+  "panels": [{"img": "cgv-poster.jpg"}]
+ },
+ "slides": [
+  {"pill": "NEW POSTER", "headline": "Doom looms over <t>everyone</t>", "size": 72,
+   "sub": "A new Avengers: Doomsday poster from China puts the heroes inside Doctor Doom&rsquo;s hood.", "img": "cgv-poster.jpg"},
+  {"pill": "THE VILLAIN", "headline": "RDJ is <t>Doctor Doom</t>", "size": 72,
+   "sub": "Robert Downey Jr. returns to the MCU as Victor von Doom to take on the Avengers, Fantastic Four and X-Men.", "img": "doom-still.jpg"},
+  {"pill": "THE UPDATE", "headline": "China gets it <t>Dec 16</t>", "size": 72,
+   "sub": "The poster lists a Dec 16 opening in China. The US release is Dec 18.", "img": "poster-crop.jpg"},
+  {"pill": "YOUR TURN", "headline": "Which poster <t>wins</t>?", "size": 72,
+   "sub": "This one or the official US poster? 👇", "img": "us-poster.jpg"}
+ ]
+}
