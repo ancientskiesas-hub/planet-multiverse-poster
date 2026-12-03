@@ -18,7 +18,7 @@ Platform rules: the X card goes on X and Facebook only. The carousel goes on Ins
 
 **Spacing:** the first `post_at` in a batch must be at least 5 minutes after the most recent post that already went out (check `posted.json` / the last run), not just "now".
 
-**Instagram blocks:** if Instagram rejects a publish with "Application request limit reached" / "action is blocked" (code 4, subcode 2207051), `post.py` records `"instagram": "HELD: ..."` in that story's `posted.json` so it isn't retried every 5 minutes; X and Facebook still post. While a hold is active from earlier the same day, pre-write the same HELD line into `posted.json` for newly approved stories. Tell Matthew which carousels are held. To retry later, remove the HELD lines (space retries 5+ minutes apart).
+**Instagram blocks:** if Instagram rejects a publish (e.g. "Application request limit reached" / "action is blocked"), leave it alone: the poster retries every 5 minutes until it goes through. Do NOT hold it (Matthew's call, Dec 3, 2026). Tell Matthew Instagram is failing and is being retried; X and Facebook still post.
 
 **Recording posts:** if a "Post approved stories" run posted but its "Save what was posted" step failed, write `posted.json` yourself from the log IDs right away, or the next 5-minute run will post the story again.
 
