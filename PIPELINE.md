@@ -40,4 +40,4 @@ Runs at about 10:30 AM and 1:30 PM pick the strongest story Matthew approved tha
 
 **Comic pages (Matthew, Dec 3, 2026):** when a slide uses an interior comic page, don't shrink the whole page into the panel. Crop to one panel (or a strip of panels) that fits the slide's image shape so the speech bubbles are readable, upscale the crop 2x, and use `fit: "cover"`. Covers can still use `fit: "contain"`.
 
-**Carousel length (Matthew, Dec 3, 2026):** don't force 4 slides. Use only as many as the story really has: 2 slides (hook + "Your turn") is often best, 3 is fine, 4 only when there's genuinely a backstory and a separate update. No filler slides (e.g. a generic "RDJ is Doctor Doom" slide). render.py takes any number of slides and numbers them 1/N.
+**Carousel length (Matthew, Dec 3, 2026):** don't force 4 slides. Pick whatever fits the story best: 2 slides (hook + "Your turn") is great, 3 is fine, 4 is awesome when the story really has that much. Never stretch it with random or unimportant info just to fill pages. No filler slides (e.g. a generic "RDJ is Doctor Doom" slide). render.py takes any number of slides and numbers them 1/N.

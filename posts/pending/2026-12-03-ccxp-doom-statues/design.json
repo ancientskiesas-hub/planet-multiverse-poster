@@ -4,16 +4,33 @@
   "headline": "Life-size <t>Doctor Doom</t> takes over CCXP",
   "size": 58,
   "sub": "Iron Studios brought Doom, Magneto and Cyclops statues to São Paulo.",
-  "panels": [{"img": "doom-statue.jpg"}]
+  "panels": [
+   {
+    "img": "doom-statue.jpg"
+   }
+  ]
  },
  "slides": [
-  {"pill": "CCXP 2026", "headline": "Doom has <t>arrived</t>", "size": 72,
-   "sub": "A life-size Robert Downey Jr. Doctor Doom statue stands at Iron Studios&rsquo; CCXP booth in Brazil.", "img": "doom-statue.jpg"},
-  {"pill": "THE BOOTH", "headline": "An all-<t>Doomsday</t> booth", "size": 72,
-   "sub": "Iron Studios built its whole booth around the movie, with Thor, Gambit and Nightcrawler key art on the walls.", "img": "booth-art.jpg"},
-  {"pill": "THE UPDATE", "headline": "Magneto and <t>Cyclops</t> too", "size": 72,
-   "sub": "Ian McKellen&rsquo;s Magneto and James Marsden&rsquo;s Cyclops are life-size too. CCXP runs Dec 3–6.", "img": "magneto-statue.jpg"},
-  {"pill": "YOUR TURN", "headline": "Would you <t>buy</t> one?", "size": 72,
-   "sub": "Which Doomsday statue would you put in your room? 👇", "img": "doom-face.jpg"}
+  {
+   "pill": "CCXP 2026",
+   "headline": "Doom has <t>arrived</t>",
+   "size": 72,
+   "sub": "Iron Studios brought a life-size Robert Downey Jr. Doctor Doom to CCXP in São Paulo.",
+   "img": "doom-statue.jpg"
+  },
+  {
+   "pill": "THE BOOTH",
+   "headline": "Magneto and <t>Cyclops</t> too",
+   "size": 72,
+   "sub": "Ian McKellen&rsquo;s Magneto and James Marsden&rsquo;s Cyclops are life-size too, in a booth built entirely around Doomsday.",
+   "img": "magneto-statue.jpg"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Would you <t>buy</t> one?",
+   "size": 72,
+   "sub": "Which Doomsday statue would you put in your room? 👇",
+   "img": "booth-art.jpg"
+  }
  ]
 }
