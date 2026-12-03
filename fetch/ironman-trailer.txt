@@ -1,7 +1,0 @@
-keyart.jpg https://cdn.wccftech.com/wp-content/uploads/2026/12/Marvels-Iron-Man-1-1920x1080.jpg
-gi1.webp https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/02/a36e6c2a/ironman1.jpg.webp
-gi2.webp https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/02/858f11dd/ironman2.jpg.webp
-gi3.webp https://static.gameinformer.com/sites/default/files/styles/teaser_promoted_image_thumbnail/public/2026/12/02/b4d04cd6/marvels-iron-man-motive-screenshot.jpg.webp
-np.png https://noisypixel.net/wp-content/uploads/2026/12/marvels-iron-man.png
-yt.jpg https://i.ytimg.com/vi/qb2ngsLuFd8/maxresdefault.jpg
-toa.jpg https://theotakuauthority.com/wp-content/uploads/2026/12/Marvels-Iron-Man-PV_12-03-26-1024x576-1.jpg
