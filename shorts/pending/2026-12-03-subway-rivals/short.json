@@ -7,47 +7,52 @@
    "right": "panther.jpg",
    "left_pos": "50% 14%",
    "right_pos": "50% 14%",
-   "headline": "Subway x <t>Marvel Rivals</t>",
-   "dur": 3.0,
-   "badge": "×"
+   "badge": "×",
+   "pill": "MARVEL RIVALS",
+   "headline": "Subway just dropped <t>Marvel Rivals</t> skins",
+   "dur": 3.6
   },
   {
    "type": "text",
    "img": "magneto.jpg",
-   "pos": "50% 14%",
-   "headline": "Green-and-gold <t>skins</t>",
-   "dur": 3.0
+   "pill": "THE SKINS",
+   "headline": "Thor, Magneto &amp; <t>Black Panther</t> go green and gold",
+   "dur": 3.8
   },
   {
    "type": "text",
    "img": "keyart.jpg",
-   "pos": "70% 30%",
-   "headline": "Thor, Magneto &amp;<br><t>Black Panther</t>",
-   "dur": 3.0
+   "pos": "72% 30%",
+   "pill": "THE SKINS",
+   "headline": "Sublime Herald, Master &amp; <t>Sovereign</t>",
+   "dur": 3.4
   },
   {
    "type": "text",
    "img": "meal.jpg",
    "pos": "50% 60%",
-   "headline": "Buy a meal,<br>get a <t>code</t>",
-   "dur": 3.0
+   "pill": "HOW TO GET ONE",
+   "headline": "Buy a meal, get a <t>random code</t>",
+   "dur": 3.8
   },
   {
    "type": "text",
    "img": "thor.jpg",
-   "pos": "50% 14%",
-   "headline": "450K codes.<br>Ends <t>Jan 20</t>",
-   "dur": 2.8
+   "pill": "HURRY",
+   "headline": "450K codes, <t>Dec 3 – Jan 20</t>",
+   "dur": 3.4
   },
   {
    "type": "poll",
-   "question": "Worth buying<br>a sub <t>for?</t>",
+   "img": "keyart.jpg",
+   "pos": "72% 30%",
+   "pill": "YOUR TURN",
+   "question": "Worth buying a sub <t>for?</t>",
    "options": [
     "🥪 Yes",
     "😂 Nah"
    ],
-   "img": "keyart.jpg",
-   "dur": 4.0
+   "dur": 4.6
   }
  ],
  "follow_text": "Follow for more Marvel news",
