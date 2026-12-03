@@ -9,7 +9,7 @@ design.json:
         "sub": "Owen Wilson confirms his return.", "panels": [{"img": "a.jpg", "pos": "40% 22%"},
                                                               {"img": "b.jpg", "pos": "50% 40%"}]},
   "slides": [ {"pill": "MCU NEWS", "headline": "Mobius is <t>back</t>", "sub": "...", "img": "a.jpg", "pos": "40% 20%"},
-              ... exactly 4 ... ]
+              ... 2 to 4 slides (don't pad) ... ]
 }
 <t>word</t> = teal highlight. Leaks/rumors: use pill "LEAK" or "RUMOR" on every card.
 "pos" is CSS object-position (x% y%) to keep faces in frame. Use a different image per slide.
