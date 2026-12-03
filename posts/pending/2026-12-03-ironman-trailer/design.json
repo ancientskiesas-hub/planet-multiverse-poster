@@ -1,0 +1,43 @@
+{
+ "x": {
+  "pill": "MARVEL GAMES",
+  "headline": "Marvel's Iron Man<br>finally has a<br><t>trailer</t>",
+  "sub": "EA Motive's game is set for 2027 on PS5, Xbox Series X|S and PC.",
+  "panels": [
+   {"img": "keyart.jpg", "fit": "contain"}
+  ]
+ },
+ "slides": [
+  {
+   "pill": "MARVEL GAMES",
+   "headline": "Iron Man is <t>back</t>",
+   "sub": "Marvel's Iron Man just got its first full trailer, and a 2027 release window.",
+   "img": "helmet.jpg",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "THE BACKSTORY",
+   "headline": "Four years in the <t>making</t>",
+   "size": 70,
+   "sub": "First announced in 2022 as a single-player, third-person action game from EA's Motive Studio.",
+   "img": "combat.jpg",
+   "fit": "cover",
+   "pos": "50% 40%"
+  },
+  {
+   "pill": "THE UPDATE",
+   "headline": "2027. <t>Chicago.</t>",
+   "sub": "Flight, melee and ranged combat, armor upgrades. Gameplay showcase Jan 20 on YouTube and Disney+.",
+   "img": "chicago.jpg",
+   "fit": "cover",
+   "pos": "40% 40%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Day one <t>buy</t>?",
+   "size": 70,
+   "sub": "Are you picking this up in 2027? 👇",
+   "img": "armorlab.jpg"
+  }
+ ]
+}
