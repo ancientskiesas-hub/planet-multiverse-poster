@@ -35,3 +35,5 @@ Runs at about 10:30 AM and 1:30 PM pick the strongest story Matthew approved tha
 4. YouTube: until Google approves the app's API audit, uploads land as **private**. Tell Matthew to switch each one to Public in YouTube Studio. If the YouTube token fails, he reruns **Connect YouTube** (the Google app is in Testing, so the login lasts 7 days).
 
 **Music:** every Short uses the approved Planet Multiverse news bed (`assets/music/pm_news_bed.py`: 100 BPM electric piano, original, no copyright claims) at about -25 dB under the pops. To remix only the sound without re-rendering the picture: `AUDIO_ONLY=1 python3 make_short.py <folder>`.
+
+**Photos must fit (Matthew, Dec 3, 2026):** the X/Facebook card uses ONE panel with the main image shown whole on a blurred fill. Don't add a second "random" crop panel. In render.py, panels default to `fit: contain` (whole image plus blur fill). Use `fit: "cover"` with `pos` only when an image already fills the panel shape and nothing important gets cut off.

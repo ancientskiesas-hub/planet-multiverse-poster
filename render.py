@@ -66,7 +66,7 @@ FOOT = lambda l: f'<div class="foot" style="left:{l}px"><i></i><span>@PlntMultiv
 
 def panel(style, p):
     src = img(p["img"])
-    if p.get("fit") == "contain":  # blur-fill: whole image visible, sides filled with blurred copy
+    if p.get("fit", "contain") == "contain":  # default: whole image visible on a blurred fill (Matthew: "always do that so the photo fits")
         inner = f'<img class="bg" src="{src}"><img class="fit" src="{src}">'
     else:
         inner = f'<img src="{src}" style="object-position:{p.get("pos", "50% 30%")}">'
