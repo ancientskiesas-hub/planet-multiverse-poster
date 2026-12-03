@@ -1,0 +1,7 @@
+cnn-rdj.png https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/CCXP-26-1.png
+ome-rdj.jpg https://cdn.ome.lt/Va2o2-K-7SkHYQRBNTgWfOwpP1M=/1200x630/smart/filters:format(webp)/extras/conteudos/5e9985c8b280edb1e3c80b96e5aaee65_Zpd42MS.webp
+ome-footage.jpg https://cdn.ome.lt/GiP-CKADGqNDsocvKeNo84KZ8gs=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-03_195102713.png
+ome-footage-raw.png https://cdn.ome.lt/extras/conteudos/imagem_2026-12-03_195102713.png
+ome-panel.jpg https://cdn.ome.lt/elyAw7e3vtfET5-sQh7IoW_fHws=/1200x630/smart/filters:format(webp)/extras/conteudos/12b98fbaa69de54799fda1b03d462324.webp
+scoop-still.jpg https://thedisneyscoop.com/wp-content/uploads/2026/12/avengers-doomsday-wakanda-fantastic-four-still.jpg
+cnn-rdj-doom.jpg https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/07/Robert-Downey-Jr.-Doutor-Destino.jpg
