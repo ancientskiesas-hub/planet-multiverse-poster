@@ -30,7 +30,8 @@ Leave out a platform's fields to skip that platform.
 | `FB_PAGE_TOKEN` | Long-lived Page access token from the Meta developer app |
 | `FB_PAGE_ID` | Planet Multiverse Facebook Page ID |
 | `IG_USER_ID` | Instagram professional account ID linked to that Page |
-| `X_API_KEY`, `X_API_SECRET` | X developer app → Keys and tokens → Consumer keys |
-| `X_ACCESS_TOKEN`, `X_ACCESS_SECRET` | X developer app → Access token and secret (Read and Write) for @PlntMultiverse |
+| `X_CLIENT_ID`, `X_CLIENT_SECRET` | X app → Keys and tokens → OAuth 2.0 Client ID and Client Secret |
+| `X_REFRESH_TOKEN` | X app → Keys and tokens → generated user token's Refresh Token (scopes: tweet.read, tweet.write, users.read, media.write, offline.access). The action replaces it automatically after every run. |
+| `GH_PAT` | GitHub fine-grained token for this repo only, with **Secrets: Read and write** — lets the action save the new X refresh token |
 
 Keys go only into these secrets — never into a file in this repo, since the repo is public.

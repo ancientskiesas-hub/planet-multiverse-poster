@@ -18,11 +18,11 @@ Any platform whose fields are missing is skipped.
 import json
 import os
 import pathlib
+import subprocess
 import sys
 import time
 
 import requests
-from requests_oauthlib import OAuth1
 
 GRAPH = "https://graph.facebook.com/v21.0"
 REPO = os.environ["GITHUB_REPOSITORY"]          # e.g. matty/planet-multiverse-poster
@@ -90,10 +90,45 @@ def post_instagram(folder, spec):
     return p["id"]
 
 
-# ---------- X ----------
+# ---------- X (OAuth 2.0 user token, refreshed each run) ----------
+# X apps made after Dec 1, 2026 can't use OAuth 1.0a. OAuth 2.0 access tokens
+# last ~2 hours and each refresh token works only once, so every run swaps the
+# refresh token for a fresh pair and immediately saves the new refresh token
+# back into the repo's X_REFRESH_TOKEN secret (needs GH_PAT).
+_x_token = None
+
+
+def x_access_token():
+    global _x_token
+    if _x_token:
+        return _x_token
+    r = check(requests.post(
+        "https://api.x.com/2/oauth2/token",
+        auth=(os.environ["X_CLIENT_ID"], os.environ["X_CLIENT_SECRET"]),
+        data={"grant_type": "refresh_token",
+              "refresh_token": os.environ["X_REFRESH_TOKEN"],
+              "client_id": os.environ["X_CLIENT_ID"]},
+        timeout=60), "X token refresh")
+    new_refresh = r.get("refresh_token")
+    if new_refresh:
+        print(f"::add-mask::{new_refresh}")
+        subprocess.run(["gh", "secret", "set", "X_REFRESH_TOKEN", "--repo", REPO],
+                       input=new_refresh, text=True, check=True,
+                       env={**os.environ, "GH_TOKEN": os.environ["GH_PAT"]})
+        os.environ["X_REFRESH_TOKEN"] = new_refresh
+    _x_token = r["access_token"]
+    print(f"::add-mask::{_x_token}")
+    return _x_token
+
+
+class Bearer(requests.auth.AuthBase):
+    def __call__(self, req):
+        req.headers["Authorization"] = f"Bearer {x_access_token()}"
+        return req
+
+
 def post_x(folder, spec):
-    auth = OAuth1(os.environ["X_API_KEY"], os.environ["X_API_SECRET"],
-                  os.environ["X_ACCESS_TOKEN"], os.environ["X_ACCESS_SECRET"])
+    auth = Bearer()
     body = {"text": spec["x_text"]}
     if spec.get("x_image"):
         with open(folder / spec["x_image"], "rb") as f:
