@@ -8,7 +8,7 @@ short.json:
 {
   "pill": "MCU NEWS",                       # or "LEAK" / "RUMOR"
   "beats": [
-    {"type": "opener", "left": "a.jpg", "right": "b.jpg", "headline": "Mobius vs <t>Doom?</t>", "dur": 3.0},
+    {"type": "opener", "left": "a.jpg", "right": "b.jpg", "badge": "VS", "headline": "Mobius vs <t>Doom?</t>", "dur": 3.0},   # badge: "VS", "×", "NEW"...
     {"type": "text", "img": "a.jpg", "pos": "50% 30%", "headline": "Owen Wilson <t>confirmed</t> it", "dur": 3.2},
     {"type": "text", "img": "b.jpg", "headline": "...", "dur": 3.2, "keep_text": true},   # keep_text = same line stays, image crossfades
     {"type": "poll", "question": "Hype or <t>pass?</t>", "options": ["🔥 Hype", "😴 Pass"], "img": "c.jpg", "dur": 4.0}
@@ -130,7 +130,7 @@ window.render = function(t) {{
     el.style.zIndex = i === cur ? 2 : 1;
   }});
   const vs = document.getElementById('vs');
-  if (b.type === 'opener' && b.left && b.right) {{ const k = ease((lt - 0.3) / 0.35);
+  if (b.type === 'opener' && b.left && b.right) {{ vs.textContent = b.badge || 'VS'; const k = ease((lt - 0.3) / 0.35);
     vs.style.opacity = k; vs.style.transform = `scale(${{0.4 + 0.6*k}}) rotate(${{(1-k)*-90}}deg)`; }} else vs.style.opacity = 0;
   const head = document.getElementById('head'), poll = document.getElementById('poll');
   if (b.type === 'poll') {{
