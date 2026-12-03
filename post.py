@@ -64,6 +64,21 @@ def wait_ready(container_id, token, tries=20, pause=8):
     raise RuntimeError("Instagram media took too long to process")
 
 
+def ig_already_posted(spec, token, ig):
+    """Return the media id if a post with this caption is already on the account (last ~25 posts)."""
+    key = (spec.get("ig_caption") or "").strip()[:80]
+    if not key:
+        return None
+    r = requests.get(f"{GRAPH}/{ig}/media", params={"fields": "id,caption", "limit": 25,
+                                                   "access_token": token}, timeout=60)
+    if not r.ok:
+        raise RuntimeError(f"IG duplicate check failed: {r.status_code} {r.text[:300]}")
+    for m in r.json().get("data", []):
+        if (m.get("caption") or "").strip()[:80] == key:
+            return m["id"]
+    return None
+
+
 def post_instagram(folder, spec):
     """Upload once, then on later retries only re-try the final publish.
 
@@ -71,6 +86,13 @@ def post_instagram(folder, spec):
     24 hours), so a retry after a block costs 1-2 API calls instead of ~20-40.
     """
     token, ig = os.environ["FB_PAGE_TOKEN"], os.environ["IG_USER_ID"]
+    # Instagram sometimes answers a publish with an error ("action is blocked") but
+    # publishes anyway, so always check the account first: never post the same caption twice.
+    existing = ig_already_posted(spec, token, ig)
+    if existing:
+        print(f"{folder.name}: already on Instagram ({existing}), not posting again")
+        (folder / "ig_container.json").unlink(missing_ok=True)
+        return existing
     saved = folder / "ig_container.json"
     creation = None
     if saved.exists():
@@ -104,6 +126,12 @@ def post_instagram(folder, spec):
         p = check(requests.post(f"{GRAPH}/{ig}/media_publish", data={
             "creation_id": creation, "access_token": token}, timeout=60), "IG publish")
     except RuntimeError as e:
+        time.sleep(20)  # the error can be a false alarm: see if it went up anyway
+        existing = ig_already_posted(spec, token, ig)
+        if existing:
+            print(f"{folder.name}: Instagram reported an error but the post is live ({existing})")
+            saved.unlink(missing_ok=True)
+            return existing
         if "EXPIRED" in str(e) or "does not exist" in str(e):
             saved.unlink(missing_ok=True)  # container gone: next try re-uploads
         raise

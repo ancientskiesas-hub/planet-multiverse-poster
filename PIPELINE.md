@@ -22,3 +22,5 @@ Platform rules: the X card goes on X and Facebook only. The carousel goes on Ins
 
 **Recording posts:** if a "Post approved stories" run posted but its "Save what was posted" step failed, write `posted.json` yourself from the log IDs right away, or the next 5-minute run will post the story again.
 
+
+**Instagram false errors (found Dec 3, 2026):** Instagram can answer a publish with "action is blocked" / "Application request limit reached" yet still publish the post. Retries then made duplicates (the BP3 rumor went up twice). post.py now checks the account for the same caption before every Instagram attempt and after any error, so a story can never go up twice. Check the "Instagram check" action if in doubt.
