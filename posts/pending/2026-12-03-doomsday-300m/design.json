@@ -1,0 +1,25 @@
+{
+ "x": {
+  "pill": "BOX OFFICE",
+  "headline": "Doomsday now tracking <t>$300M+</t>",
+  "size": 62,
+  "sub": "Deadline's sources now see a $300M+ domestic opening, up from $270M last week.",
+  "panels": [{"img": "cyclops-blast.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "BOX OFFICE",
+   "headline": "Now tracking <t>$300M+</t>",
+   "size": 72,
+   "sub": "Deadline's sources now project a $300M+ US opening weekend for Avengers: Doomsday, up from $270M a week ago.",
+   "img": "cyclops-blast.jpg"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Can it beat <t>$360M</t>?",
+   "size": 72,
+   "sub": "Brand New Day holds the record at $360.1M. Will Doom top it on Dec 18? 👇",
+   "img": "doom-teaser.jpg"
+  }
+ ]
+}

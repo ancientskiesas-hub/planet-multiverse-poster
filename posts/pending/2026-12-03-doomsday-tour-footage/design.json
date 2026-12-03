@@ -1,0 +1,26 @@
+{
+ "x": {
+  "pill": "RUMOR",
+  "headline": "Nightcrawler vs. <t>Mister Fantastic</t>?",
+  "size": 56,
+  "sub_top": 600,
+  "sub": "Doomsday's global tour reportedly shows 16 minutes of footage, including a Reed vs. Nightcrawler fight.",
+  "panels": [{"img": "reed-nightcrawler.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "RUMOR",
+   "headline": "Reed vs. <t>Nightcrawler</t>",
+   "size": 72,
+   "sub": "Doomsday's global tour reportedly shows 16 minutes of footage, including a fight between Pedro Pascal's Reed and Alan Cumming's Nightcrawler.",
+   "img": "reed-nightcrawler.jpg"
+  },
+  {
+   "pill": "RUMOR · YOUR TURN",
+   "headline": "Who <t>wins</t> this fight?",
+   "size": 72,
+   "sub": "Not confirmed by Marvel. The tour kicked off today at CCXP in Brazil. Reed or Kurt? 👇",
+   "img": "ccxp26.jpg"
+  }
+ ]
+}
