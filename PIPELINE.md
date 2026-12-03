@@ -12,13 +12,13 @@ Each hourly run (7:30 AM–9:30 PM Central) does this:
    - Facts must match the source. Never invent quotes, dates or casting.
 3. **Add** each offered story to `posts/covered.json` as `{"slug", "title", "source_url", "status": "offered", "date"}`, then push.
 4. **Notify Matthew** with the cards for each story and the captions, numbered. Ask which ones to post.
-5. **When he approves:** move each chosen folder from `posts/pending/` to `posts/approved/`. Give the first `post_at` = now, and each one after it +5 minutes (ISO UTC, e.g. `2026-12-03T15:05:00Z`). Push, then mark them `"status": "approved"` in covered.json. The **Post approved stories** action posts each one on time, to X + Facebook (the card) and Instagram (the carousel). Check the action's log and report what posted. Stories he passes on: delete the pending folder and mark them `"status": "skipped"`.
+5. **When he approves:** move each chosen folder from `posts/pending/` to `posts/approved/`. Give the first `post_at` = now, and each one after it +5 minutes (ISO UTC, e.g. `2026-12-03T15:05:00Z`). Push (the run that push starts stays open and posts each story at its `post_at`, up to 75 minutes ahead), then mark them `"status": "approved"` in covered.json. The **Post approved stories** action posts each one on time, to X + Facebook (the card) and Instagram (the carousel). Check the action's log and report what posted. Stories he passes on: delete the pending folder and mark them `"status": "skipped"`.
 
 Platform rules: the X card goes on X and Facebook only. The carousel goes on Instagram only and never includes the X card.
 
 **Spacing:** the first `post_at` in a batch must be at least 5 minutes after the most recent post that already went out (check `posted.json` / the last run), not just "now".
 
-**Instagram blocks:** if Instagram rejects a publish (e.g. "Application request limit reached" / "action is blocked"), leave it alone: the poster retries every 5 minutes until it goes through. Do NOT hold it (Matthew's call, Dec 3, 2026). Tell Matthew Instagram is failing and is being retried; X and Facebook still post.
+**Instagram blocks:** if Instagram rejects a publish (e.g. "Application request limit reached" / "action is blocked", code 4 / 2207051), leave it alone, don't hold it (Matthew's call, Dec 3, 2026). The carousel is uploaded once (`ig_container.json`, kept 24h), and every later posting run just retries the final publish (1–2 API calls). GitHub's 5-minute timer hasn't been firing reliably, so to retry now, dispatch **Post approved stories** (REST: `gh api -X POST repos/ancientskiesas-hub/planet-multiverse-poster/actions/workflows/post.yml/dispatches -f ref=main`), at most about once an hour while blocked. Tell Matthew Instagram is failing and being retried; X and Facebook still post.
 
 **Recording posts:** if a "Post approved stories" run posted but its "Save what was posted" step failed, write `posted.json` yourself from the log IDs right away, or the next 5-minute run will post the story again.
 

@@ -174,7 +174,12 @@ PLATFORMS = [
 
 def main():
     failures = 0
-    for folder in sorted(p for p in ROOT.glob("*") if p.is_dir()):
+    def _when(p):
+        try:
+            return json.loads((p / "post.json").read_text()).get("post_at") or ""
+        except Exception:
+            return ""
+    for folder in sorted((p for p in ROOT.glob("*") if p.is_dir()), key=lambda p: (_when(p), p.name)):
         spec_file = folder / "post.json"
         if not spec_file.exists():
             continue
@@ -185,9 +190,15 @@ def main():
         if spec.get("post_at"):
             from datetime import datetime, timezone
             when = datetime.fromisoformat(spec["post_at"].replace("Z", "+00:00"))
-            if datetime.now(timezone.utc) < when:
-                print(f"{folder.name}: scheduled for {spec['post_at']}, waiting")
+            wait = (when - datetime.now(timezone.utc)).total_seconds()
+            if wait > 0 and all(spec.get(k) is None or n in done for n, k, _ in PLATFORMS):
                 continue
+            if wait > 75 * 60:
+                print(f"{folder.name}: scheduled for {spec['post_at']}, too far ahead; a later run will post it")
+                continue
+            if wait > 0:  # this run stays open and posts it right on time
+                print(f"{folder.name}: waiting {int(wait)}s until {spec['post_at']}")
+                time.sleep(wait)
         for name, key, fn in PLATFORMS:
             if not spec.get(key) or name in done:
                 continue
@@ -198,7 +209,27 @@ def main():
                 failures += 1
                 print(f"{folder.name}: {name} FAILED - {e}", file=sys.stderr)
         done_file.write_text(json.dumps(done, indent=2))
+        save_progress(folder.name)
     sys.exit(1 if failures else 0)
+
+
+def save_progress(label):
+    """Commit posted.json right after each story, so a cancelled or later run never re-posts it."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    sh = lambda *a: subprocess.run(list(a), capture_output=True, text=True)
+    sh("git", "config", "user.name", "pm-poster")
+    sh("git", "config", "user.email", "pm-poster@users.noreply.github.com")
+    sh("git", "add", "-A", "posts/approved")
+    if sh("git", "diff", "--cached", "--quiet").returncode == 0:
+        return
+    sh("git", "commit", "-m", f"Mark posted: {label}")
+    for _ in range(6):
+        sh("git", "pull", "--rebase", "-q", "origin", "main")
+        if sh("git", "push", "-q", "origin", "HEAD:main").returncode == 0:
+            return
+        time.sleep(5)
+    print(f"WARNING: couldn't save posted.json for {label}", file=sys.stderr)
 
 
 if __name__ == "__main__":
