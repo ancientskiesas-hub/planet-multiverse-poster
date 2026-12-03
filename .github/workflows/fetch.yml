@@ -1,0 +1,44 @@
+# Downloads news images for Planet Multiverse posts.
+# Push a file fetch/<name>.txt with one "filename url" pair per line;
+# the images land in incoming/<name>/ and the request file is removed.
+name: Fetch images
+
+on:
+  push:
+    branches: [main]
+    paths: ["fetch/*.txt"]
+  workflow_dispatch:
+
+concurrency:
+  group: poster
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        run: |
+          shopt -s nullglob
+          for req in fetch/*.txt; do
+            name=$(basename "$req" .txt)
+            mkdir -p "incoming/$name"
+            while read -r fname url; do
+              [ -z "$fname" ] && continue
+              case "$fname" in */*|..*) echo "skip bad name $fname"; continue;; esac
+              curl -sSL -m 60 --max-filesize 20000000 -A "Mozilla/5.0" \
+                -o "incoming/$name/$fname" "$url" \
+                && echo "got $fname" || echo "FAILED $fname"
+            done < "$req"
+            git rm -q "$req"
+          done
+      - name: Commit
+        run: |
+          git config user.name "pm-poster"
+          git config user.email "pm-poster@users.noreply.github.com"
+          git add -A incoming fetch
+          git diff --cached --quiet || (git commit -m "Fetch images" && git push)
