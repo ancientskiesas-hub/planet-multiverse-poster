@@ -1,0 +1,26 @@
+{
+ "x": {
+  "pill": "MARVEL STUDIOS",
+  "headline": "Marvel names two new <t>film co-heads</t>",
+  "size": 56,
+  "sub": "Stephen Broussard (X-Men, Ghost Rider) and Jonathan Schwartz (Doomsday, Secret Wars) are now co-heads of feature film at Marvel Studios.",
+  "panels": [{"img": "xmansion-1.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "MARVEL STUDIOS",
+   "headline": "New <t>co-heads</t> of Marvel film",
+   "size": 70,
+   "sub": "Stephen Broussard (X-Men, Ghost Rider) and Jonathan Schwartz (Doomsday, Secret Wars) are now co-heads of feature film. Feige calls them his \"trusted creative partners.\"",
+   "img": "xmansion-2.jpg"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Ready for the <t>Mutant Era</t>?",
+   "size": 68,
+   "sub": "The X-Men producer now helps run Marvel's movies as the MCU heads toward the mutant era after Secret Wars. Excited or nervous? 👇",
+   "img": "marvel-lead.jpg",
+   "pos": "50% 25%"
+  }
+ ]
+}
