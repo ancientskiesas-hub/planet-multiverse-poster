@@ -1,0 +1,37 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "RDJ <t>surprises</t> Brazil at CCXP",
+  "size": 56,
+  "sub": "Robert Downey Jr. showed up unannounced at the Doomsday panel in São Paulo, where Marvel screened new footage of the Avengers and X-Men vs. Doom.",
+  "panels": [{"img": "rdj-stage.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "CCXP26",
+   "headline": "Surprise! <t>RDJ</t> in São Paulo",
+   "size": 70,
+   "sub": "Robert Downey Jr. crashed the Avengers: Doomsday panel, joining Pedro Pascal, Anthony Mackie, Letitia Wright, Simu Liu and Rebecca Romijn on the Thunder Stage.",
+   "img": "rdj-left.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "NEW FOOTAGE",
+   "headline": "Avengers + X-Men <t>vs. Doom</t>",
+   "size": 66,
+   "sub": "Fans saw an extended battle: Thor fights for Loki, Reed confronts Victor, Xavier tries to get in Doom's head, and Cyclops drops his visor to wipe out the Sentinels.",
+   "img": "cyclops.jpg",
+   "fit": "cover",
+   "pos": "55% 35%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "<t>15 days</t> to go",
+   "size": 76,
+   "sub": "Avengers: Doomsday hits theaters December 18. Which hero do you want to see take on Doom first? 👇",
+   "img": "doom.jpg",
+   "pos": "50% 20%"
+  }
+ ]
+}

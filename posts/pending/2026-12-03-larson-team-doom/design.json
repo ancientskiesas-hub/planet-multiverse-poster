@@ -1,0 +1,27 @@
+{
+ "x": {
+  "pill": "RUMOR",
+  "headline": "Brie Larson on <t>\"Team Doom\"</t>?",
+  "size": 56,
+  "sub": "A now-deleted Instagram Story from Brie Larson reportedly said \"Team Doom\" with #AvengersDoomsday. Marvel hasn't confirmed Captain Marvel is in the film.",
+  "panels": [{"img": "larson.png"}]
+ },
+ "slides": [
+  {
+   "pill": "RUMOR",
+   "headline": "Brie's <t>deleted</t> post",
+   "size": 72,
+   "sub": "Brie Larson reportedly posted, then deleted, an Instagram Story reading \"Team Doom\" with green and purple circles and #AvengersDoomsday.",
+   "img": "larson.png",
+   "fit": "cover",
+   "pos": "58% 30%"
+  },
+  {
+   "pill": "RUMOR · YOUR TURN",
+   "headline": "Is <t>Captain Marvel</t> back?",
+   "size": 70,
+   "sub": "Not confirmed by Marvel. The new Brand New Day scene has Strange naming Captain Marvel as one of Doom's targets. Hint or nothing? 👇",
+   "img": "doom-back.jpg"
+  }
+ ]
+}
