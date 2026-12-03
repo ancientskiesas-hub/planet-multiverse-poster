@@ -116,6 +116,7 @@ def x_access_token():
                        input=new_refresh, text=True, check=True,
                        env={**os.environ, "GH_TOKEN": os.environ["GH_PAT"]})
         os.environ["X_REFRESH_TOKEN"] = new_refresh
+    print(f"X token scopes: {r.get('scope')}")
     _x_token = r["access_token"]
     print(f"::add-mask::{_x_token}")
     return _x_token
