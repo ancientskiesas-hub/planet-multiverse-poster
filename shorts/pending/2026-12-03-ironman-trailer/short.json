@@ -1,0 +1,16 @@
+{
+ "pill": "MARVEL GAMES",
+ "beats": [
+  {"type": "opener", "left": "helmet.jpg", "right": "chicago.jpg", "left_pos": "50% 30%", "right_pos": "45% 40%", "badge": "NEW", "pill": "MARVEL GAMES", "headline": "Marvel's Iron Man finally has a <t>trailer</t>", "dur": 3.6},
+  {"type": "text", "img": "keyart.jpg", "fit": "contain", "pill": "FIRST LOOK", "headline": "EA Motive's game is coming in <t>2027</t>", "dur": 3.6},
+  {"type": "text", "img": "chicago.jpg", "fit": "cover", "pos": "40% 40%", "pill": "THE SETTING", "headline": "Tony Stark takes to the skies over <t>Chicago</t>", "dur": 3.6},
+  {"type": "text", "img": "combat.jpg", "fit": "cover", "pos": "50% 40%", "pill": "THE GAMEPLAY", "headline": "Flight, melee, ranged and <t>armor upgrades</t>", "dur": 3.6},
+  {"type": "text", "img": "armorlab.jpg", "pill": "WHAT'S NEXT", "headline": "Gameplay showcase <t>Jan 20</t> on YouTube &amp; Disney+", "dur": 3.8},
+  {"type": "poll", "img": "helmet.jpg", "pos": "50% 30%", "pill": "YOUR TURN", "question": "Day one <t>buy?</t>", "options": ["🔥 Day one", "🤔 Wait and see"], "dur": 4.6}
+ ],
+ "follow_text": "Follow for more Marvel news",
+ "yt_title": "Marvel's Iron Man Finally Has a Trailer 🔥",
+ "yt_description": "Marvel's Iron Man is finally real. EA's Motive Studio just dropped the first full reveal trailer for its single-player, third-person Iron Man game, four years after it was first announced, and it's coming in 2027 to PS5, Xbox Series X|S and PC.\n\nThe trailer shows Tony Stark suiting up and flying over Chicago, the game's setting, with melee, ranged and air-to-ground combat, gadgets and armor customization in his lab. Motive says it's an all-original story centered on Stark's early career. A full Marvel's Iron Man Direct gameplay showcase is set for January 20, 2027, on YouTube and Disney+.\n\nDay one buy or wait and see? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Game Informer\n\n#shorts #IronMan #MarvelsIronMan #Marvel #TonyStark #MarvelGames #EA #PS5",
+ "yt_tags": ["Marvel's Iron Man", "Iron Man game", "Iron Man trailer", "EA Motive", "Marvel", "Tony Stark", "Marvel Games", "PS5", "Xbox"],
+ "reel_caption": "Marvel's Iron Man finally has a trailer 🔥 EA Motive's single-player game is coming in 2027 to PS5, Xbox Series X|S and PC, set in Chicago, with flight, combat and armor upgrades. Gameplay showcase Jan 20 on YouTube and Disney+.\n\nDay one buy or wait and see? 👇\n\nSource: Game Informer\n\n#Marvel #IronMan #MarvelsIronMan #TonyStark #MarvelGames #Gaming"
+}
