@@ -1,0 +1,19 @@
+{
+ "x": {
+  "pill": "MARVEL COMICS",
+  "headline": "Tony Stark is <t>behind bars</t>",
+  "size": 62,
+  "sub": "Iron Man #12 locks him in the Vault, Marvel&rsquo;s super-prison.",
+  "panels": [{"img": "cover-a.jpg", "fit": "contain"}]
+ },
+ "slides": [
+  {"pill": "MARVEL COMICS", "headline": "The <t>Incarcerated</t> Iron Man", "size": 72,
+   "sub": "Iron Man #12 (out now) puts Tony Stark in a prison jumpsuit.", "img": "cover-a.jpg", "fit": "contain"},
+  {"pill": "HOW IT STARTS", "headline": "Arrested. <t>Guilty.</t>", "size": 72,
+   "sub": "The opening page runs through his arrest in nine panels. Why he's there isn't explained yet.", "img": "arrest-page.jpg", "fit": "contain"},
+  {"pill": "THE UPDATE", "headline": "Moonstone <t>runs the Vault</t>", "size": 72,
+   "sub": "Kept from tech, Tony steps into a fight between Blizzard and Dreadknight, and the Guardsmen nearly beat him half to death.", "img": "int-3.jpg", "fit": "contain"},
+  {"pill": "YOUR TURN", "headline": "How does Tony <t>get out</t>?", "size": 72,
+   "sub": "Part 1 of 4 from Joshua Williamson &amp; Carmen Carnero. Your theory? 👇", "img": "cover-b.jpg", "fit": "contain"}
+ ]
+}

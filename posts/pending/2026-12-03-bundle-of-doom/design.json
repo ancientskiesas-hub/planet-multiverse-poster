@@ -1,0 +1,19 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "The <t>Bundle of Doom</t>: ₹10,000 for one seat",
+  "size": 58,
+  "sub": "PVR Cinemas&rsquo; ~$107 Doomsday package has fans split.",
+  "panels": [{"img": "doom-still.png"}]
+ },
+ "slides": [
+  {"pill": "AVENGERS: DOOMSDAY", "headline": "A <t>$107</t> movie ticket", "size": 72,
+   "sub": "PVR Cinemas in India is selling a &ldquo;Bundle of Doom&rdquo; for about ₹10,000.", "img": "doom-still.png"},
+  {"pill": "WHAT YOU GET", "headline": "Ticket + <t>Doom gear</t>", "size": 72,
+   "sub": "A Doom mask, green jacket, Avengers cap, Doom &amp; Avengers pin set and a Doomsday keychain.", "img": "doom-teaser.jpg"},
+  {"pill": "THE CATCH", "headline": "Only <t>2 seats</t> a day", "size": 72,
+   "sub": "Select PVR theaters in Mumbai, Pune, Kolkata &amp; Ahmedabad, Dec 17&ndash;20. Bookings open Dec 4.", "img": "doom-mask-poster.jpg", "fit": "contain"},
+  {"pill": "YOUR TURN", "headline": "Worth it or <t>robbery</t>?", "size": 72,
+   "sub": "Would you pay $107 to see Doomsday? 👇", "img": "team-poster.jpg"}
+ ]
+}
