@@ -160,6 +160,13 @@ def main():
         done_file = folder / "posted.json"
         done = json.loads(done_file.read_text()) if done_file.exists() else {}
         spec = json.loads(spec_file.read_text())
+        # Optional "post_at": ISO UTC time — wait until then (lets approved posts go out spaced apart)
+        if spec.get("post_at"):
+            from datetime import datetime, timezone
+            when = datetime.fromisoformat(spec["post_at"].replace("Z", "+00:00"))
+            if datetime.now(timezone.utc) < when:
+                print(f"{folder.name}: scheduled for {spec['post_at']}, waiting")
+                continue
         for name, key, fn in PLATFORMS:
             if not spec.get(key) or name in done:
                 continue

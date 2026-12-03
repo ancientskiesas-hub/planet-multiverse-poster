@@ -7,6 +7,8 @@ on:
   push:
     branches: [main]
     paths: ["posts/approved/**/post.json"]
+  schedule:
+    - cron: "*/5 * * * *"   # picks up posts whose post_at time has arrived
   workflow_dispatch:
 
 concurrency:
