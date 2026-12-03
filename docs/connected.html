@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connected – Planet Multiverse Poster</title>
+<style>
+  body{margin:0;min-height:100vh;background:linear-gradient(160deg,#16357a,#0f4f6c 45%,#0c6468);color:#eef6f8;
+       font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  main{max-width:640px;margin:0 auto;padding:40px 16px}
+  h1{font-size:1.6rem;margin:0 0 12px}
+  textarea{width:100%;box-sizing:border-box;height:120px;border-radius:12px;border:2px solid #2ee0c4;
+           background:#06202f;color:#eef6f8;padding:12px;font:14px/1.4 ui-monospace,monospace}
+  button{margin-top:12px;background:#2ee0c4;color:#062320;border:0;border-radius:999px;padding:14px 22px;
+         font:700 17px system-ui,sans-serif;width:100%}
+  ol{padding-left:20px} a{color:#2ee0c4}
+  .err{background:#5a1a1a;padding:12px;border-radius:12px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Almost done</h1>
+  <div id="ok">
+    <ol>
+      <li>Tap <b>Copy</b> below.</li>
+      <li>Go back to the <b>Connect</b> issue in your GitHub repo, paste it as a comment, and post it.</li>
+    </ol>
+    <textarea id="u" readonly></textarea>
+    <button id="c">Copy</button>
+  </div>
+  <p id="bad" class="err" hidden>No sign-in code found on this page. Start again from the link in the Connect issue.</p>
+</main>
+<script>
+  var u = location.href, has = /[?&]code=/.test(u);
+  document.getElementById('u').value = u;
+  if (!has) { document.getElementById('ok').hidden = true; document.getElementById('bad').hidden = false; }
+  document.getElementById('c').onclick = function () {
+    var t = document.getElementById('u'); t.select();
+    try { navigator.clipboard.writeText(u); } catch (e) { document.execCommand('copy'); }
+    this.textContent = 'Copied ✓';
+  };
+</script>
+</body>
+</html>
