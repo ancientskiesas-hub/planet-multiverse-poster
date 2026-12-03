@@ -1,0 +1,141 @@
+"""Planet Multiverse auto-poster.
+
+Posts every approved story folder in posts/approved/ that hasn't been posted yet
+to the Facebook Page, Instagram (carousel) and X, then writes posted.json in the
+folder so it is never posted twice.
+
+Each story folder holds the images plus a post.json like:
+{
+  "x_text": "...",
+  "fb_text": "...",
+  "ig_caption": "...",
+  "x_image": "card.png",
+  "fb_image": "card.png",
+  "ig_images": ["slide1.png", "slide2.png", "slide3.png", "slide4.png"]
+}
+Any platform whose fields are missing is skipped.
+"""
+import json
+import os
+import pathlib
+import sys
+import time
+
+import requests
+from requests_oauthlib import OAuth1
+
+GRAPH = "https://graph.facebook.com/v21.0"
+REPO = os.environ["GITHUB_REPOSITORY"]          # e.g. matty/planet-multiverse-poster
+SHA = os.environ.get("GITHUB_SHA", "main")
+ROOT = pathlib.Path("posts/approved")
+
+
+def raw_url(path: pathlib.Path) -> str:
+    return f"https://raw.githubusercontent.com/{REPO}/{SHA}/{path.as_posix()}"
+
+
+def check(resp, what):
+    if not resp.ok:
+        raise RuntimeError(f"{what} failed: {resp.status_code} {resp.text[:500]}")
+    return resp.json()
+
+
+# ---------- Facebook Page ----------
+def post_facebook(folder, spec):
+    token, page = os.environ["FB_PAGE_TOKEN"], os.environ["FB_PAGE_ID"]
+    data = check(requests.post(f"{GRAPH}/{page}/photos", data={
+        "url": raw_url(folder / spec["fb_image"]),
+        "caption": spec["fb_text"],
+        "access_token": token,
+    }, timeout=60), "Facebook post")
+    return data.get("post_id") or data.get("id")
+
+
+# ---------- Instagram carousel ----------
+def wait_ready(container_id, token):
+    for _ in range(30):
+        s = check(requests.get(f"{GRAPH}/{container_id}", params={
+            "fields": "status_code", "access_token": token}, timeout=30), "IG status")
+        if s.get("status_code") == "FINISHED":
+            return
+        if s.get("status_code") == "ERROR":
+            raise RuntimeError(f"Instagram rejected media {container_id}")
+        time.sleep(5)
+    raise RuntimeError("Instagram media took too long to process")
+
+
+def post_instagram(folder, spec):
+    token, ig = os.environ["FB_PAGE_TOKEN"], os.environ["IG_USER_ID"]
+    images = spec["ig_images"]
+    if len(images) == 1:
+        c = check(requests.post(f"{GRAPH}/{ig}/media", data={
+            "image_url": raw_url(folder / images[0]),
+            "caption": spec["ig_caption"], "access_token": token}, timeout=60), "IG media")
+        creation = c["id"]
+    else:
+        children = []
+        for img in images:
+            c = check(requests.post(f"{GRAPH}/{ig}/media", data={
+                "image_url": raw_url(folder / img),
+                "is_carousel_item": "true", "access_token": token}, timeout=60), "IG slide")
+            wait_ready(c["id"], token)
+            children.append(c["id"])
+        c = check(requests.post(f"{GRAPH}/{ig}/media", data={
+            "media_type": "CAROUSEL", "children": ",".join(children),
+            "caption": spec["ig_caption"], "access_token": token}, timeout=60), "IG carousel")
+        creation = c["id"]
+    wait_ready(creation, token)
+    p = check(requests.post(f"{GRAPH}/{ig}/media_publish", data={
+        "creation_id": creation, "access_token": token}, timeout=60), "IG publish")
+    return p["id"]
+
+
+# ---------- X ----------
+def post_x(folder, spec):
+    auth = OAuth1(os.environ["X_API_KEY"], os.environ["X_API_SECRET"],
+                  os.environ["X_ACCESS_TOKEN"], os.environ["X_ACCESS_SECRET"])
+    body = {"text": spec["x_text"]}
+    if spec.get("x_image"):
+        with open(folder / spec["x_image"], "rb") as f:
+            up = check(requests.post("https://api.x.com/2/media/upload", auth=auth,
+                                     files={"media": f},
+                                     data={"media_category": "tweet_image"},
+                                     timeout=120), "X media upload")
+        media_id = (up.get("data") or {}).get("id") or up.get("media_id_string")
+        body["media"] = {"media_ids": [media_id]}
+    t = check(requests.post("https://api.x.com/2/tweets", auth=auth, json=body,
+                            timeout=60), "X post")
+    return t["data"]["id"]
+
+
+PLATFORMS = [
+    ("facebook", "fb_text", post_facebook),
+    ("instagram", "ig_caption", post_instagram),
+    ("x", "x_text", post_x),
+]
+
+
+def main():
+    failures = 0
+    for folder in sorted(p for p in ROOT.glob("*") if p.is_dir()):
+        spec_file = folder / "post.json"
+        if not spec_file.exists():
+            continue
+        done_file = folder / "posted.json"
+        done = json.loads(done_file.read_text()) if done_file.exists() else {}
+        spec = json.loads(spec_file.read_text())
+        for name, key, fn in PLATFORMS:
+            if not spec.get(key) or name in done:
+                continue
+            try:
+                done[name] = fn(folder, spec)
+                print(f"{folder.name}: posted to {name} ({done[name]})")
+            except Exception as e:  # keep going so one platform can't block the others
+                failures += 1
+                print(f"{folder.name}: {name} FAILED - {e}", file=sys.stderr)
+        done_file.write_text(json.dumps(done, indent=2))
+    sys.exit(1 if failures else 0)
+
+
+if __name__ == "__main__":
+    main()
