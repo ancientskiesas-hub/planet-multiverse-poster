@@ -1,0 +1,28 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Chris Pratt crashes the <t>Doomsday</t> promo",
+  "size": 56,
+  "sub_top": 600,
+  "sub": "Marvel's new Monday Night Football spot with Chris Evans and Chris Hemsworth has a surprise cameo from Pratt.",
+  "panels": [{"img": "pratt-jersey.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "Surprise: <t>Chris Pratt</t>",
+   "size": 72,
+   "sub": "Pratt pops up in a Seahawks jersey in Marvel's new Doomsday spot for Monday Night Football, alongside Chris Evans and Chris Hemsworth.",
+   "img": "pratt-jersey.jpg",
+   "pos": "50% 20%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Is <t>Star-Lord</t> in Doomsday?",
+   "size": 68,
+   "sub": "Marvel hasn't confirmed it. Pratt has only said \"you'll see Star-Lord again.\" Hint or just a cameo? 👇",
+   "img": "starlord.jpg",
+   "pos": "50% 30%"
+  }
+ ]
+}
