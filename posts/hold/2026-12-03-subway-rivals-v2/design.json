@@ -1,0 +1,46 @@
+{
+ "x": {
+  "pill": "MARVEL RIVALS",
+  "headline": "Subway just<br>dropped Rivals<br><t>skins</t>",
+  "sub": "Thor, Magneto &amp; Black Panther go green and gold. Dec 3 – Jan 20.",
+  "panels": [
+   {
+    "img": "keyart.jpg",
+    "fit": "contain"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "pill": "MARVEL RIVALS",
+   "headline": "Subway skins are <t>here</t>",
+   "sub": "Thor, Magneto and Black Panther get green-and-gold Subway costumes.",
+   "img": "keyart.jpg",
+   "pos": "72% 25%"
+  },
+  {
+   "pill": "HOW TO GET ONE",
+   "headline": "Buy a meal, get a <t>code</t>",
+   "size": 70,
+   "sub": "Qualifying meal at participating U.S. Subways (app or Subway.com, opt-in required). One random costume per order.",
+   "img": "thor.jpg",
+   "pos": "50% 14%"
+  },
+  {
+   "pill": "THE DETAILS",
+   "headline": "450K codes. <t>Jan 20.</t>",
+   "sub": "Runs Dec 3 – Jan 20 or while supplies last. Redeem in-game by Feb 4. Kids Meals don't count.",
+   "img": "magneto.jpg",
+   "pos": "50% 14%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Which one are you <t>hoping for?</t>",
+   "size": 70,
+   "sub_top": 1050,
+   "sub": "Thor, Magneto or Black Panther? 👇",
+   "img": "panther.jpg",
+   "pos": "50% 14%"
+  }
+ ]
+}
