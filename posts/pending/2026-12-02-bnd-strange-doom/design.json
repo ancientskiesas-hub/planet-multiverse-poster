@@ -1,0 +1,11 @@
+{
+  "x": {"pill": "LEAK", "headline": "Doctor Strange vs <t>Doom</t> in a new Spider-Man scene?", "size": 62, "sub_top": 600,
+        "sub": "Fans filmed a new post-credits scene at overseas screenings of the Brand New Day re-release.",
+        "panels": [{"img": "strange-doom.jpg", "pos": "50% 30%"}, {"img": "doom-spidey.jpg", "pos": "50% 30%"}]},
+  "slides": [
+    {"pill": "LEAK", "headline": "Strange is <t>back</t>?", "sub": "A new Spider-Man post-credits scene has leaked from overseas screenings.", "img": "strange-doom.jpg", "pos": "80% 30%"},
+    {"pill": "LEAK", "headline": "A <t>re-release</t> twist", "sub": "Spider-Man: Brand New Day returns with new footage. It officially lands December 4.", "img": "spidey.jpg", "pos": "50% 30%"},
+    {"pill": "LEAK", "headline": "Doom comes <t>through</t>", "size": 70, "sub": "Per Kotaku, Strange and Wong discuss Doom's incursions and get ready to face him.", "img": "doom-spidey.jpg", "pos": "50% 30%"},
+    {"pill": "LEAK · YOUR TURN", "headline": "Is Strange in <t>Doomsday</t>?", "size": 70, "sub": "Marvel hasn't confirmed this scene. Tell us what you think below.", "img": "doomsday-poster.jpg", "pos": "50% 40%"}
+  ]
+}
