@@ -9,7 +9,7 @@ House structure (matches Matthew's Deadpool & Wolverine swap Short):
   * poll screen (image panel + question + two buttons + "Tell us in the comments" + bouncing arrow)
   * end card: big PM logo, "Follow for more Marvel news", Follow button gets tapped -> "Following",
     confetti, @PlntMultiverse
-Audio: calm music bed (~-25 dB), soft low pops on text changes, light pops on buttons, a tap on Follow.
+Audio: the PM news bed (100 BPM electric piano, ~-25 dB), soft low pops on text changes, light pops on buttons, a tap on Follow.
 
 Usage:  python3 make_short.py shorts/pending/<slug>
 short.json:
@@ -23,12 +23,13 @@ short.json:
      "colors": ["#ffd54a", "#ff5a6a"], "img": "c.jpg", "dur": 4.0}
   ],
   "follow_text": "Follow for more Marvel news",
-  "music": "assets/music/bed.mp3"                # optional real track; otherwise a soft generated bed
+  "music": "assets/music/other.mp3",             # optional; default = the PM news bed (assets/music/pm_news_bed.py)
+  "music_volume": 0.4                            # optional
 }
 Per beat: "pos" (object-position for cover crops), "fit": "contain" | "cover" (default: auto by shape).
 Writes <slug>/short.mp4 and <slug>/preview-1..4.png.
 """
-import base64, json, math, mimetypes, pathlib, re, subprocess, sys, tempfile, wave
+import base64, json, math, mimetypes, os, pathlib, re, subprocess, sys, tempfile, wave
 
 import numpy as np
 from PIL import Image
@@ -254,24 +255,6 @@ def env(n, a=0.01, r=0.3):
 def make_audio(path):
     n = int((TOTAL + 0.3) * SR)
     out = np.zeros(n)
-    if not spec.get("music"):  # calm news bed: soft pad chords + gentle pulse, sits around -25 dB
-        chords = [[220.0, 277.18, 329.63], [196.0, 246.94, 293.66], [174.61, 220.0, 261.63], [196.0, 246.94, 329.63]]
-        bar = 2.4
-        for ci in range(int(TOTAL / bar) + 2):
-            s = int(ci * bar * SR)
-            if s >= n:
-                break
-            m = min(n - s, int(bar * SR))
-            tt = np.arange(m) / SR
-            pad = sum(np.sin(2 * np.pi * f * tt) + 0.25 * np.sin(2 * np.pi * 2 * f * tt) for f in chords[ci % 4])
-            out[s:s + m] += 0.035 * pad * env(m, 0.5, 0.7)
-        for k in range(int(TOTAL / 0.6) + 1):
-            s = int(k * 0.6 * SR); m = min(int(0.16 * SR), n - s)
-            if m <= 0:
-                break
-            tt = np.arange(m) / SR
-            out[s:s + m] += 0.07 * np.sin(2 * np.pi * (55 + 50 * np.exp(-tt * 30)) * tt) * np.exp(-tt * 20)
-
     def thump(at, gain=0.22):  # soft text-change pop: rounded low "bloop" (~70-110 Hz), ~120 ms
         s = int(at * SR); m = min(int(0.14 * SR), n - s)
         if m <= 0:
@@ -305,17 +288,26 @@ def make_audio(path):
 
 with tempfile.TemporaryDirectory() as td:
     tmp = pathlib.Path(td)
-    n = render_frames(tmp)
-    wav = tmp / "fx.wav"
-    make_audio(wav)
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "f%05d.png"), "-i", str(wav)]
-    if spec.get("music"):
-        cmd += ["-i", str(ROOT / spec["music"]), "-filter_complex",
-                f"[2:a]volume=0.3,atrim=0:{TOTAL},afade=t=out:st={TOTAL - 0.8}:d=0.8[m];[1:a][m]amix=inputs=2:normalize=0[a]",
-                "-map", "0:v", "-map", "[a]"]
+    audio_only = os.environ.get("AUDIO_ONLY") and (folder / "short.mp4").exists()
+    if audio_only:  # keep the rendered picture, just remake the sound
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(folder / "short.mp4"), "-map", "0:v", "-c", "copy",
+                        str(tmp / "v.mp4")], check=True)
+        n = int(math.ceil(TOTAL * FPS)); vin = ["-i", str(tmp / "v.mp4")]
     else:
-        cmd += ["-map", "0:v", "-map", "1:a"]
-    cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
-            "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(folder / "short.mp4")]
+        n = render_frames(tmp); vin = ["-framerate", str(FPS), "-i", str(tmp / "f%05d.png")]
+    fx = tmp / "fx.wav"; make_audio(fx)
+    if spec.get("music"):
+        bed = ROOT / spec["music"]
+    else:
+        sys.path.insert(0, str(ROOT / "assets/music")); import pm_news_bed
+        bed = tmp / "bed.wav"; pm_news_bed.make(TOTAL, bed)
+    vol = spec.get("music_volume", 0.4)  # ~-25 dB under the pops, matching the Deadpool & Wolverine swap Short
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", *vin, "-i", str(fx), "-i", str(bed), "-filter_complex",
+           f"[2:a]volume={vol},atrim=0:{TOTAL}[m];[1:a]aformat=channel_layouts=stereo,aresample=48000[f];"
+           f"[f][m]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[a]",
+           "-map", "0:v", "-map", "[a]"]
+    cmd += (["-c:v", "copy"] if audio_only else ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS)])
+    cmd += ["-c:a", "aac", "-b:a", "192k", "-t", f"{TOTAL:.2f}", "-movflags", "+faststart", str(tmp / "out.mp4")]
     subprocess.run(cmd, check=True)
+    (tmp / "out.mp4").replace(folder / "short.mp4")
 print(f"built {folder / 'short.mp4'} ({TOTAL:.1f}s, {n} frames)")
