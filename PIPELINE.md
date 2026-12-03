@@ -37,3 +37,5 @@ Runs at about 10:30 AM and 1:30 PM pick the strongest story Matthew approved tha
 **Music:** every Short uses the approved Planet Multiverse news bed (`assets/music/pm_news_bed.py`: 100 BPM electric piano, original, no copyright claims) at about -25 dB under the pops. To remix only the sound without re-rendering the picture: `AUDIO_ONLY=1 python3 make_short.py <folder>`.
 
 **Photos must fit (Matthew, Dec 3, 2026):** the X/Facebook card uses ONE panel with the main image shown whole on a blurred fill. Don't add a second "random" crop panel. In render.py, panels default to `fit: contain` (whole image plus blur fill). Use `fit: "cover"` with `pos` only when an image already fills the panel shape and nothing important gets cut off.
+
+**Comic pages (Matthew, Dec 3, 2026):** when a slide uses an interior comic page, don't shrink the whole page into the panel. Crop to one panel (or a strip of panels) that fits the slide's image shape so the speech bubbles are readable, upscale the crop 2x, and use `fit: "cover"`. Covers can still use `fit: "contain"`.
