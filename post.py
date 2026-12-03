@@ -52,41 +52,62 @@ def post_facebook(folder, spec):
 
 
 # ---------- Instagram carousel ----------
-def wait_ready(container_id, token):
-    for _ in range(30):
+def wait_ready(container_id, token, tries=20, pause=8):
+    for _ in range(tries):
         s = check(requests.get(f"{GRAPH}/{container_id}", params={
             "fields": "status_code", "access_token": token}, timeout=30), "IG status")
         if s.get("status_code") == "FINISHED":
             return
-        if s.get("status_code") == "ERROR":
-            raise RuntimeError(f"Instagram rejected media {container_id}")
-        time.sleep(5)
+        if s.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram rejected media {container_id} ({s.get('status_code')})")
+        time.sleep(pause)
     raise RuntimeError("Instagram media took too long to process")
 
 
 def post_instagram(folder, spec):
+    """Upload once, then on later retries only re-try the final publish.
+
+    The ready-to-publish carousel id is kept in ig_container.json (Instagram keeps it for
+    24 hours), so a retry after a block costs 1-2 API calls instead of ~20-40.
+    """
     token, ig = os.environ["FB_PAGE_TOKEN"], os.environ["IG_USER_ID"]
-    images = spec["ig_images"]
-    if len(images) == 1:
-        c = check(requests.post(f"{GRAPH}/{ig}/media", data={
-            "image_url": raw_url(folder / images[0]),
-            "caption": spec["ig_caption"], "access_token": token}, timeout=60), "IG media")
-        creation = c["id"]
-    else:
-        children = []
-        for img in images:
+    saved = folder / "ig_container.json"
+    creation = None
+    if saved.exists():
+        info = json.loads(saved.read_text())
+        if time.time() - info.get("created", 0) < 23 * 3600:
+            creation = info["id"]
+            print(f"{folder.name}: reusing uploaded Instagram carousel {creation}")
+    if not creation:
+        images = spec["ig_images"]
+        if len(images) == 1:
             c = check(requests.post(f"{GRAPH}/{ig}/media", data={
-                "image_url": raw_url(folder / img),
-                "is_carousel_item": "true", "access_token": token}, timeout=60), "IG slide")
-            wait_ready(c["id"], token)
-            children.append(c["id"])
-        c = check(requests.post(f"{GRAPH}/{ig}/media", data={
-            "media_type": "CAROUSEL", "children": ",".join(children),
-            "caption": spec["ig_caption"], "access_token": token}, timeout=60), "IG carousel")
-        creation = c["id"]
-    wait_ready(creation, token)
-    p = check(requests.post(f"{GRAPH}/{ig}/media_publish", data={
-        "creation_id": creation, "access_token": token}, timeout=60), "IG publish")
+                "image_url": raw_url(folder / images[0]),
+                "caption": spec["ig_caption"], "access_token": token}, timeout=60), "IG media")
+            creation = c["id"]
+        else:
+            children = []
+            for img in images:
+                c = check(requests.post(f"{GRAPH}/{ig}/media", data={
+                    "image_url": raw_url(folder / img),
+                    "is_carousel_item": "true", "access_token": token}, timeout=60), "IG slide")
+                children.append(c["id"])
+            for cid in children:  # check readiness after all uploads (fewer calls)
+                wait_ready(cid, token)
+            c = check(requests.post(f"{GRAPH}/{ig}/media", data={
+                "media_type": "CAROUSEL", "children": ",".join(children),
+                "caption": spec["ig_caption"], "access_token": token}, timeout=60), "IG carousel")
+            creation = c["id"]
+        wait_ready(creation, token)
+        saved.write_text(json.dumps({"id": creation, "created": time.time()}))
+    try:
+        p = check(requests.post(f"{GRAPH}/{ig}/media_publish", data={
+            "creation_id": creation, "access_token": token}, timeout=60), "IG publish")
+    except RuntimeError as e:
+        if "EXPIRED" in str(e) or "does not exist" in str(e):
+            saved.unlink(missing_ok=True)  # container gone: next try re-uploads
+        raise
+    saved.unlink(missing_ok=True)
     return p["id"]
 
 
