@@ -1,0 +1,11 @@
+{
+  "x": {"pill": "LEAK", "headline": "Spider-Man's 2nd new stinger teases <t>X‑Men</t>?", "size": 62, "sub_top": 600,
+        "sub": "Metzger escapes with Peter's inhibitor as a radio report talks of a leaked genetics project.",
+        "panels": [{"img": "metzger.jpg", "pos": "45% 25%"}, {"img": "cbm.jpg", "pos": "62% 30%"}]},
+  "slides": [
+    {"pill": "LEAK", "headline": "An <t>X‑Men</t> tease?", "sub": "A second new post-credits scene from the Brand New Day re-release has leaked.", "img": "metzger.jpg", "pos": "45% 25%"},
+    {"pill": "LEAK", "headline": "The <t>re-release</t>", "sub": "Brand New Day returns with extra scenes. It's out worldwide December 4, with early screenings in France.", "img": "holland.jpg", "pos": "40% 30%"},
+    {"pill": "LEAK", "headline": "Who's <t>walking among us</t>?", "size": 66, "sub": "Per GamesRadar, Metzger speeds off holding Peter's inhibitor as the radio reports leaked files on a classified genetics project.", "img": "jean.jpg", "pos": "62% 40%"},
+    {"pill": "LEAK · YOUR TURN", "headline": "Mutants <t>incoming</t>?", "size": 70, "sub": "Marvel hasn't confirmed this scene. Is it setting up X‑Men? Tell us below.", "img": "cbm.jpg", "pos": "62% 30%"}
+  ]
+}
