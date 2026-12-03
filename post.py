@@ -176,6 +176,12 @@ def main():
             except Exception as e:  # keep going so one platform can't block the others
                 failures += 1
                 print(f"{folder.name}: {name} FAILED - {e}", file=sys.stderr)
+                msg = str(e)
+                if name == "instagram" and ("2207051" in msg or "action is blocked" in msg or "request limit reached" in msg):
+                    # Instagram/Meta spam block: don't retry every 5 minutes (it extends the block).
+                    stamp = time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())
+                    done[name] = f"HELD: IG blocked publish {stamp} (Application request limit reached). Remove this line to retry."
+                    print(f"{folder.name}: instagram HELD after block")
         done_file.write_text(json.dumps(done, indent=2))
     sys.exit(1 if failures else 0)
 

@@ -15,3 +15,10 @@ Each hourly run (7:30 AM–9:30 PM Central) does this:
 5. **When he approves:** move each chosen folder from `posts/pending/` to `posts/approved/`. Give the first `post_at` = now, and each one after it +5 minutes (ISO UTC, e.g. `2026-12-03T15:05:00Z`). Push, then mark them `"status": "approved"` in covered.json. The **Post approved stories** action posts each one on time, to X + Facebook (the card) and Instagram (the carousel). Check the action's log and report what posted. Stories he passes on: delete the pending folder and mark them `"status": "skipped"`.
 
 Platform rules: the X card goes on X and Facebook only. The carousel goes on Instagram only and never includes the X card.
+
+**Spacing:** the first `post_at` in a batch must be at least 5 minutes after the most recent post that already went out (check `posted.json` / the last run), not just "now".
+
+**Instagram blocks:** if Instagram rejects a publish with "Application request limit reached" / "action is blocked" (code 4, subcode 2207051), `post.py` records `"instagram": "HELD: ..."` in that story's `posted.json` so it isn't retried every 5 minutes; X and Facebook still post. While a hold is active from earlier the same day, pre-write the same HELD line into `posted.json` for newly approved stories. Tell Matthew which carousels are held. To retry later, remove the HELD lines (space retries 5+ minutes apart).
+
+**Recording posts:** if a "Post approved stories" run posted but its "Save what was posted" step failed, write `posted.json` yourself from the log IDs right away, or the next 5-minute run will post the story again.
+
