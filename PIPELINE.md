@@ -24,3 +24,12 @@ Platform rules: the X card goes on X and Facebook only. The carousel goes on Ins
 
 
 **Instagram false errors (found Dec 3, 2026):** Instagram can answer a publish with "action is blocked" / "Application request limit reached" yet still publish the post. Retries then made duplicates (the BP3 rumor went up twice). post.py now checks the account for the same caption before every Instagram attempt and after any error, so a story can never go up twice. Check the "Instagram check" action if in doubt.
+
+## Daily Shorts (two a day: 12:00 PM and 3:30 PM Central)
+
+Runs at about 10:30 AM and 1:30 PM pick the strongest story Matthew approved that day (posts/approved, newest first, not already in a Short; see `shorts/*/`), and build a ~15–20 s "Video no voiceover" Short:
+
+1. Make `shorts/pending/<slug>/`, copy that story's images in, and write `short.json`: pill (LEAK/RUMOR for leaks), 4–5 beats (opener split-screen with a VS badge when there are two strong images; text beats with teal keywords; `keep_text` when the same line stays over an image swap; a two-button `poll` last). Also add `yt_title` (hooky, true, under 70 chars, no clickbait), `yt_description` (long, around 500 characters, source credited, ends with hashtags including #shorts, no Ancient Skies links), `yt_tags`, and `reel_caption` (Instagram/Facebook, hashtags OK).
+2. `python3 make_short.py shorts/pending/<slug>` builds `short.mp4` (~1.5 min) plus preview stills. Watch the stills, then send Matthew the video (SendUserFile) with the title and captions. **Nothing uploads until he approves.**
+3. On approval: move the folder to `shorts/approved/<slug>/`, copy `short.mp4` to `docs/shorts/<slug>.mp4` (GitHub Pages serves it to Instagram/Facebook), and set `post_at` to that slot (12:00 or 15:30 Central, as UTC; if the slot has passed, now + 5 min). Push. The **Upload approved Shorts** action waits for `post_at`, then uploads to YouTube, Facebook and Instagram (Reel), and records `uploaded.json`.
+4. YouTube: until Google approves the app's API audit, uploads land as **private**. Tell Matthew to switch each one to Public in YouTube Studio. If the YouTube token fails, he reruns **Connect YouTube** (the Google app is in Testing, so the login lasts 7 days).
