@@ -1,7 +1,7 @@
 """Upload approved Planet Multiverse Shorts: YouTube Short + Instagram Reel + Facebook Page video.
 
 Each folder in shorts/approved/<slug>/ holds short.mp4 and short.json, where short.json also has:
-  "post_at": "2026-12-03T18:00:00Z",          # when to publish (this run waits up to 75 min)
+  "post_at": "2026-12-03T18:00:00Z",          # when to publish (this run waits up to 5.5 hours)
   "yt_title": "...", "yt_description": "...", "yt_tags": ["Marvel", ...],
   "reel_caption": "...",                         # Instagram + Facebook caption (hashtags OK)
 The video is served to Instagram/Facebook from GitHub Pages: docs/shorts/<slug>.mp4.
@@ -148,7 +148,7 @@ def main():
             continue
         if spec.get("post_at"):
             wait = (datetime.fromisoformat(spec["post_at"].replace("Z", "+00:00")) - datetime.now(timezone.utc)).total_seconds()
-            if wait > 75 * 60:
+            if wait > 330 * 60:
                 print(f"{folder.name}: scheduled for {spec['post_at']}; a later run will upload it")
                 continue
             if wait > 0:
