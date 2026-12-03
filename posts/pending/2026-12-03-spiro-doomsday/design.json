@@ -1,0 +1,46 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Sienna Spiro sings <t>The End of the World</t>",
+  "size": 60,
+  "sub": "Her cover for Avengers: Doomsday drops Friday, Dec 4.",
+  "panels": [
+   {
+    "img": "spiro.jpg"
+   },
+   {
+    "img": "eternals-cast.jpg"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "A <t>doomsday</t> song",
+   "size": 72,
+   "sub": "Sienna Spiro is covering Skeeter Davis&rsquo; &ldquo;The End of the World&rdquo; for Avengers: Doomsday.",
+   "img": "spiro.jpg"
+  },
+  {
+   "pill": "SOUND FAMILIAR?",
+   "headline": "We&rsquo;ve heard it <t>before</t>",
+   "size": 72,
+   "sub": "Skeeter Davis&rsquo; 1962 original was used in Marvel&rsquo;s Eternals marketing back in 2021.",
+   "img": "eternals-beach.jpg"
+  },
+  {
+   "pill": "THE UPDATE",
+   "headline": "Out <t>Friday, Dec 4</t>",
+   "size": 72,
+   "sub": "Spiro&rsquo;s version releases tomorrow. Avengers: Doomsday hits theaters Dec 18.",
+   "img": "doom-teaser.jpg"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Are the <t>Eternals</t> back?",
+   "size": 72,
+   "sub": "Coincidence, or a hint for Doomsday? 👇",
+   "img": "doomsday-poster.jpg"
+  }
+ ]
+}
