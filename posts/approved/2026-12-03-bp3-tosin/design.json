@@ -1,0 +1,52 @@
+{
+ "x": {
+  "pill": "RUMOR",
+  "headline": "Black Panther 3 eyeing a <t>new</t> Wakanda face?",
+  "size": 62,
+  "sub_top": 600,
+  "sub": "Insider James Mack says Marvel is casting Tosin Oduye, a comics character not yet in the MCU.",
+  "panels": [
+   {
+    "img": "jonsson.jpg",
+    "pos": "55% 25%"
+   },
+   {
+    "img": "civilwar.jpg",
+    "pos": "20% 30%"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "pill": "RUMOR",
+   "headline": "Who is <t>Tosin Oduye</t>?",
+   "size": 70,
+   "sub": "A new Black Panther 3 rumor points to a character who's never appeared in the MCU.",
+   "img": "civilwar.jpg",
+   "pos": "18% 30%"
+  },
+  {
+   "pill": "RUMOR",
+   "headline": "The <t>next</t> Black Panther",
+   "size": 70,
+   "sub": "David Jonsson plays Prince T'Challa II, son of T'Challa and Nakia. Ryan Coogler directs, out Dec 15, 2028.",
+   "img": "jonsson.jpg",
+   "pos": "55% 25%"
+  },
+  {
+   "pill": "RUMOR",
+   "headline": "Casting <t>Tosin</t>",
+   "sub": "Insider James Mack says Marvel is looking for Black actors to play Tosin, from the comics' Marube tribe.",
+   "img": "ramonda.jpg",
+   "pos": "55% 30%"
+  },
+  {
+   "pill": "RUMOR · YOUR TURN",
+   "headline": "Who should play <t>him</t>?",
+   "size": 70,
+   "sub": "Marvel hasn't confirmed this. Drop your fan cast below.",
+   "img": "wkabi.jpg",
+   "pos": "50% 25%"
+  }
+ ]
+}
