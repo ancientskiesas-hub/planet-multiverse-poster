@@ -64,7 +64,7 @@
  },
  {
   "slug": "2026-12-03-bundle-of-doom",
-  "title": "PVR Cinemas India 'Bundle of Doom' Avengers: Doomsday ~\u20b910,000 ($107) premium ticket backlash",
+  "title": "PVR Cinemas India 'Bundle of Doom' Avengers: Doomsday ~₹10,000 ($107) premium ticket backlash",
   "source_url": "https://www.superherohype.com/movies/711761-avengers-doomsday-movie-ticket-premium-price-marvel-fan-backlash",
   "status": "posted",
   "date": "2026-12-03"
@@ -164,6 +164,20 @@
   "slug": "2026-12-04-ccxp-gambit-footage",
   "title": "CCXP Doomsday footage: Gambit power-up, Professor X vs Doom (not offered: same CCXP footage already covered)",
   "source_url": "https://screenrant.com/avengers-doomsday-footage-gambit-power-upgrade-professor-x-doom-fight/",
+  "status": "skipped",
+  "date": "2026-12-04"
+ },
+ {
+  "slug": "2026-12-04-fortnite-doomsday",
+  "title": "Avengers: Doomsday comes to Fortnite Infinite Dec 5; Hemsworth & Simu Liu N00bmaster69 promo",
+  "source_url": "https://www.superherohype.com/news/712082-noobmaster69-identity-avengers-doomsday-endgame-fortnite-trailer",
+  "status": "offered",
+  "date": "2026-12-04"
+ },
+ {
+  "slug": "2026-12-04-momoa-dunesday",
+  "title": "Jason Momoa picks Dune: Part Three over Avengers: Doomsday ('This is a Picasso') (not offered: weak story, no usable image)",
+  "source_url": "https://www.superherohype.com/news/712151-dc-jason-momoa-picks-between-avengers-doomsday-dune-part-3",
   "status": "skipped",
   "date": "2026-12-04"
  }

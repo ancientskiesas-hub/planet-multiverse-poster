@@ -1,0 +1,38 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY × FORTNITE",
+  "headline": "Doomsday drops into <t>Fortnite</t> Dec 5",
+  "size": 54,
+  "sub": "Chris Hemsworth and Simu Liu squad up in a new promo from the official Avengers account, which confirms Doomsday comes to Fortnite Infinite: Battle Royale on December 5.",
+  "panels": [{"img": "hemsworth-liu.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "AVENGERS: DOOMSDAY × FORTNITE",
+   "headline": "Thor & Shang-Chi <t>squad up</t>",
+   "size": 68,
+   "sub": "Chris Hemsworth and Simu Liu hop into a Fortnite match and argue about N00bmaster69. The verdict: \"N00bmaster69 will not return in Avengers: Doomsday.\"",
+   "img": "hemsworth-liu.jpg",
+   "fit": "cover",
+   "pos": "50% 35%"
+  },
+  {
+   "pill": "DECEMBER 5",
+   "headline": "Doomsday hits <t>Fortnite Infinite</t>",
+   "size": 64,
+   "sub": "The crossover lands December 5 with Fortnite Infinite: Battle Royale. Cyclops, Thor, Loki and Doctor Doom are all in the collab art.",
+   "img": "cyclops.jpg",
+   "fit": "cover",
+   "pos": "35% 30%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Which skin <t>first</t>?",
+   "size": 64,
+   "sub": "Doom, Thor, Loki or Cyclops? LEGO Fortnite is getting a Doom takeover too. Tell us below 👇",
+   "img": "lego-doom.jpg",
+   "fit": "cover",
+   "pos": "50% 40%"
+  }
+ ]
+}
