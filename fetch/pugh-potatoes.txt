@@ -1,0 +1,10 @@
+yt.html https://www.youtube.com/shorts/FcT2CNy8NrA
+yt-max.jpg https://i.ytimg.com/vi/FcT2CNy8NrA/maxresdefault.jpg
+yt-hq.jpg https://i.ytimg.com/vi/FcT2CNy8NrA/hqdefault.jpg
+yt-frame1.jpg https://i.ytimg.com/vi/FcT2CNy8NrA/hq1.jpg
+yt-frame2.jpg https://i.ytimg.com/vi/FcT2CNy8NrA/hq2.jpg
+yt-frame3.jpg https://i.ytimg.com/vi/FcT2CNy8NrA/hq3.jpg
+pugh-shh.jpg https://www.superherohype.com/wp-content/uploads/sites/4/2026/09/Florence-Pugh.jpg
+bnd-shh.jpg https://www.superherohype.com/wp-content/uploads/sites/4/2026/09/brand-new-day-1.jpg
+paltrow.html https://www.superherohype.com/news/712368-gwyneth-paltrow-avengers-doomsday-role-tease
+aol.html https://www.aol.com/articles/florence-pugh-gets-handed-big-211319000.html
