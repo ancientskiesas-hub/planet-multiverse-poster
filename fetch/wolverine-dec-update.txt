@@ -1,0 +1,4 @@
+hero.png https://blog.playstation.com/tachyon/2026/12/587949dba444d75dd5ce9d42a2b69988c1359edf.png
+yt.jpg https://i.ytimg.com/vi/KvvBXiOnzts/maxresdefault.jpg
+yt-hq.jpg https://i.ytimg.com/vi/KvvBXiOnzts/hqdefault.jpg
+sidebar.jpg https://blog.playstation.com/tachyon/2026/06/9ccff7e7fdfb2b6d5f6ac9c67e352b18a7d47674.jpg
