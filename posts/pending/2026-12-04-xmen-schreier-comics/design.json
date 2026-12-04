@@ -1,0 +1,38 @@
+{
+ "x": {
+  "pill": "MCU X-MEN",
+  "headline": "X-Men reboot's <t>comic roots</t>",
+  "size": 56,
+  "sub": "Director Jake Schreier says he read the entire Chris Claremont run, and also points to Grant Morrison's and Jonathan Hickman's X-Men work.",
+  "panels": [{"img": "krakoa.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "MCU X-MEN",
+   "headline": "The <t>Claremont</t> blueprint",
+   "size": 64,
+   "sub": "X-Men director Jake Schreier says he read the entire Chris Claremont run. He named his inspirations on Marvel's official Countdown to Avengers: Doomsday podcast.",
+   "img": "xmen-arcs.jpg",
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "pill": "THE INFLUENCES",
+   "headline": "Claremont, <t>Morrison</t> & <t>Hickman</t>",
+   "size": 62,
+   "sub": "Classic Claremont (Dark Phoenix Saga, Days of Future Past), Morrison's New X-Men and Hickman's Krakoa era. The film won't adapt any single story.",
+   "img": "krakoa.jpg",
+   "fit": "cover",
+   "pos": "50% 40%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Which era <t>wins</t>?",
+   "size": 60,
+   "sub": "The MCU's X-Men reboot is set for May 5, 2028. Claremont, Morrison or Hickman? 👇",
+   "img": "xmen-arcs2.jpg",
+   "fit": "cover",
+   "pos": "50% 35%"
+  }
+ ]
+}

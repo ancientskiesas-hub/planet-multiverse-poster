@@ -1,0 +1,38 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "\"There is a<br><t>greater plan</t>\"",
+  "size": 60,
+  "sub": "A new Avengers: Doomsday sneak peek debuted on Good Morning America: Thor battles Doctor Doom, then Mister Fantastic confronts him.",
+  "panels": [{"img": "doom-victor.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "NEW SNEAK PEEK",
+   "headline": "Thor vs <t>Doctor Doom</t>",
+   "size": 70,
+   "sub": "GMA's exclusive clip: Thor battles Doom, then Reed Richards confronts the villain. Doom's line: \"There is a greater plan.\"",
+   "img": "doom-wide.jpg",
+   "fit": "cover",
+   "pos": "60% 40%"
+  },
+  {
+   "pill": "THE CAST ON GMA",
+   "headline": "\"Bigger than <t>I thought</t>\"",
+   "size": 64,
+   "sub": "Downey, Mackie, Pascal and Wright talked to GMA in São Paulo. Downey called the shoot \"building the airplane while we were flying.\"",
+   "img": "cast-gma.jpg",
+   "fit": "cover",
+   "pos": "50% 35%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "What's Doom's <t>greater plan</t>?",
+   "size": 64,
+   "sub": "Avengers: Doomsday hits theaters December 18. Drop your theory below 👇",
+   "img": "rdj-gma.jpg",
+   "fit": "cover",
+   "pos": "60% 30%"
+  }
+ ]
+}
