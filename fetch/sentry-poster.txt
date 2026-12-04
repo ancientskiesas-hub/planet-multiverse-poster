@@ -1,2 +1,0 @@
-cbm-banner.jpg https://comicbookmovie.com/images/articles/banners/avengers-doomsday-poster-confirms-spoilers-return-as-new-promo-begins-15-day-countdown-ab231316.jpg
-tweetms.json https://api.fxtwitter.com/MarvelStudios/status/2128535966164140050
