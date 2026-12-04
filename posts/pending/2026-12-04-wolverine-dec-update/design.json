@@ -1,0 +1,27 @@
+{
+ "x": {
+  "pill": "MARVEL'S WOLVERINE",
+  "headline": "Wolverine adds a <t>Permadeath</t> mode",
+  "size": 58,
+  "sub": "The December update is out now on PS5: \"The Death of Wolverine\" mode, where dying resets your story, plus four new Nightmare Trials and an X-Men '97-inspired suit.",
+  "panels": [{"img": "hero.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "MARVEL'S WOLVERINE",
+   "headline": "Die once, <t>start over</t>",
+   "size": 72,
+   "sub": "New Permadeath mode \"The Death of Wolverine\": death resets story progress. Plus the Bone Claw Animated suit, inspired by X-Men '97 season 2.",
+   "img": "keyart.jpg",
+   "fit": "cover",
+   "pos": "50% 85%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Would you try <t>Permadeath</t>?",
+   "size": 70,
+   "sub": "Also new: an Endless Gauntlet, a three-boss rush, and a Trial where you fight alongside Jean Grey, Mystique and Sabretooth. Brave enough? 👇",
+   "img": "yt.jpg"
+  }
+ ]
+}

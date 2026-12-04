@@ -1,0 +1,25 @@
+{
+ "x": {
+  "pill": "MARVEL COMICS",
+  "headline": "The Marvel Universe <t>Kills Deadpool</t>",
+  "size": 56,
+  "sub": "Cullen Bunn and Dalibor Talajić flip their trilogy: a new five-issue series where the heroes come for Wade. #1 hits March 17, 2027.",
+  "panels": [{"img": "art.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "MARVEL COMICS",
+   "headline": "Now Deadpool's <t>the target</t>",
+   "size": 70,
+   "sub": "Bunn and Talajić reunite for The Marvel Universe Kills Deadpool, five issues. \"Now the killer will become the killed!\" #1: March 17, 2027.",
+   "img": "cover-a.jpg"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Who lands the <t>final blow</t>?",
+   "size": 70,
+   "sub": "Bunn: \"Where do you go once Deadpool has killed the Marvel Universe? Not once. Not twice. But three times.\" Who takes Wade down? 👇",
+   "img": "variant.jpg"
+  }
+ ]
+}

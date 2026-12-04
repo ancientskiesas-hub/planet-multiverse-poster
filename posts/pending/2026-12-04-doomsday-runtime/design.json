@@ -1,0 +1,27 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Doomsday runs<br><t>2h 31m</t>",
+  "size": 62,
+  "sub": "The UK's BBFC lists Avengers: Doomsday at 151 minutes, rated 12A. That's two minutes longer than Infinity War and half an hour shorter than Endgame.",
+  "panels": [{"img": "doom-teaser.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "Runtime: <t>151 minutes</t>",
+   "size": 74,
+   "sub": "Per the BBFC listing. Rumors had claimed 165. Infinity War ran 2h 29m, Endgame 3h 1m.",
+   "img": "doom-teaser.jpg",
+   "fit": "cover",
+   "pos": "60% 50%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Long enough for <t>this cast</t>?",
+   "size": 70,
+   "sub": "Avengers, X-Men, Fantastic Four and Doom in 2h 31m. In theaters December 18. Too short or just right? 👇",
+   "img": "cast.jpg"
+  }
+ ]
+}
