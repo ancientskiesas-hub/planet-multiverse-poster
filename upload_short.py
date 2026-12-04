@@ -138,6 +138,10 @@ def save(label):
 
 def main():
     failures = 0
+    if os.environ.get("GITHUB_ACTIONS"):
+        # A queued run checks out the commit that triggered it, which can predate an earlier run's
+        # uploaded.json. Pull the latest main first so a Short is never uploaded twice (Dec 4, 2026).
+        subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"], capture_output=True)
     folders = [p for p in ROOT.glob("*") if (p / "short.json").exists() and (p / "short.mp4").exists()]
     folders.sort(key=lambda p: json.loads((p / "short.json").read_text()).get("post_at", ""))
     for folder in folders:
@@ -154,6 +158,9 @@ def main():
             if wait > 0:
                 print(f"{folder.name}: waiting {int(wait)}s until {spec['post_at']}")
                 time.sleep(wait)
+                if os.environ.get("GITHUB_ACTIONS"):  # another run may have uploaded it meanwhile
+                    subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"], capture_output=True)
+                    done = json.loads(done_f.read_text()) if done_f.exists() else {}
         for name, fn in PLATFORMS:
             if name in done:
                 continue
