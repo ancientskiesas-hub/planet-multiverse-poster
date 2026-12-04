@@ -1,0 +1,29 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Mackie on <t>two Caps</t> in Doomsday",
+  "size": 54,
+  "sub": "Anthony Mackie at CCXP26 on Steve Rogers and Sam Wilson in Doomsday: he's \"very excited to see it.\" At SDCC he pointed out that \"in the comic book, Steve Rogers becomes Nomad.\"",
+  "panels": [{"img": "sam-bucky.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "Sam & Steve, <t>together again</t>",
+   "size": 70,
+   "sub": "Anthony Mackie at CCXP26 on Steve and Sam in Doomsday: \"the opportunity, once Sam became Captain America, for him and Steve Rogers to come back together again.\"",
+   "img": "sam-bucky.jpg",
+   "fit": "cover",
+   "pos": "30% 40%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Is Steve <t>Nomad</t> now?",
+   "size": 70,
+   "sub": "Mackie says the shield stays with Sam: \"in the comic book, Steve Rogers becomes Nomad.\" Would you want to see Nomad Steve? 👇",
+   "img": "steve-thor.jpg",
+   "fit": "cover",
+   "pos": "35% 35%"
+  }
+ ]
+}

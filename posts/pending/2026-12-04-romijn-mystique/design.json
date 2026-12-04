@@ -1,0 +1,29 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Mystique finally gets <t>shoes</t>",
+  "size": 56,
+  "sub": "Rebecca Romijn says her Doomsday look was meant to be \"more comic book-accurate\": \"I got shoes. I was barefoot in those first three movies.\"",
+  "panels": [{"img": "mystique-baton.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "Mystique gets <t>shoes</t>",
+   "size": 70,
+   "sub": "Rebecca Romijn at CCXP26: \"I got shoes. I was barefoot in those first three movies.\" The intention, she says, was a \"more comic book-accurate\" look.",
+   "img": "mystique-baton.jpg",
+   "fit": "cover",
+   "pos": "40% 35%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "The X-Men <t>suit up</t>",
+   "size": 70,
+   "sub": "\"It's hard to be a kick-ass villain when you're barefoot.\" Which Doomsday X-Men costume is your favorite so far? 👇",
+   "img": "cyclops.jpg",
+   "fit": "cover",
+   "pos": "65% 35%"
+  }
+ ]
+}
