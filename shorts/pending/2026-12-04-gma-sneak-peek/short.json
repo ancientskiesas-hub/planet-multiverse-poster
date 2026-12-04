@@ -1,22 +1,85 @@
 {
  "pill": "AVENGERS: DOOMSDAY",
  "beats": [
-  {"type": "opener", "left": "doom-victor.jpg", "right": "rdj-gma.jpg", "left_pos": "50% 15%", "right_pos": "68% 30%",
-   "badge": "NEW", "pill": "AVENGERS: DOOMSDAY", "headline": "A new <t>Doomsday</t> sneak peek just dropped", "dur": 3.6},
-  {"type": "text", "img": "doom-wide.jpg", "fit": "cover", "pos": "55% 35%", "pill": "THE CLIP",
-   "headline": "<t>Thor</t> battles Doctor Doom", "dur": 3.6},
-  {"type": "text", "img": "doom-victor.jpg", "fit": "cover", "pos": "50% 15%", "pill": "DOCTOR DOOM",
-   "headline": "\"There is a <t>greater plan</t>\"", "dur": 3.6},
-  {"type": "text", "img": "cast-gma.jpg", "fit": "cover", "pos": "82% 40%", "pill": "MISTER FANTASTIC",
-   "headline": "Then Reed Richards <t>confronts Doom</t>", "dur": 3.6},
-  {"type": "text", "img": "rdj-gma.jpg", "fit": "cover", "pos": "68% 30%", "pill": "ROBERT DOWNEY JR.",
-   "headline": "\"Building the airplane while <t>we were flying</t>\"", "dur": 3.8},
-  {"type": "poll", "img": "doom-wide.jpg", "pos": "55% 35%", "pill": "YOUR TURN",
-   "question": "Who wins: <t>Thor or Doom</t>?", "options": ["⚡ Thor", "🛡️ Doom"], "dur": 4.6}
+  {
+   "type": "opener",
+   "left": "doom-victor.jpg",
+   "right": "rdj-gma.jpg",
+   "left_pos": "50% 15%",
+   "right_pos": "68% 30%",
+   "badge": "NEW",
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "A new <t>Doomsday</t> sneak peek just dropped",
+   "sub": "It debuted this morning on Good Morning America, two weeks before the movie hits theaters.",
+   "dur": 4.6
+  },
+  {
+   "type": "text",
+   "img": "doom-wide.jpg",
+   "fit": "cover",
+   "pos": "55% 35%",
+   "pill": "THE CLIP",
+   "headline": "<t>Thor</t> battles Doctor Doom",
+   "sub": "Then Mister Fantastic (Pedro Pascal) steps up to confront the villain.",
+   "dur": 4.6
+  },
+  {
+   "type": "text",
+   "img": "doom-victor.jpg",
+   "fit": "cover",
+   "pos": "50% 15%",
+   "pill": "DOCTOR DOOM",
+   "headline": "\"There is a <t>greater plan</t>\"",
+   "sub": "Doom's line in the new footage. Robert Downey Jr. plays Victor von Doom.",
+   "dur": 4.6
+  },
+  {
+   "type": "text",
+   "img": "cast-gma.jpg",
+   "fit": "cover",
+   "pos": "60% 40%",
+   "pill": "THE CAST ON GMA",
+   "headline": "\"Bigger than <t>I thought</t>\"",
+   "sub": "Downey, Mackie, Pascal and Wright sat down with GMA in São Paulo. Mackie said the scale was bigger than he expected.",
+   "dur": 5.0
+  },
+  {
+   "type": "text",
+   "img": "rdj-gma.jpg",
+   "fit": "cover",
+   "pos": "68% 30%",
+   "pill": "ROBERT DOWNEY JR.",
+   "headline": "\"Building the airplane while <t>we were flying</t>\"",
+   "sub": "Downey on making Doomsday. In theaters December 18.",
+   "dur": 4.8
+  },
+  {
+   "type": "poll",
+   "img": "doom-wide.jpg",
+   "pos": "55% 35%",
+   "pill": "YOUR TURN",
+   "question": "Who wins: <t>Thor or Doom</t>?",
+   "options": [
+    "⚡ Thor",
+    "🛡️ Doom"
+   ],
+   "dur": 4.6
+  }
  ],
  "follow_text": "Follow for more Marvel news",
  "yt_title": "New Avengers: Doomsday Sneak Peek: Thor vs Doctor Doom ⚡",
  "yt_description": "A new Avengers: Doomsday sneak peek debuted on Good Morning America: Thor battles Doctor Doom, then Mister Fantastic (Pedro Pascal) confronts the villain. Doom's line: \"There is a greater plan.\"\n\nRobert Downey Jr., Anthony Mackie, Pedro Pascal and Letitia Wright sat down with GMA's Sam Champion in São Paulo, a day after their CCXP appearance. Downey described the production as \"building the airplane while we were flying,\" and Mackie called the film's scale \"bigger than I thought it would be.\" Avengers: Doomsday hits theaters December 18.\n\nWho wins, Thor or Doom? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Good Morning America / ABC News, TheWrap\n\n#shorts #AvengersDoomsday #DoctorDoom #Thor #RobertDowneyJr #PedroPascal #MisterFantastic #MCU #Marvel",
- "yt_tags": ["Avengers Doomsday", "Avengers Doomsday sneak peek", "Doctor Doom", "Thor", "Robert Downey Jr", "Pedro Pascal", "Mister Fantastic", "Good Morning America", "MCU", "Marvel"],
+ "yt_tags": [
+  "Avengers Doomsday",
+  "Avengers Doomsday sneak peek",
+  "Doctor Doom",
+  "Thor",
+  "Robert Downey Jr",
+  "Pedro Pascal",
+  "Mister Fantastic",
+  "Good Morning America",
+  "MCU",
+  "Marvel"
+ ],
  "reel_caption": "\"There is a greater plan.\" 🔥 A new Avengers: Doomsday sneak peek debuted on Good Morning America: Thor battles Doctor Doom, then Mister Fantastic (Pedro Pascal) confronts him. Robert Downey Jr. on the shoot: \"building the airplane while we were flying.\" Avengers: Doomsday hits theaters December 18.\n\nWho wins, Thor or Doom? 👇\n\nSource: Good Morning America / ABC News, TheWrap\n\n#AvengersDoomsday #DoctorDoom #Thor #RobertDowneyJr #PedroPascal #MCU #Marvel"
 }

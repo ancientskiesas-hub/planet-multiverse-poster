@@ -26,7 +26,8 @@ short.json:
   "music": "assets/music/other.mp3",             # optional; default = the PM news bed (assets/music/pm_news_bed.py)
   "music_volume": 0.4                            # optional
 }
-Per beat: "pos" (object-position for cover crops), "fit": "contain" | "cover" (default: auto by shape).
+Per beat: "sub" (optional smaller body line(s) under the headline, like the carousel's sub text; fades in 0.6 s after it),
+"pos" (object-position for cover crops), "fit": "contain" | "cover" (default: auto by shape).
 Writes <slug>/short.mp4 and <slug>/preview-1..4.png.
 """
 import base64, json, math, mimetypes, os, pathlib, re, subprocess, sys, tempfile, wave
@@ -68,7 +69,7 @@ for n in names:
     with Image.open(img_dir / n) as im:
         ASPECT[n] = im.width / im.height
 for b in beats:
-    for k in ("headline", "question"):
+    for k in ("headline", "question", "sub"):
         if k in b:
             b[k] = fmt(b[k])
     b.setdefault("pill", spec.get("pill", "MARVEL NEWS"))
@@ -104,6 +105,8 @@ body{{width:{W}px;height:{H}px;overflow:hidden;color:#fff;font-family:'Inter Dis
   font:900 44px/140px 'Inter Display';text-align:center;opacity:0;z-index:5;
   left:{W/2-75}px;top:{(PANEL[1]+PANEL[3])/2-75}px}}
 .head{{position:absolute;left:66px;right:66px;top:1150px;font:800 78px/1.08 'Inter Display';letter-spacing:-1.5px;opacity:0}}
+.head.hassub{{font-size:68px}}
+.head .sub{{font:500 42px/1.32 'Inter Display';letter-spacing:-0.3px;margin-top:30px;color:#e6f2f5}}
 .t{{color:#2ee0c4}}
 .poll{{position:absolute;left:66px;right:66px;top:1150px;opacity:0;text-align:center}}
 .poll .q{{font:800 84px/1.05 'Inter Display';letter-spacing:-2px}}
@@ -194,10 +197,12 @@ window.render = function (t) {{
     document.getElementById('arrow').style.transform = `translateY(${{Math.abs(Math.sin(lt * 4)) * 14}}px)`;
   }} else {{
     poll.style.opacity = 0;
-    let hs = b.start, h = b.headline;
-    if (b.keep_text) {{ let j = cur; while (j > 0 && B[j].keep_text) j--; hs = B[j].start; h = B[j].headline; }}
-    head.innerHTML = h; const k = ease((t - hs) / 0.45);
+    let hs = b.start, h = b.headline, sb = b.sub;
+    if (b.keep_text) {{ let j = cur; while (j > 0 && B[j].keep_text) j--; hs = B[j].start; h = B[j].headline; sb = B[j].sub; }}
+    head.innerHTML = h + (sb ? `<div class="sub">${{sb}}</div>` : ''); head.classList.toggle('hassub', !!sb);
+    const k = ease((t - hs) / 0.45);
     head.style.opacity = k; head.style.transform = `translateY(${{(1 - k) * 26}}px)`;
+    const se = head.querySelector('.sub'); if (se) {{ const sk = ease((t - hs - 0.6) / 0.45); se.style.opacity = sk; se.style.transform = `translateY(${{(1 - sk) * 18}}px)`; }}
   }}
   // end card: Follow -> tap -> Following + confetti
   const end = document.getElementById('end'), btn = document.getElementById('btn'), tap = document.getElementById('tap');
@@ -276,6 +281,8 @@ def make_audio(path):
                 bleep(b["start"] + 0.45 + i * 0.35, 600 + 60 * i)
         elif not b.get("keep_text"):
             thump(b["start"] + 0.02)
+            if b.get("sub"):
+                thump(b["start"] + 0.62, 0.12)
         if b["type"] == "opener":
             bleep(b["start"] + 0.4, 700, 0.1)
     thump(END_START)
