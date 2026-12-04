@@ -1,0 +1,29 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Hemsworth <t>rushed</t> at Doomsday event",
+  "size": 54,
+  "sub": "A man jumped a barrier and charged at Chris Hemsworth mid-interview on the Gold Coast. Security stopped him, and Hemsworth checked on reporter Angela Bishop.",
+  "panels": [{"img": "event.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "<t>Chaos</t> on the Gold Coast",
+   "size": 70,
+   "sub": "A man charged at Chris Hemsworth during a 10 News interview at a Doomsday promo event. Security restrained him. \"I thought I was getting a cuddle and then it was chaos,\" Hemsworth said.",
+   "img": "event.jpg",
+   "fit": "cover",
+   "pos": "60% 40%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Thor <t>keeps his cool</t>",
+   "size": 70,
+   "sub": "Hemsworth put an arm out to shield Bishop, then checked she was OK. Should stars get more security on press tours? 👇",
+   "img": "thor.jpg",
+   "fit": "cover",
+   "pos": "55% 30%"
+  }
+ ]
+}
