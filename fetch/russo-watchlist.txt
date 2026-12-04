@@ -1,0 +1,7 @@
+cbm-banner.jpg https://comicbookmovie.com/images/articles/banners/avengers-doomsday-directors-reveal-only-two-mcu-projects-fans-need-to-watch-before-december-18-ab231335.jpg
+doom-sentinels.jpg https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/doctor-doom-raising-the-sentinels-in-avengers-doomsday-trailer.jpg?q=90&fit=crop&w=1600&dpr=1
+doomsday-poster.jpg https://static0.srcdn.com/wordpress/wp-content/uploads/sharedimages/2026/11/avengers_-doomsday-poster.jpg?q=90&fit=contain&w=1000
+loki-page.html https://www.marvel.com/articles/tv-shows/loki-season-2-ending
+loki-stills.html https://comicbookmovie.com/tv/marvel/loki/loki-may-be-the-sacred-timelines-last-hope-in-awesome-new-season-2-stills-a204712
+endgame-page.html https://www.marvel.com/movies/avengers-endgame
+loki-wrap.html https://thewrap.com/loki-tom-hiddleston-season-2-interview
