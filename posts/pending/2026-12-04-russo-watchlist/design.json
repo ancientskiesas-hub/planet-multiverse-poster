@@ -1,0 +1,29 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Your Doomsday homework: <t>just two</t>",
+  "size": 54,
+  "sub": "Asked what to watch before Avengers: Doomsday, Joe Russo told The Times: \"Avengers: Endgame and Loki.\" Doomsday hits theaters December 18.",
+  "panels": [{"img": "doom-sentinels.jpg", "fit": "cover", "pos": "60% 35%"}]
+ },
+ "slides": [
+  {
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "Pre-Doomsday homework: <t>2 titles</t>",
+   "size": 60,
+   "sub": "Asked what fans should watch before Avengers: Doomsday, Joe Russo told The Times: \"Avengers: Endgame and Loki.\"",
+   "img": "endgame.jpg",
+   "fit": "cover",
+   "pos": "50% 20%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Is <t>Loki</t> enough?",
+   "size": 72,
+   "sub": "Endgame plus Loki, then Doomsday on December 18. What would you add to the list? 👇",
+   "img": "loki-s2.jpg",
+   "fit": "cover",
+   "pos": "45% 30%"
+  }
+ ]
+}
