@@ -14,6 +14,12 @@ Each hourly run (7:30 AM–9:30 PM Central) does this:
 
 3. **Add** each offered story to `posts/covered.json` as `{"slug", "title", "source_url", "status": "offered", "date"}`, then push.
 4. **Notify Matthew** with the cards for each story and the captions, numbered. Ask which ones to post.
+**Remind about unanswered stories (Matthew, Dec 4, 2026):** if he gets busy and never answers, don't let those stories quietly sit there. At the start of each run, check `posts/pending/`: any story still `"status": "offered"` in covered.json that he never approved or passed on is unanswered.
+   - **If this run has new stories to offer:** after the new numbered list, add a short section "Still waiting on you (offered earlier, no reply yet)" with the earlier stories, numbered on from the new ones. For each one, give the title and when it was offered, re-send its X card, and re-send its captions only if he asks. He can approve them by number the same way.
+   - **If this run has no new stories:** still send a short reminder message listing the unanswered stories, but only for stories you haven't reminded him about yet. Set `"reminded": "<ISO UTC time>"` in covered.json when you remind about a story, so the next run doesn't ping him about the same story every hour.
+   - Only remind about stories that are still fresh (offered within about the last 12 hours and not overtaken by newer news). Older ones: delete the pending folder and mark them `"status": "expired"` instead of reminding.
+   - When he replies with numbers, those can include reminded stories. Any reminded story he doesn't pick in that reply counts as skipped.
+
 5. **When he approves:** move each chosen folder from `posts/pending/` to `posts/approved/`. Give the first `post_at` = now, and each one after it +5 minutes (ISO UTC, e.g. `2026-12-03T15:05:00Z`). Push (the run that push starts stays open and posts each story at its `post_at`, up to 75 minutes ahead), then mark them `"status": "approved"` in covered.json. The **Post approved stories** action posts each one on time, to X + Facebook (the card) and Instagram (the carousel). Check the action's log and report what posted. Stories he passes on: delete the pending folder and mark them `"status": "skipped"`.
 
 Platform rules: the X card goes on X and Facebook only. The carousel goes on Instagram only and never includes the X card.
