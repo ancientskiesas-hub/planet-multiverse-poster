@@ -1,0 +1,5 @@
+afp-lead.jpg https://s.yimg.com/lo/mysterio/api/3352ccb027ad8a568d5e2084bb7941704318263463dc6f470c642abc6b1a9c91/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp_factcheck_us_713%2F31421cb7670ece507992b35c22abf89e.jpg_up.jpg
+afp-compare.jpg https://media.zenfs.com/en/afp_factcheck_us_713/f7d443397e34f98b58902d3c0fd484ac.jpg
+newsis.jpg https://media.zenfs.com/en/afp_factcheck_us_713/91e3945b7cfcebf10ee1f251623f5136.jpg
+sbs1.jpg https://img.sbs.co.kr/newsnet/etv/upload/2026/11/27/30001102352_1280.jpg
+sbs2.jpg https://img.sbs.co.kr/newsnet/etv/upload/2026/11/27/30001102351_1280.jpg
