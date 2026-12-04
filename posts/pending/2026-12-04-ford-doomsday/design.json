@@ -1,0 +1,35 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Harrison Ford: <t>\"What's Doomsday?\"</t>",
+  "size": 54,
+  "sub": "Asked if Red Hulk returns in Doomsday, Ford whispered \"What's 'Doomsday?'\" Asked if he'd turned red lately: \"Oh, better red than dead.\"",
+  "panels": [
+   {
+    "img": "redhulk-stills.jpg",
+    "fit": "cover",
+    "pos": "50% 30%"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "Ford: <t>\"What's Doomsday?\"</t>",
+   "size": 62,
+   "sub": "Asked by Variety if he returns as Red Hulk, he joked \"Is that tomorrow?\" Asked if he'd turned red lately: \"Oh, better red than dead.\"",
+   "img": "redhulk-stills.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Is <t>Red Hulk</t> in Doomsday?",
+   "size": 68,
+   "sub": "Marvel put Brave New World on its list of 15 titles to watch before Doomsday (Dec 18). Coy dodge or a real tease? 👇",
+   "img": "redhulk-promo.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  }
+ ]
+}
