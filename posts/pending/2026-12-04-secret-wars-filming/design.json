@@ -1,0 +1,34 @@
+{
+ "x": {
+  "pill": "RUMOR",
+  "headline": "<t>Secret Wars</t> is already filming?",
+  "size": 56,
+  "sub": "Scooper Daniel Richtman says &ldquo;DLC stuff&rdquo; has been shooting since Aug&ndash;Sept, with the main cast starting early next year. Marvel hasn't confirmed.",
+  "panels": [
+   {
+    "img": "sw.jpg"
+   }
+  ],
+  "sub_top": 470
+ },
+ "slides": [
+  {
+   "pill": "RUMOR",
+   "headline": "<t>Secret Wars</t> is already rolling?",
+   "size": 70,
+   "sub": "Daniel Richtman says &ldquo;DLC stuff&rdquo; has been filming since August&ndash;September, and the main cast starts early next year. Not confirmed by Marvel.",
+   "img": "mask.png",
+   "fit": "cover",
+   "pos": "50% 50%",
+   "sub_top": 1050
+  },
+  {
+   "pill": "RUMOR · YOUR TURN",
+   "headline": "Doomsday first, then <t>Secret Wars</t>",
+   "size": 66,
+   "sub": "Doomsday hits Dec 18. Secret Wars is set for Dec 17, 2027. Who do you want back for the finale? 👇",
+   "img": "doom.jpg",
+   "sub_top": 1050
+  }
+ ]
+}
