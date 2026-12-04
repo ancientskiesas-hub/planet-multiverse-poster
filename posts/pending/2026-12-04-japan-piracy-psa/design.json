@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Marvel Japan's <t>anti-piracy</t> PSA",
+  "size": 58,
+  "sub": "Japan's famous 'NO MORE Movie Thief' camera-head teams up with the Avengers to warn: record the movie and you could get up to 10 years.",
+  "panels": [{"img": "psa.jpg"}],
+  "sub_top": 470
+ },
+ "slides": [
+  {
+   "pill": "MARVEL JAPAN",
+   "headline": "Don't film <t>Doomsday</t>",
+   "size": 76,
+   "sub": "Japan's 'NO MORE Movie Thief' mascots team up with the Avengers in a new anti-piracy PSA ahead of the Dec 18 release.",
+   "img": "psa.jpg",
+   "sub_top": 970
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Up to <t>10 years</t> in prison",
+   "size": 72,
+   "sub": "Recording in theaters can mean up to 10 years, a ¥10 million fine, or both. Best Marvel promo this week? 👇",
+   "img": "doom.jpg",
+   "fit": "cover",
+   "pos": "75% 40%",
+   "sub_top": 970
+  }
+ ]
+}

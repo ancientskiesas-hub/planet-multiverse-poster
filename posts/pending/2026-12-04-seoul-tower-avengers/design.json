@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Seoul's tower didn't crack. It's <t>Avengers</t>",
+  "size": 54,
+  "sub": "Viral posts claimed N Seoul Tower had ruptured. AFP: it's an Avengers: Doomsday promo balloon being installed.",
+  "panels": [{"img": "tower.png", "fit": "cover", "pos": "50% 40%"}],
+  "sub_top": 500
+ },
+ "slides": [
+  {
+   "pill": "SEOUL, KOREA",
+   "headline": "Not a crack. An <t>Avengers</t> promo",
+   "size": 72,
+   "sub": "Viral posts said N Seoul Tower had ruptured. AFP found it's a Doomsday promo balloon, covered briefly due to strong winds.",
+   "img": "tower.png",
+   "fit": "cover",
+   "pos": "50% 40%",
+   "sub_top": 1030
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Korea is <t>all in</t> on Doomsday",
+   "size": 68,
+   "sub": "263,000 presales one day in. Evans, Hemsworth and Feige visit Seoul Dec 7–8. Korea opens Dec 16. Would you go opening day? 👇",
+   "img": "doom-korea.jpg",
+   "sub_top": 960
+  }
+ ]
+}
