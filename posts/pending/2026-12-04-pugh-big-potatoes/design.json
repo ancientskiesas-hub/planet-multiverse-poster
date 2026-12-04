@@ -1,0 +1,32 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Yelena wants the <t>big potatoes</t>",
+  "size": 58,
+  "sub": "New Marvel promo: Florence Pugh gets a platter of big potatoes, a callback to Yelena's \"big potato\" line in Brand New Day. Doomsday is two weeks out.",
+  "panels": [
+   {
+    "img": "potatoes.jpg",
+    "fit": "contain"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "Yelena wants the <t>big potatoes</t> 🥔",
+   "size": 62,
+   "sub": "Marvel's new promo hands Florence Pugh a platter of big potatoes, calling back Yelena's \"big potato\" line to Spider-Man in Brand New Day.",
+   "img": "potatoes.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Is Doom a <t>big potato</t> problem?",
+   "size": 64,
+   "sub": "Avengers: Doomsday hits theaters December 18. How big does Yelena's role get? 👇",
+   "img": "yelena.jpg",
+   "fit": "contain"
+  }
+ ]
+}
