@@ -1,0 +1,10 @@
+yt.html https://www.youtube.com/shorts/3KlSDsULsyg
+max.jpg https://i.ytimg.com/vi/3KlSDsULsyg/maxresdefault.jpg
+oar2.jpg https://i.ytimg.com/vi/3KlSDsULsyg/oar2.jpg
+hq720.jpg https://i.ytimg.com/vi/3KlSDsULsyg/hq720.jpg
+f1.jpg https://i.ytimg.com/vi/3KlSDsULsyg/maxres1.jpg
+f2.jpg https://i.ytimg.com/vi/3KlSDsULsyg/maxres2.jpg
+f3.jpg https://i.ytimg.com/vi/3KlSDsULsyg/maxres3.jpg
+s1.jpg https://i.ytimg.com/vi/3KlSDsULsyg/sd1.jpg
+s2.jpg https://i.ytimg.com/vi/3KlSDsULsyg/sd2.jpg
+s3.jpg https://i.ytimg.com/vi/3KlSDsULsyg/sd3.jpg
