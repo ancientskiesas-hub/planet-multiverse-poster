@@ -29,6 +29,8 @@ Platform rules: the X card goes on X and Facebook only. The carousel goes on Ins
 
 ## Daily Shorts (two a day: 12:00 PM and 3:30 PM Central)
 
+**Missed Shorts reminder (Matthew, Dec 4, 2026):** at the START of every run (each hourly news run and each Shorts run), check `shorts/pending/`. Any Short still sitting there means Matthew hasn't answered it yet. Open that run's message with a short reminder for each one: its title, which slot it was built for, that the slot has passed (if it has) so it will go up 5 minutes after he approves or at a time he picks, and "Approve, change something, or skip?". Resend its short.mp4 with SendUserFile. Do this even if the run has nothing else to send (a news run with no news still sends the reminder). A pending Short in the Shorts run does NOT stop that run from building the new slot's Short; build it as well and space the post times at least ~90 minutes apart.
+
 **Format change (Matthew, Dec 4, 2026): Shorts are the carousel, animated.** The old one-line-per-beat Shorts were too vague. Every text beat now carries the same info as the matching carousel slide: a punchy `headline` plus a `sub` (1–2 sentences of real detail: who, what, when, the source's key quote/fact, the release date). Each slide stays on screen **4–5 s** (`dur` 4.5–5.0; a longer sub gets 5.0). Typically: opener (with sub) → one beat per carousel slide's worth of info (3–4 beats) → poll. Total is about 28–34 s plus the end card. The rest of the house style below (pills, opener badge, poll, end card, pops, music) stays the same.
 
 Runs at about 10:30 AM and 1:30 PM pick the strongest story Matthew approved that day (posts/approved, newest first, not already in a Short; see `shorts/*/`), and build a ~15–20 s "Video no voiceover" Short:
