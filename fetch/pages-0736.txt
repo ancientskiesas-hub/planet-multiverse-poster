@@ -1,8 +1,0 @@
-shh.xml https://www.superherohype.com/feed
-cbm.xml https://www.comicbookmovie.com/rss/
-sr.xml https://screenrant.com/feed/
-cb.xml https://comicbook.com/feed/rss/
-direct.xml https://thedirect.com/rss
-cbr.xml https://www.cbr.com/feed/
-dl.xml https://deadline.com/feed/
-marvel.xml https://www.marvel.com/feeds/rss/all
