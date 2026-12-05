@@ -1,0 +1,35 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "A tribute to <t>Chadwick Boseman</t>",
+  "size": 52,
+  "sub": "Letitia Wright at CCXP: the Russos stopped filming to say they'd \"honor you and honor your brother\" and change \"the whole shot\" for Shuri. \"I miss [Chadwick] all the time.\"",
+  "panels": [
+   {
+    "img": "wright-tchalla.jpg",
+    "fit": "cover",
+    "pos": "50% 30%"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "Honoring <t>T'Challa</t>",
+   "size": 66,
+   "sub": "Letitia Wright says the Russos stopped filming to tell her: \"We wanna do something that will honor you and honor your brother, and we're gonna change the whole shot to do that.\"",
+   "img": "wright-tchalla.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Shuri carries <t>the legacy</t>",
+   "size": 64,
+   "sub": "\"I miss [Chadwick Boseman] all the time,\" Wright said. \"It was a chance to give thanks, to continue that legacy.\" How do you hope Doomsday honors T'Challa? 👇",
+   "img": "shuri-wf.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  }
+ ]
+}

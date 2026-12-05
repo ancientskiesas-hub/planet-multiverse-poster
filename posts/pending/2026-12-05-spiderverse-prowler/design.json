@@ -1,0 +1,35 @@
+{
+ "x": {
+  "pill": "BEYOND THE SPIDER-VERSE",
+  "headline": "Meet <t>the Prowler</t>",
+  "size": 58,
+  "sub": "First teaser + two new posters: Miles vs. Earth-42's Miles, \"New York's one and only Prowler.\" Full trailer plays with Spider-Man: (Brand New) Brand New Day. In theaters June 18, 2027.",
+  "panels": [
+   {
+    "img": "posters.jpg",
+    "fit": "cover",
+    "pos": "50% 40%"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "pill": "BEYOND THE SPIDER-VERSE",
+   "headline": "Miles vs. <t>Miles</t>",
+   "size": 66,
+   "sub": "Sony's first teaser and two new posters spotlight Earth-42's Miles: \"New York's one and only Prowler.\" The full trailer is playing in theaters with Spider-Man: (Brand New) Brand New Day.",
+   "img": "posters.jpg",
+   "fit": "cover",
+   "pos": "50% 40%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Can <t>Miguel</t> be trusted?",
+   "size": 66,
+   "sub": "In the trailer, per Deadline, Miguel tells the Prowler: \"I can give you what he took from you.\" The first animated film shot for IMAX hits theaters June 18, 2027. 👇",
+   "img": "miguel.jpg",
+   "fit": "cover",
+   "pos": "50% 40%"
+  }
+ ]
+}
