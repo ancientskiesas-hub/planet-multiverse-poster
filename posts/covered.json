@@ -64,7 +64,7 @@
   },
   {
     "slug": "2026-12-03-bundle-of-doom",
-    "title": "PVR Cinemas India 'Bundle of Doom' Avengers: Doomsday ~₹10,000 ($107) premium ticket backlash",
+    "title": "PVR Cinemas India 'Bundle of Doom' Avengers: Doomsday ~\u20b910,000 ($107) premium ticket backlash",
     "source_url": "https://www.superherohype.com/movies/711761-avengers-doomsday-movie-ticket-premium-price-marvel-fan-backlash",
     "status": "posted",
     "date": "2026-12-03"
@@ -190,7 +190,7 @@
   },
   {
     "slug": "2026-12-04-mu-kills-deadpool",
-    "title": "The Marvel Universe Kills Deadpool #1 (Bunn/Talajić), 5 issues, March 17, 2027",
+    "title": "The Marvel Universe Kills Deadpool #1 (Bunn/Talaji\u0107), 5 issues, March 17, 2027",
     "source_url": "https://www.cbr.com/the-marvel-universe-kills-deadpool-release-date-confirmed/",
     "status": "posted",
     "date": "2026-12-04"
@@ -218,7 +218,7 @@
   },
   {
     "slug": "2026-12-04-gma-sneak-peek",
-    "title": "New Avengers: Doomsday GMA sneak peek (Thor vs Doom, Reed confronts; 'There is a greater plan') + cast interview in São Paulo",
+    "title": "New Avengers: Doomsday GMA sneak peek (Thor vs Doom, Reed confronts; 'There is a greater plan') + cast interview in S\u00e3o Paulo",
     "source_url": "https://abcnews.com/GMA/Culture/avengers-doomsday-cast-talks-highly-anticipated-marvel-film/story?id=138653756",
     "status": "posted",
     "date": "2026-12-04"
@@ -354,6 +354,13 @@
     "slug": "2026-12-04-cerebro-returns",
     "title": "Doomsday preview: Xavier 'Take them to Cerebro' (not offered: secondhand via The Direct, preview footage already covered)",
     "source_url": "https://comicbook.com/movies/news/avengers-doomsday-confirms-a-major-piece-of-x-men-lore-is-back-for-new-movie/",
+    "status": "skipped",
+    "date": "2026-12-04"
+  },
+  {
+    "slug": "2026-12-03-jim-lee-marvel",
+    "title": "Liefeld predicts Jim Lee drawing X-Men for Marvel by end of 2027 (not offered: Dec 3, speculation)",
+    "source_url": "https://cosmicbook.news/jim-lee-marvel",
     "status": "skipped",
     "date": "2026-12-04"
   }
