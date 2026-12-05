@@ -1,0 +1,25 @@
+{
+ "x": {
+  "pill": "BOX OFFICE",
+  "headline": "Nearly <t>₹100 crore</t> in India presales",
+  "size": 58,
+  "sub": "Avengers: Doomsday's opening-weekend advance sales in India are near ₹100 crore gross, with 12 days still to go.",
+  "panels": [{"img": "team.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "BOX OFFICE",
+   "headline": "India presales near <t>₹100 crore</t>",
+   "size": 68,
+   "sub": "12 days out, Doomsday's 4-day opening weekend has sold over 1.4 million tickets across 18,800+ shows in India (Sacnilk).",
+   "img": "team.jpg"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Doom arrives <t>Dec 17</t>",
+   "size": 72,
+   "sub": "India gets it a day before the US. Got your tickets yet? 👇",
+   "img": "doom.jpg"
+  }
+ ]
+}
