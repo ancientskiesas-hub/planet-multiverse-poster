@@ -1,0 +1,27 @@
+{
+ "x": {
+  "pill": "BOX OFFICE",
+  "headline": "<t>500,000</t> presales in Korea",
+  "size": 60,
+  "sub": "Avengers: Doomsday passed 500,000 advance tickets in South Korea just four days after bookings opened.",
+  "panels": [{"img": "korea-poster.png", "fit": "contain"}]
+ },
+ "slides": [
+  {
+   "pill": "BOX OFFICE",
+   "headline": "<t>500,000</t> presales in 4 days",
+   "size": 66,
+   "sub": "Doomsday hit 500,199 advance tickets in South Korea on Dec 6 (KOBIS). Disney Korea says that's 8 days faster than Spider-Man: Brand New Day, this year's presales leader.",
+   "img": "korea-poster.png",
+   "fit": "contain"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Doom vs Dune on <t>Dec 16</t>",
+   "size": 66,
+   "sub": "Korea gets Doomsday first in the world, the same day as Dune: Part Three (~196K presales). Which are you seeing first? 👇",
+   "img": "vs-dune.png",
+   "fit": "contain"
+  }
+ ]
+}
