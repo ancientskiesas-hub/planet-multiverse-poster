@@ -1,0 +1,75 @@
+{
+ "pill": "AVENGERS: DOOMSDAY",
+ "follow_text": "Follow for more Marvel news",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "korea-poster.png",
+   "right": "doom.jpg",
+   "left_pos": "50% 30%",
+   "right_pos": "50% 30%",
+   "badge": "500K",
+   "pill": "BOX OFFICE",
+   "headline": "<t>500,000</t> tickets in 4 days",
+   "sub": "Avengers: Doomsday just passed 500,000 advance tickets in South Korea, only four days after bookings opened.",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "team.jpg",
+   "fit": "cover",
+   "pos": "50% 40%",
+   "pill": "RECORD PACE",
+   "headline": "<t>130,000</t> in 3 hours",
+   "sub": "It sold over 130,000 tickets in the first three hours and over 320,000 in the first 24. KOBIS counted 500,199 on Dec 6.",
+   "dur": 5.0
+  },
+  {
+   "type": "text",
+   "img": "doom.jpg",
+   "fit": "cover",
+   "pos": "50% 30%",
+   "pill": "VS SPIDER-MAN",
+   "headline": "<t>8 days faster</t> than Spider-Man",
+   "sub": "Disney Korea says Doomsday got there 8 days faster than Spider-Man: Brand New Day, this year's presales leader in Korea.",
+   "dur": 5.0
+  },
+  {
+   "type": "text",
+   "img": "korea-poster.png",
+   "fit": "cover",
+   "pos": "50% 35%",
+   "pill": "DECEMBER 16",
+   "headline": "Korea sees it <t>first</t>",
+   "sub": "Korea gets Doomsday first in the world on Dec 16, the same day Dune: Part Three opens there (about 196,000 presales).",
+   "dur": 5.0
+  },
+  {
+   "type": "poll",
+   "img": "vs-dune.png",
+   "pos": "50% 40%",
+   "pill": "YOUR TURN",
+   "question": "Which are you seeing <t>first</t>?",
+   "options": [
+    "💥 Doomsday",
+    "🏜️ Dune 3"
+   ],
+   "dur": 4.6
+  }
+ ],
+ "yt_title": "Avengers: Doomsday Sells 500,000 Tickets in Korea in 4 Days 🔥",
+ "yt_description": "Avengers: Doomsday just passed 500,000 advance tickets in South Korea, only four days after bookings opened.\n\nAccording to Korea's integrated box office network (KOBIS), presales hit 500,199 on December 6. The film sold over 130,000 tickets in the first three hours and over 320,000 in the first 24 hours. Disney Korea says that's 8 days faster than Spider-Man: Brand New Day, which holds this year's top presales in Korea.\n\nKorea gets Avengers: Doomsday first in the world on December 16, the same day Dune: Part Three opens there (about 196,000 presales so far). Doom or Dune first? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Sports Kyunghyang, Edaily\n\n#shorts #AvengersDoomsday #BoxOffice #DoctorDoom #MCU #Marvel #MarvelStudios #Korea",
+ "yt_tags": [
+  "Avengers Doomsday",
+  "Avengers Doomsday box office",
+  "Avengers Doomsday presales",
+  "Avengers Doomsday Korea",
+  "Doctor Doom",
+  "Spider-Man Brand New Day",
+  "Dune Part Three",
+  "box office",
+  "Marvel",
+  "MCU"
+ ],
+ "reel_caption": "Avengers: Doomsday just passed 500,000 advance tickets in South Korea, only four days after bookings opened 🔥\n\nKOBIS counted 500,199 on December 6: over 130,000 in the first three hours and over 320,000 in the first 24 hours. Disney Korea says that's 8 days faster than Spider-Man: Brand New Day, this year's presales leader in Korea.\n\nKorea gets Doomsday first in the world on December 16, the same day as Dune: Part Three (about 196,000 presales). Doom or Dune first? 👇\n\nSource: Sports Kyunghyang, Edaily\n\n#AvengersDoomsday #BoxOffice #DoctorDoom #MCU #Marvel #MarvelStudios #Korea"
+}
