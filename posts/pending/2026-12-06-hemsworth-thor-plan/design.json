@@ -1,0 +1,35 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "No more <t>goofy Thor</t>",
+  "size": 56,
+  "sub": "Chris Hemsworth: \"The tone of this film was incredibly different.\" And on Thor crying in Deadpool & Wolverine: \"Apparently there is a plan.\"",
+  "panels": [
+   {
+    "img": "thor-lightning.jpg",
+    "fit": "cover",
+    "pos": "50% 30%"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "No more <t>goofy Thor</t>",
+   "size": 66,
+   "sub": "Chris Hemsworth told The Age & SMH: \"The tone of this film was incredibly different.\" The Russos were \"a lot more curated and specific\" about Thor's lines. No improv this time.",
+   "img": "thor-lightning.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Why was Thor <t>crying?</t>",
+   "size": 64,
+   "sub": "On Thor's tears over Deadpool in Deadpool & Wolverine: \"I don't know and I'm waiting to find out. Apparently there is a plan, and there is a story behind it.\" Your theory? 👇",
+   "img": "thor-forest.jpg",
+   "fit": "cover",
+   "pos": "40% 50%"
+  }
+ ]
+}
