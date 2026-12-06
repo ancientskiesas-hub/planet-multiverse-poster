@@ -582,7 +582,8 @@
   "title": "Hemsworth to The Age/SMH: Doomsday tone 'incredibly different', no goofy Thor; Thor crying in D&W 'Apparently there is a plan'",
   "source_url": "https://cosmicbook.news/hemsworth-thor",
   "status": "offered",
-  "date": "2026-12-06"
+  "date": "2026-12-06",
+  "reminded": "2026-12-06T21:50:00Z"
  },
  {
   "slug": "2026-12-06-doomsday-rome-footage-desc",
@@ -602,6 +603,41 @@
   "slug": "2026-12-06-hemsworth-gatecrasher-charged",
   "title": "Hemsworth gatecrasher Johnson Wen charged, court Jan 4 (not offered: charge reported Dec 4 by ABC, rushed story already posted)",
   "source_url": "https://cosmicbook.news/wen-charged",
+  "status": "skipped",
+  "date": "2026-12-06"
+ },
+ {
+  "slug": "2026-12-06-hemsworth-cillian-doom",
+  "title": "Hemsworth to Pedestrian.TV on Cillian Murphy-as-Doom fan theory: 'I actually don't know if that's true or not... I love Cillian'",
+  "source_url": "https://screenrant.com/avengers-doomsday-cillian-murphy-doctor-doom-theory-chris-hemsworth-response/",
+  "status": "offered",
+  "date": "2026-12-06"
+ },
+ {
+  "slug": "2026-12-06-bnd-rerelease-boxoffice",
+  "title": "BND extended cut re-release adds $5M (5th); $964.1M domestic (biggest domestic ever), $2.5B+ worldwide (AP)",
+  "source_url": "https://abcnews.com/Entertainment/wireStory/hunger-games-leads-slow-post-holiday-box-office-138706605",
+  "status": "offered",
+  "date": "2026-12-06"
+ },
+ {
+  "slug": "2026-12-06-doomsday-final-trailer-artsshelf",
+  "title": "Arts Shelf: Doomsday final trailer and poster released (not offered: rewrite of earlier final trailer, not new)",
+  "source_url": "https://theartsshelf.com/2026/12/06/avengers-doomsday-final-trailer-and-poster-released-by-marvel-studios/",
+  "status": "skipped",
+  "date": "2026-12-06"
+ },
+ {
+  "slug": "2026-12-01-russo-no-cliffhanger",
+  "title": "The Direct: Anthony Russo says Doomsday won't end on Infinity War-style cliffhanger (SFX) (not offered: Dec 1, not fresh)",
+  "source_url": "https://thedirect.com/article/anthony-russo-avengers-doomsday-cliffhanger-infinity-war",
+  "status": "skipped",
+  "date": "2026-12-06"
+ },
+ {
+  "slug": "2026-12-02-you-quiz-evans-hemsworth",
+  "title": "Evans & Hemsworth to appear on You Quiz on the Block Dec 16 (not offered: Dec 2, Seoul visit already covered)",
+  "source_url": "https://www.hellokpop.com/news/chris-evans-and-chris-hemsworth-to-join-you-quiz-on-the-block-to-promote-avengers-doomsday-in-south-korea/",
   "status": "skipped",
   "date": "2026-12-06"
  }
