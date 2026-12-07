@@ -1,0 +1,25 @@
+{
+ "x": {
+  "pill": "KEVIN FEIGE",
+  "headline": "<t>No AI</t> in Avengers: Doomsday",
+  "size": 56,
+  "sub": "Feige told Korea's YTN that Marvel hasn't used generative AI in its films. \"We have no interest in AI-generated script or story or performance.\"",
+  "panels": [{"img": "feige-doomsday.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "KEVIN FEIGE ON AI",
+   "headline": "<t>Zero AI</t> in Doomsday",
+   "size": 62,
+   "sub": "Feige told YTN that Marvel hasn't used AI in its films: \"We have no interest in AI-generated script or story or performance.\"",
+   "img": "feige-doomsday.jpg", "fit": "cover", "pos": "42% 40%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "But the door <t>isn't closed</t>",
+   "size": 58,
+   "sub": "He's open to AI \"creative tools that can advance the art form\" one day, but says Marvel hasn't figured that out yet. Good call, or should Marvel rule it out for good? 👇",
+   "img": "steve.jpg", "fit": "cover", "pos": "55% 35%"
+  }
+ ]
+}
