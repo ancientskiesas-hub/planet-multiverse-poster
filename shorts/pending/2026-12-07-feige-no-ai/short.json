@@ -1,0 +1,62 @@
+{
+ "pill": "AVENGERS: DOOMSDAY",
+ "follow_text": "Follow for more Marvel news",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "feige.jpg",
+   "right": "feige-doomsday.jpg",
+   "left_pos": "50% 35%",
+   "right_pos": "45% 40%",
+   "badge": "AI?",
+   "pill": "KEVIN FEIGE ON AI",
+   "headline": "<t>Zero AI</t> in Doomsday",
+   "sub": "Marvel Studios boss Kevin Feige told Korea's YTN that Marvel hasn't used generative AI in its films, Avengers: Doomsday included.",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "steve.jpg",
+   "fit": "cover",
+   "pos": "55% 35%",
+   "pill": "NO AI ACTORS",
+   "headline": "No AI <t>scripts</t> or <t>performances</t>",
+   "sub": "\"We have no interest in AI-generated script or story or performance,\" Feige said.",
+   "dur": 4.6
+  },
+  {
+   "type": "text",
+   "img": "trio.jpg",
+   "fit": "cover",
+   "pos": "50% 30%",
+   "pill": "WHY IT'S TOUCHY",
+   "headline": "\"It's <t>very sensitive</t>\"",
+   "sub": "Feige said there's a sense AI \"will replace all of us,\" and Marvel has no interest in that.",
+   "dur": 4.6
+  },
+  {
+   "type": "text",
+   "img": "feige-doomsday.jpg",
+   "fit": "cover",
+   "pos": "42% 40%",
+   "pill": "THE DOOR'S OPEN",
+   "headline": "But <t>not ruled out</t>",
+   "sub": "Marvel is interested in AI \"creative tools that can advance the art form\" and may use them once it figures that out. Feige says it hasn't yet.",
+   "dur": 5.0
+  },
+  {
+   "type": "poll",
+   "img": "feige.jpg",
+   "pos": "50% 35%",
+   "pill": "YOUR TURN",
+   "question": "Should Marvel ever use AI tools?",
+   "options": ["✅ Maybe", "🚫 Never"],
+   "colors": ["#2ee0c4", "#ff5a6a"],
+   "dur": 4.6
+  }
+ ],
+ "yt_title": "Kevin Feige: No AI in Avengers: Doomsday (But Maybe Later)",
+ "yt_description": "Marvel Studios boss Kevin Feige says no generative AI was used in Avengers: Doomsday. Speaking to Korea's YTN during the Doomsday press tour, Feige said Marvel hasn't used AI in its films and has \"no interest in AI-generated script or story or performance.\"\n\nHe called AI \"very sensitive,\" pointing to the sense that it will replace everyone. But he didn't shut the door: Marvel is interested in AI creative tools that can advance the art form, and may use them once it figures that out, which he says it hasn't yet.\n\nAvengers: Doomsday hits theaters December 18. Should Marvel ever use AI tools? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: YTN, via Kotaku and SuperHeroHype\n\n#shorts #AvengersDoomsday #KevinFeige #MarvelStudios #MCU #Marvel",
+ "yt_tags": ["Avengers Doomsday", "Kevin Feige", "Kevin Feige AI", "Marvel AI", "Marvel Studios", "Avengers Doomsday AI", "Doctor Doom", "MCU", "Marvel"],
+ "reel_caption": "No AI in Avengers: Doomsday 🎬\n\nKevin Feige told Korea's YTN that Marvel hasn't used generative AI in its films: \"We have no interest in AI-generated script or story or performance.\"\n\nBut he didn't rule out AI \"creative tools that can advance the art form\" later, saying Marvel hasn't figured that out yet.\n\nShould Marvel ever use AI tools? 👇\n\nSource: YTN, via Kotaku and SuperHeroHype\n\n#AvengersDoomsday #KevinFeige #MarvelStudios #MCU #Marvel #Avengers"
+}
