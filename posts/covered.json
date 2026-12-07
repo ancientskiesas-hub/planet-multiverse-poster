@@ -729,5 +729,19 @@
     "source_url": "https://www.thewrap.com/creative-content/movies/the-simpsons-vs-the-future-the-movie-title-release-date/",
     "status": "approved",
     "date": "2026-12-07"
+  },
+  {
+    "slug": "2026-12-07-feige-10-year-agenda",
+    "title": "SuperHeroHype: Feige sets 10-year MCU agenda beyond Doomsday (not offered: rewrite of Seoul presser coverage, already covered)",
+    "source_url": "https://www.superherohype.com/movies/712741-kevin-feige-10-year-mcu-agenda-avengers-doomsday",
+    "status": "skipped",
+    "date": "2026-12-07"
+  },
+  {
+    "slug": "2026-12-06-thor5-loki-rumor",
+    "title": "Rumor: Thor 5 moving forward with Hiddleston's Loki, without Waititi (MyTimeToShineHello via CBM) (not offered: single-insider rumor, Dec 6)",
+    "source_url": "https://www.disneyfanatic.com/marvel-reportedly-planning-thor-and-loki-reunion-beyond-avengers-doomsday-cj1/",
+    "status": "skipped",
+    "date": "2026-12-07"
   }
 ]
