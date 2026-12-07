@@ -1,4 +1,0 @@
-mtn1.jpg https://files.mtn.co.kr/article-asset/2026/12/07/705a5f9a-6120-42f4-803b-8cb8181d66b7.jpg
-mtn2.jpg https://files-image.mtn.co.kr/K8eDP1DijD/article-asset/2026/12/07/050948b2-7006-44b1-a7c1-5338ba05213d.jpg?type=w&w=912&extopt=0
-mk.png https://wimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.426b76a6f7ed43178f1cf0538b05703c_P1.png
-isp.jpg https://isp.edailystatic.com/data/isp/image/2026/12/07/isp20261207000093.1280x.8.jpg
