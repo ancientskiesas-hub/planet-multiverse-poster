@@ -1,0 +1,32 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "<t>Cap</t>, <t>Thor</t> & Feige hit <t>Seoul</t>",
+  "size": 56,
+  "sub": "Chris Evans, Chris Hemsworth and Kevin Feige held the Doomsday press conference in Seoul this morning. It's Hemsworth's first official Korea visit for a film. Korea gets Doomsday first: Dec 16.",
+  "panels": [{"img": "isp.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "LIVE FROM SEOUL",
+   "headline": "Finger hearts from <t>Cap</t> & <t>Thor</t>",
+   "size": 60,
+   "sub": "Evans, Hemsworth and Kevin Feige faced the Korean press at the Conrad Seoul on Dec 7. Korea opens Avengers: Doomsday on Dec 16, the first country in the world.",
+   "img": "mtn1.jpg", "fit": "cover", "pos": "50% 40%"
+  },
+  {
+   "pill": "HEMSWORTH ON THOR",
+   "headline": "A more <t>mature Thor</t> this time",
+   "size": 58,
+   "sub": "Hemsworth said the earlier films leaned on comedy, but Doomsday shows a more grown-up Thor, with a cold side as a leader and a father. Since 2012, he said, they've all built careers and had kids.",
+   "img": "mk.png", "fit": "cover", "pos": "50% 35%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Ready for <t>Doomsday</t>?",
+   "size": 60,
+   "sub": "Evans said hearing Robert Downey Jr. was coming back is what got him to return. Doomsday hits U.S. theaters Dec 18. Who are you most excited to see? 👇",
+   "img": "isp.jpg", "fit": "cover", "pos": "70% 60%"
+  }
+ ]
+}

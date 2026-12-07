@@ -669,13 +669,21 @@
   "title": "RDJ surprises ~3,000 fans at Rome Doomsday fan event (Terme di Caracalla): 'Il Dottor Doom è qui' (Adnkronos)",
   "source_url": "https://www.adnkronos.com/spettacoli/robert-downey-jr-sorpresa-a-roma-per-avengers-doomsday-video_3FhyDOJGf4jn0iyDJ0gHlh",
   "status": "offered",
-  "date": "2026-12-06"
+  "date": "2026-12-06",
+  "reminded": "2026-12-07T02:50:00Z"
  },
  {
   "slug": "2026-12-06-evans-hemsworth-korea-arrival",
   "title": "Evans & Hemsworth reportedly arrived in Korea Sunday (not offered: single caption-only source, conflicts with Dec 7 schedule; wait for press conference coverage)",
   "source_url": "https://www.byteseu.com/2572443/",
   "status": "skipped",
+  "date": "2026-12-06"
+ },
+ {
+  "slug": "2026-12-07-seoul-presser",
+  "title": "Evans, Hemsworth & Feige Doomsday Seoul press conference (Dec 7 KST); Hemsworth's first official Korea film visit; 'more mature Thor' (MTN, MK Sports, Ilgan)",
+  "source_url": "https://news.mtn.co.kr/article/2026120711240016749",
+  "status": "offered",
   "date": "2026-12-06"
  }
 ]
