@@ -1,0 +1,38 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Steve Rogers is <t>still worthy</t>",
+  "size": 56,
+  "sub": "Marvel Studios dropped a new Doomsday clip: Thor reunites with Steve on the Fantastic Four's ship, tests him with Mjolnir, and Steve calls the hammer to his hand.",
+  "panels": [ { "img": "thor-ff-ship.jpg" } ]
+ },
+ "slides": [
+  {
+   "pill": "NEW CLIP",
+   "headline": "Steve Rogers is <t>still worthy</t>",
+   "size": 60,
+   "sub": "Marvel Studios just released a new Avengers: Doomsday clip of Thor and Steve Rogers reuniting aboard the Fantastic Four's ship.",
+   "img": "thor-ff-ship.jpg",
+   "fit": "cover",
+   "pos": "50% 40%"
+  },
+  {
+   "pill": "THE MOMENT",
+   "headline": "Thor puts him to the <t>Mjolnir test</t>",
+   "size": 58,
+   "sub": "Thor isn't sure it's really Steve. He holds out Mjolnir, Steve summons it to his hand, and the two embrace. That puts the 'Steve is Loki in disguise' theory to rest.",
+   "img": "cs-thor.jpg",
+   "fit": "cover",
+   "pos": "55% 35%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "<t>11 days</t> to Doomsday",
+   "size": 60,
+   "sub": "Avengers: Doomsday hits U.S. theaters Dec 18. Did this reunion get you emotional? 👇",
+   "img": "steve.jpg",
+   "fit": "cover",
+   "pos": "55% 35%"
+  }
+ ]
+}

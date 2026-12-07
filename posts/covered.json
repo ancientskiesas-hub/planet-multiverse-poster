@@ -770,12 +770,27 @@
     "title": "Avengers: Doomsday London premiere at Olympia London, Dec 7 (RDJ, Pascal, Pugh, Kirby, Stan, Rudd, Mackie, Tatum...)",
     "source_url": "https://pagesix.com/2026/12/07/photos/avengers-doomsday-london-premiere-see-red-carpet-pics-of-florence-pugh-robert-downey-jr-and-more/",
     "status": "offered",
-    "date": "2026-12-07"
+    "date": "2026-12-07",
+    "reminded": "2026-12-07T21:39:42Z"
   },
   {
     "slug": "2026-12-07-hasbro-legends-ccxp",
     "title": "ICv2: Hasbro Spring 2027 Marvel Legends (X-Men '97 Blob, Dark Phoenix, X-Force Wolverine mask) from CCXP Brazil (not offered: single source, minor toy news)",
     "source_url": "https://icv2.com/articles/news/view/64047/hasbro-announces-spring-2027-marvel-legends-releases-two-x-men-figures",
+    "status": "skipped",
+    "date": "2026-12-07"
+  },
+  {
+    "slug": "2026-12-07-still-worthy",
+    "title": "Official Marvel Studios Doomsday clip 'Still worthy': Thor & Steve reunite on FF ship, Steve summons Mjolnir (Dec 7)",
+    "source_url": "https://comicbook.com/movies/news/steve-and-thors-full-reunion-revealed-in-avengers-doomsday-clip-and-it-debunks-that-fan-theory/",
+    "status": "offered",
+    "date": "2026-12-07"
+  },
+  {
+    "slug": "2026-12-02-social-embargo",
+    "title": "CBM: Doomsday social reactions embargo Dec 14 10pm PT (not offered: Dec 2, not fresh)",
+    "source_url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-social-media-embargo-date-and-time-revealed-and-its-surprisingly-early-a231283",
     "status": "skipped",
     "date": "2026-12-07"
   }
