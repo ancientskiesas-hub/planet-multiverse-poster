@@ -1,0 +1,32 @@
+{
+ "x": {
+  "pill": "AVENGERS: SECRET WARS",
+  "headline": "Feige: <t>Secret Wars</t> is already underway",
+  "size": 54,
+  "sub": "At the Doomsday press conference in Seoul, Kevin Feige said Marvel has \"already started work on Secret Wars, which comes out next year.\" It's still dated Dec 17, 2027.",
+  "panels": [{"img": "feige.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "KEVIN FEIGE IN SEOUL",
+   "headline": "<t>Secret Wars</t> work has started",
+   "size": 60,
+   "sub": "At the Avengers: Doomsday press conference in Seoul, Feige said: \"We've already started work on Secret Wars, which comes out next year.\"",
+   "img": "feige.jpg", "fit": "cover", "pos": "50% 35%"
+  },
+  {
+   "pill": "NO DELAY",
+   "headline": "Still set for <t>Dec 17, 2027</t>",
+   "size": 60,
+   "sub": "After recent delay rumors, the next Avengers film keeps its date, one year after Avengers: Doomsday hits theaters on Dec 18.",
+   "img": "sw-logo.jpg", "fit": "contain"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Doomsday <t>first</t>, then <t>Secret Wars</t>",
+   "size": 58,
+   "sub": "Feige was in Seoul with Chris Evans and Chris Hemsworth to promote Doomsday. Which Avengers movie are you more hyped for? 👇",
+   "img": "trio.jpg", "fit": "cover", "pos": "50% 70%"
+  }
+ ]
+}
