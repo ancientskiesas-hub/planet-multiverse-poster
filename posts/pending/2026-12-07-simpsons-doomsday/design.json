@@ -1,0 +1,41 @@
+{
+ "x": {
+  "pill": "THE SIMPSONS × MARVEL",
+  "headline": "The Simpsons <t>parody Avengers: Doomsday</t>",
+  "size": 54,
+  "sub": "The first teaser for The Simpsons vs. The Future: The Movie puts Homer in a Captain America suit and Bart in Thor's helmet. In theaters Sept. 3, 2027.",
+  "panels": [
+   {
+    "img": "wrap.jpg"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "pill": "THE SIMPSONS × MARVEL",
+   "headline": "Homer is <t>Captain America</t>",
+   "size": 62,
+   "sub": "The first teaser for The Simpsons movie sequel is a full-on Avengers: Doomsday parody, released Dec. 7.",
+   "img": "sf-intro.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "NEW TITLE",
+   "headline": "<t>Sept. 3, 2027</t> in theaters",
+   "size": 58,
+   "sub": "Full title: The Simpsons vs. The Future: The Movie, with a Doomsday-style gold title card. In theaters and IMAX, pushed back from July.",
+   "img": "fl-title.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Bart as <t>Thor</t>. Worthy?",
+   "size": 60,
+   "sub": "Who would you cast as the rest of the Springfield Avengers? 👇",
+   "img": "sf-bart-thor.jpg",
+   "fit": "cover",
+   "pos": "45% 40%"
+  }
+ ]
+}
