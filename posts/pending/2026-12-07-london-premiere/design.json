@@ -1,0 +1,33 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "<t>Doomsday</t> takes over <t>London</t>",
+  "size": 56,
+  "sub": "RDJ, Pedro Pascal, Florence Pugh, Vanessa Kirby, Sebastian Stan, Paul Rudd, Anthony Mackie and more hit the premiere at Olympia London tonight. U.S. release: Dec 18.",
+  "panels": [
+   {
+    "img": "doom-mask-poster.jpg"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "pill": "LONDON PREMIERE",
+   "headline": "The <t>Avengers</t> hit the carpet",
+   "size": 60,
+   "sub": "RDJ, Pedro Pascal, Florence Pugh, Vanessa Kirby, Sebastian Stan, Letitia Wright, Paul Rudd, Anthony Mackie, Simu Liu, Channing Tatum, Winston Duke and more walked the Doomsday premiere at Olympia London on Dec 7.",
+   "img": "doom-mask-poster.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "<t>11 days</t> until Doomsday",
+   "size": 60,
+   "sub": "Avengers: Doomsday opens in U.S. theaters Dec 18. Which Avenger are you most excited to see face Doom? 👇",
+   "img": "doom-wide.jpg",
+   "fit": "cover",
+   "pos": "70% 50%"
+  }
+ ]
+}
