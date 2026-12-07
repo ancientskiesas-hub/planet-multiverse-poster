@@ -1,0 +1,32 @@
+{
+ "x": {
+  "pill": "MARVEL COMICS",
+  "headline": "<t>Marvel Unlimited</t> ends today",
+  "size": 58,
+  "sub": "After 19 years, Marvel's digital comics service shuts down Dec 7. Its library now lives in the new Marvel Comics app powered by WEBTOON, with 35,000+ comics.",
+  "panels": [{"img": "promo.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "END OF AN ERA",
+   "headline": "<t>Marvel Unlimited</t> shuts down today",
+   "size": 58,
+   "sub": "Launched in 2007, Marvel's digital comics subscription ends Dec 7, 2026. The Marvel Comics app powered by WEBTOON, which launched Nov 16, takes over.",
+   "img": "bc-og.jpg", "fit": "contain"
+  },
+  {
+   "pill": "WHAT'S NEXT",
+   "headline": "The new app: <t>35,000+</t> comics",
+   "size": 56,
+   "sub": "Base: $9.99/mo or $69.99/yr, new issues 3 months after print. Ultimate: $12.49/mo or $99.99/yr, 30 days after print. MU refunds are automatic and prorated. Dec 21 is the last day to browse the old library.",
+   "img": "app.jpg", "fit": "contain"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Will you make the <t>switch</t>?",
+   "size": 60,
+   "sub": "Were you a Marvel Unlimited reader? Are you moving to the new app, or sticking with print? 👇",
+   "img": "promo.jpg", "fit": "contain"
+  }
+ ]
+}
