@@ -1,0 +1,71 @@
+{
+ "pill": "THE SIMPSONS × MARVEL",
+ "follow_text": "Follow for more Marvel news",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "sf-intro.jpg",
+   "right": "sf-bart-thor.jpg",
+   "left_pos": "50% 30%",
+   "right_pos": "45% 40%",
+   "badge": "D'OH",
+   "pill": "THE SIMPSONS × MARVEL",
+   "headline": "The Simpsons <t>parody Doomsday</t>",
+   "sub": "The first teaser for the Simpsons movie sequel, out today, is a full Avengers: Doomsday parody.",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "sf-intro.jpg",
+   "fit": "cover",
+   "pos": "50% 30%",
+   "pill": "CAPTAIN HOMER",
+   "headline": "Homer is <t>Captain America</t>",
+   "sub": "Shield and all, standing in a wrecked, burning city straight out of a Doomsday trailer.",
+   "dur": 4.6
+  },
+  {
+   "type": "text",
+   "img": "sf-bart-thor.jpg",
+   "fit": "cover",
+   "pos": "45% 40%",
+   "pill": "BART OF THUNDER",
+   "headline": "Bart is <t>Thor</t>",
+   "sub": "Winged helmet, long red cape and a hammer. Let's just say Homer and the hammer don't get along.",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "fl-title.jpg",
+   "fit": "contain",
+   "pill": "NEW TITLE",
+   "headline": "<t>The Simpsons vs. The Future</t>",
+   "sub": "Full title: The Simpsons vs. The Future: The Movie, revealed with a Doomsday-style gold title card.",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "fl-homer-bart.jpg",
+   "fit": "cover",
+   "pos": "50% 45%",
+   "pill": "RELEASE DATE",
+   "headline": "In theaters <t>Sept. 3, 2027</t>",
+   "sub": "In theaters and IMAX, pushed back from July 2027. The real Avengers: Doomsday opens December 18.",
+   "dur": 4.8
+  },
+  {
+   "type": "poll",
+   "img": "wrap.jpg",
+   "pos": "50% 50%",
+   "pill": "YOUR TURN",
+   "question": "Which Avengers would you rather watch?",
+   "options": ["🍩 Springfield", "🛡️ The real ones"],
+   "colors": ["#ffd23f", "#2ee0c4"],
+   "dur": 4.6
+  }
+ ],
+ "yt_title": "The Simpsons Just Parodied Avengers: Doomsday",
+ "yt_description": "The Simpsons are coming for the MCU. Disney and 20th Century Studios revealed the title of the Simpsons movie sequel: The Simpsons vs. The Future: The Movie. Its first teaser is a full Avengers: Doomsday parody, with Homer as Captain America and Bart as Thor in a wrecked, burning city, plus a gold Avengers-style title card.\n\nThe Simpsons vs. The Future: The Movie hits theaters and IMAX on September 3, 2027, pushed back from July 2027. The real Avengers: Doomsday opens December 18.\n\nWhich Avengers would you rather watch? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: TheWrap, SlashFilm, Screen Rant\n\n#shorts #TheSimpsons #AvengersDoomsday #Marvel #MCU",
+ "yt_tags": ["The Simpsons", "The Simpsons vs The Future", "Simpsons Movie 2", "Avengers Doomsday", "Avengers Doomsday parody", "Homer Captain America", "Bart Thor", "Marvel", "MCU"],
+ "reel_caption": "The Simpsons just parodied Avengers: Doomsday 😂\n\nThe first teaser for The Simpsons vs. The Future: The Movie has Homer as Captain America and Bart as Thor, with a Doomsday-style gold title card.\n\nIn theaters and IMAX September 3, 2027. Avengers: Doomsday opens December 18.\n\nWhich Avengers would you rather watch? 👇\n\nSource: TheWrap, SlashFilm, Screen Rant\n\n#TheSimpsons #AvengersDoomsday #Marvel #MCU #TheSimpsonsVsTheFuture #CaptainAmerica #Thor"
+}
