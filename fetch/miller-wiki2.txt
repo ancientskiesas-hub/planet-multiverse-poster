@@ -1,7 +1,0 @@
-ba.json https://en.wikipedia.org/api/rest_v1/page/summary/Born_Again_(comics)
-ddseries.json https://en.wikipedia.org/api/rest_v1/page/summary/Daredevil_(Marvel_Comics_series)
-ddchar.json https://en.wikipedia.org/api/rest_v1/page/summary/Daredevil_(Marvel_Comics_character)
-ddmedia.json https://en.wikipedia.org/api/rest_v1/page/media-list/Daredevil_(Marvel_Comics_series)
-elmedia.json https://en.wikipedia.org/api/rest_v1/page/media-list/Elektra_(character)
-mwf.json https://en.wikipedia.org/api/rest_v1/page/summary/Daredevil:_The_Man_Without_Fear_(comics)
-ea.jpg https://upload.wikimedia.org/wikipedia/en/1/15/Elektra-Assassin.jpg
