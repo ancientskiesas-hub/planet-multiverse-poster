@@ -1,0 +1,34 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "X-Men + Avengers form a <t>\"unified fellowship\"</t>",
+  "size": 50,
+  "sub": "A new Doomsday clip aired on Good Morning America: Beast, Cyclops, Gambit, Nightcrawler and Mystique meet Cap, Yelena and Shang-Chi at the ruined X-Mansion.",
+  "panels": [
+   {
+    "img": "xmen-mansion.jpg",
+    "fit": "contain"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "pill": "NEW CLIP",
+   "headline": "The <t>X-Men</t> meet the <t>Avengers</t>",
+   "size": 58,
+   "sub": "A new Avengers: Doomsday clip debuted on Good Morning America. After their fight, Cyclops, Beast, Gambit, Nightcrawler and Mystique face Cap, Yelena and Shang-Chi at the ruined X-Mansion.",
+   "img": "xmen-mansion.jpg",
+   "fit": "cover",
+   "pos": "55% 50%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "A <t>\"unified fellowship\"</t>",
+   "size": 58,
+   "sub": "Beast: \"It seems appropriate we experience this event as a unified fellowship.\" Then Gambit flirts with Yelena over a bottle. Doomsday hits theaters Dec 18. Does this team-up work for you? 👇",
+   "img": "gambit-yelena.jpg",
+   "fit": "cover",
+   "pos": "50% 40%"
+  }
+ ]
+}
