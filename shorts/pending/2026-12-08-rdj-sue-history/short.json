@@ -1,0 +1,80 @@
+{
+ "pill": "AVENGERS: DOOMSDAY",
+ "follow_text": "Follow for more Marvel news",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "doom-green.jpg",
+   "right": "kirby.jpg",
+   "left_pos": "50% 30%",
+   "right_pos": "50% 30%",
+   "badge": "×",
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "<t>Doom</t> and <t>Sue Storm</t> <span style=\"white-space:nowrap\">have \"history\"</span>",
+   "sub": "Robert Downey Jr. dropped the tease at Tuesday's Avengers: Doomsday press conference in London.",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "rdj-doom.jpg",
+   "fit": "cover",
+   "pos": "30% 30%",
+   "pill": "ROBERT DOWNEY JR.",
+   "headline": "\"There must be some <t>history</t>\"",
+   "sub": "\"There's a history between the Fantastic Four and Victor, which obviously means that there must be some history between Sue and Doom.\"",
+   "dur": 5.0
+  },
+  {
+   "type": "text",
+   "img": "trio-london.jpg",
+   "fit": "contain",
+   "pill": "PEDRO PASCAL",
+   "headline": "\"Me and your <t>Mrs.</t> get into it!\"",
+   "sub": "RDJ then turned to Pedro Pascal, who plays Sue's husband, Reed Richards.",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "kirby.jpg",
+   "fit": "contain",
+   "pill": "VANESSA KIRBY",
+   "headline": "\"Kind of our <t>shaman</t>\"",
+   "sub": "RDJ said Kirby was \"kind of our shaman on this film for these deep relationships\" and teased a moment that shows how \"integral\" it is.",
+   "dur": 5.0
+  },
+  {
+   "type": "poll",
+   "img": "doom-hands.jpg",
+   "fit": "cover",
+   "pos": "50% 35%",
+   "pill": "YOUR TURN",
+   "question": "What's <t>Doom's</t> history with <t>Sue?</t>",
+   "options": [
+    "💔 Old flame",
+    "⚔️ Old enemies"
+   ],
+   "colors": [
+    "#ff4fa3",
+    "#2ee0c4"
+   ],
+   "dur": 4.6
+  }
+ ],
+ "yt_title": "RDJ Says Doctor Doom and Sue Storm Have \"History\"",
+ "yt_description": "Robert Downey Jr. says Doctor Doom and Sue Storm have a past. At Tuesday's Avengers: Doomsday press conference in London, RDJ said: \"Clearly, there's a history between the Fantastic Four and Victor, which obviously means that there must be some history between Sue and Doom.\"\n\nHe then turned to Pedro Pascal, who plays Sue's husband Reed Richards: \"Me and your Mrs. get into it!\"\n\nRDJ also called Vanessa Kirby \"kind of our shaman on this film for these deep relationships\" and teased a moment that will show how \"integral\" it is.\n\nAvengers: Doomsday hits theaters December 18. What do you think Doom and Sue's history is? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Variety, The Hollywood Reporter\n\n#shorts #AvengersDoomsday #DoctorDoom #FantasticFour #SueStorm #RobertDowneyJr #VanessaKirby #PedroPascal #Marvel #MCU",
+ "yt_tags": [
+  "Avengers Doomsday",
+  "Doctor Doom",
+  "Sue Storm",
+  "Invisible Woman",
+  "Fantastic Four",
+  "Robert Downey Jr",
+  "Vanessa Kirby",
+  "Pedro Pascal",
+  "Reed Richards",
+  "Doomsday press conference",
+  "Marvel",
+  "MCU"
+ ],
+ "reel_caption": "RDJ says Doctor Doom and Sue Storm have \"history\" 👀\n\nAt Tuesday's Avengers: Doomsday press conference in London: \"There's a history between the Fantastic Four and Victor, which obviously means that there must be some history between Sue and Doom.\"\n\nThen, to Pedro Pascal: \"Me and your Mrs. get into it!\"\n\nHe also called Vanessa Kirby \"kind of our shaman on this film for these deep relationships.\"\n\nAvengers: Doomsday hits theaters December 18. What's their history? 👇\n\nSource: Variety, The Hollywood Reporter\n\n#AvengersDoomsday #DoctorDoom #FantasticFour #SueStorm #RobertDowneyJr #VanessaKirby #PedroPascal #MCU #Marvel"
+}
