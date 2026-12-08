@@ -1,0 +1,35 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Unrevealed Doomsday characters? Joe Russo: \"<t>Many.</t>\"",
+  "size": 50,
+  "sub": "The director's one-word answer to Deadline at Monday's London fan event",
+  "panels": [
+   {
+    "img": "russo.jpg",
+    "fit": "cover",
+    "pos": "50% 40%"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "pill": "JOE RUSSO",
+   "headline": "\"<t>Many</t>\" still unrevealed",
+   "size": 62,
+   "sub": "At Monday's Avengers: Doomsday fan event in London, Joe Russo was asked by Deadline if fans have seen every character in the film. His one-word answer: \"Many.\"",
+   "img": "russo.jpg",
+   "fit": "cover",
+   "pos": "50% 40%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Who do you want to <t>show up</t>?",
+   "size": 62,
+   "sub": "Avengers: Doomsday opens Dec 18. Which surprise are you hoping for? Drop your pick 👇",
+   "img": "hero.jpg",
+   "fit": "cover",
+   "pos": "45% 40%"
+  }
+ ]
+}
