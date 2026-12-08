@@ -1,7 +1,0 @@
-bornagain.json https://en.wikipedia.org/api/rest_v1/page/summary/Daredevil:_Born_Again
-elektra.json https://en.wikipedia.org/api/rest_v1/page/summary/Elektra_(character)
-ddcomic.json https://en.wikipedia.org/api/rest_v1/page/summary/Daredevil_(comic_book)
-mwf.json https://en.wikipedia.org/api/rest_v1/page/summary/Daredevil:_The_Man_Without_Fear
-elektraassassin.json https://en.wikipedia.org/api/rest_v1/page/summary/Elektra:_Assassin
-wolv.json https://en.wikipedia.org/api/rest_v1/page/summary/Wolverine_(1982_limited_series)
-ddmedia.json https://en.wikipedia.org/api/rest_v1/page/media-list/Daredevil_(comic_book)
