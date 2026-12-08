@@ -10,6 +10,7 @@ Each hourly run (7:30 AM–9:30 PM Central) does this:
    - **post.json:** `x_text` (no hashtags ever, no links), `fb_text` (hashtags OK), `ig_caption` (hashtags OK), `x_image` and `fb_image` = `x-card.png`, `ig_images` = the ig-N.png files actually rendered. Credit the source in every caption ("via GQ" / "Source: GQ").
    - **Leaks and rumors:** use the pill "LEAK" or "RUMOR" on every card, and say clearly in every caption that it's a leak or rumor.
    - Facts must match the source. Never invent quotes, dates or casting.
+**No death stories (Matthew, Dec 8, 2026):** don't offer obituaries or stories about someone dying (creators, actors, anyone). Matthew doesn't like reporting on deaths. Skip them during the scan and log them in covered.json as skipped.
 **Cross-check every story (Matthew, Dec 4, 2026):** before offering a story, confirm its key facts (who said what, dates, casting, numbers) in at least two independent sources, ideally the original source (the interview, the official post or press release) plus another reputable outlet. Check the publish date too, since search results can surface old articles as new. If a claim can't be confirmed beyond one outlet, either label it clearly (REPORT / RUMOR, naming the outlet) or don't offer it. Only send Matthew what has been checked.
 
 3. **Add** each offered story to `posts/covered.json` as `{"slug", "title", "source_url", "status": "offered", "date"}`, then push.
