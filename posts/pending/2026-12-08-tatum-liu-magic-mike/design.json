@@ -1,0 +1,29 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "<t>Shang-Chi</t> vs. <t>Gambit</t>: \"I got to dance with Magic Mike\"",
+  "size": 50,
+  "sub": "Simu Liu on his X-Mansion fight with Channing Tatum, at Tuesday's Doomsday press conference",
+  "panels": [{"img": "vs.jpg", "fit": "cover", "pos": "50% 30%"}]
+ },
+ "slides": [
+  {
+   "pill": "SHANG-CHI vs. GAMBIT",
+   "headline": "\"I got to dance with <t>Magic Mike</t>\"",
+   "size": 64,
+   "sub": "Asked at Tuesday's Doomsday press conference which set piece fans should look forward to, Simu Liu pointed to his fight with Channing Tatum's Gambit, which takes place in the X-Mansion.",
+   "img": "shangchi-trailer.jpg",
+   "fit": "cover",
+   "pos": "42% 30%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Who wins: <t>Shang-Chi</t> or <t>Gambit</t>?",
+   "size": 62,
+   "sub": "Tatum: \"We're in the highest-stakes make-believe game in the world, and I love it.\" Avengers: Doomsday opens Dec 18. Drop your pick 👇",
+   "img": "gambit-trailer.jpg",
+   "fit": "cover",
+   "pos": "40% 30%"
+  }
+ ]
+}
