@@ -1,0 +1,80 @@
+{
+ "pill": "AVENGERS: DOOMSDAY",
+ "follow_text": "Follow for more Marvel news",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "shangchi-trailer.jpg",
+   "right": "gambit-trailer.jpg",
+   "left_pos": "55% 40%",
+   "right_pos": "40% 40%",
+   "badge": "VS",
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "<t>Shang-Chi</t> vs. <t>Gambit</t>",
+   "sub": "Simu Liu just teased his Avengers: Doomsday fight with Channing Tatum's Gambit at Tuesday's press conference.",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "shangchi-trailer.jpg",
+   "fit": "cover",
+   "pos": "55% 35%",
+   "pill": "SIMU LIU",
+   "headline": "\"I got to dance with <span style=\"white-space:nowrap\"><t>Magic Mike</t>\"</span>",
+   "sub": "Asked which Doomsday set piece fans should look forward to, Liu pointed to his fight with Channing Tatum's Gambit.",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "vs.jpg",
+   "fit": "contain",
+   "pill": "THE SET PIECE",
+   "headline": "A fight in the <t>X-Mansion</t>",
+   "sub": "Shang-Chi and Gambit square off inside the <span style=\"white-space:nowrap\">X-Mansion.</span> The first Doomsday trailer already teased the two facing each other.",
+   "dur": 5.0
+  },
+  {
+   "type": "text",
+   "img": "gambit-trailer.jpg",
+   "fit": "cover",
+   "pos": "40% 35%",
+   "pill": "CHANNING TATUM",
+   "headline": "<t>Tatum</t> is all in",
+   "sub": "\"We're in the highest-stakes make-believe game in the world, and I love it.\" Avengers: Doomsday opens December 18.",
+   "dur": 5.0
+  },
+  {
+   "type": "poll",
+   "img": "vs.jpg",
+   "fit": "contain",
+   "pill": "YOUR TURN",
+   "question": "Who wins this <t>fight?</t>",
+   "options": [
+    "👊 Shang-Chi",
+    "🃏 Gambit"
+   ],
+   "colors": [
+    "#2ee0c4",
+    "#ff4fa3"
+   ],
+   "dur": 4.6
+  }
+ ],
+ "yt_title": "Shang-Chi vs. Gambit: Simu Liu Teases His Doomsday Fight",
+ "yt_description": "Shang-Chi vs. Gambit is happening in Avengers: Doomsday. At Tuesday's Doomsday press conference, Simu Liu was asked which set piece fans should look forward to. His answer: \"Well, I got to dance with Magic Mike,\" meaning Channing Tatum's Gambit. Their fight takes place in the X-Mansion, and the first Doomsday trailer already teased the two squaring off.\n\nTatum on being part of it: \"We're in the highest-stakes make-believe game in the world, and I love it.\"\n\nAvengers: Doomsday hits theaters December 18. Who wins this one, Shang-Chi or Gambit? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: The Hollywood Reporter\n\n#shorts #AvengersDoomsday #ShangChi #Gambit #SimuLiu #ChanningTatum #XMen #Marvel #MCU",
+ "yt_tags": [
+  "Avengers Doomsday",
+  "Shang-Chi vs Gambit",
+  "Shang-Chi",
+  "Gambit",
+  "Simu Liu",
+  "Channing Tatum",
+  "Magic Mike",
+  "X-Mansion",
+  "X-Men",
+  "Doomsday press conference",
+  "Marvel",
+  "MCU"
+ ],
+ "reel_caption": "Shang-Chi vs. Gambit is happening in the X-Mansion 👊🃏\n\nAsked which Avengers: Doomsday set piece fans should look forward to, Simu Liu said: \"Well, I got to dance with Magic Mike.\"\n\nChanning Tatum: \"We're in the highest-stakes make-believe game in the world, and I love it.\"\n\nAvengers: Doomsday hits theaters December 18. Who wins this one? 👇\n\nSource: The Hollywood Reporter\n\n#AvengersDoomsday #ShangChi #Gambit #SimuLiu #ChanningTatum #XMen #MCU #Marvel"
+}
