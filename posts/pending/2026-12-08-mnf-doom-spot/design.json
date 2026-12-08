@@ -1,0 +1,29 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "<t>Doom</t> crashes <t>Monday Night Football</t>",
+  "size": 52,
+  "sub": "A new Doomsday special look aired at halftime of Cowboys vs. Seahawks on ESPN, teasing the Avengers, X-Men and Fantastic Four against Doctor Doom.",
+  "panels": [{"img": "doom-mask.jpg", "fit": "cover", "pos": "50% 40%"}]
+ },
+ "slides": [
+  {
+   "pill": "MONDAY NIGHT FOOTBALL",
+   "headline": "<t>Doom</t> takes over <t>halftime</t>",
+   "size": 58,
+   "sub": "Marvel aired a new Avengers: Doomsday special look at halftime of Cowboys vs. Seahawks on ESPN. Earlier, a pre-game teaser showed RDJ's Doom moving Cowboys and Seahawks chess pieces.",
+   "img": "doom-mask.jpg",
+   "fit": "cover",
+   "pos": "50% 40%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "\"You will <t>never be ready</t>\"",
+   "size": 58,
+   "sub": "The spot lines up the Avengers, X-Men and Fantastic Four against Doctor Doom. Marvel's tagline: \"You will never be ready for what is to come.\" Doomsday hits theaters Dec 18. Who's ready? 👇",
+   "img": "doom-throne.jpg",
+   "fit": "cover",
+   "pos": "50% 35%"
+  }
+ ]
+}

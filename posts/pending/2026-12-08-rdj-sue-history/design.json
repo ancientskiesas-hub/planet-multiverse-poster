@@ -1,0 +1,29 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "RDJ: <t>Doom</t> and <t>Sue Storm</t> have \"history\"",
+  "size": 52,
+  "sub": "\"There must be some history between Sue and Doom.\" Then to Pedro Pascal: \"Me and your Mrs. get into it!\" (Doomsday press conference, London)",
+  "panels": [{"img": "trio-london.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "DOOM x THE FANTASTIC FOUR",
+   "headline": "<t>Doom</t> and <t>Sue Storm</t> have \"history\"",
+   "size": 58,
+   "sub": "At Tuesday's Doomsday press conference in London, RDJ said: \"There's a history between the Fantastic Four and Victor, which obviously means that there must be some history between Sue and Doom.\" Then to Pedro Pascal: \"Me and your Mrs. get into it!\"",
+   "img": "trio-london.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "What's <t>Doom's</t> history with <t>Sue</t>?",
+   "size": 58,
+   "sub": "RDJ says Vanessa Kirby was \"kind of our shaman\" on set and teased a moment that will show how \"integral\" it is. Doomsday opens Dec 18. What do you think happened? 👇",
+   "img": "doom-hands.jpg",
+   "fit": "cover",
+   "pos": "50% 35%"
+  }
+ ]
+}
