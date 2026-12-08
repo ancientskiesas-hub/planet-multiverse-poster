@@ -870,13 +870,29 @@
   "title": "RDJ at London Doomsday press conference: Doom & Sue Storm have 'history'; 'Me and your Mrs. get into it' to Pascal",
   "source_url": "https://variety.com/2026/film/global/robert-downey-jr-doom-sue-reed-history-avengers-doomsday-1236968561/",
   "status": "offered",
-  "date": "2026-12-08"
+  "date": "2026-12-08",
+  "reminded": "2026-12-08T14:37:35Z"
  },
  {
   "slug": "2026-12-08-mnf-doom-spot",
   "title": "Doomsday special look aired at MNF halftime (Cowboys vs Seahawks, Dec 7) + RDJ Doom chess pre-game teaser",
   "source_url": "https://comicbook.com/movies/news/nfl-drops-monday-night-football-doomsday-trailer-doctor-doom-chess-video-watch/",
   "status": "offered",
+  "date": "2026-12-08",
+  "reminded": "2026-12-08T14:37:35Z"
+ },
+ {
+  "slug": "2026-12-08-kirby-malice",
+  "title": "GamesRadar: Vanessa Kirby cites Sue Storm's Malice storyline, Sue 'fearless' in Doomsday (not offered: same London presser as pending rdj-sue-history)",
+  "source_url": "https://www.gamesradar.com/entertainment/marvel-movies/vanessa-kirby-name-drops-sue-storms-ultra-violent-malice-storyline-from-marvel-comics-saying-her-characters-brush-with-death-has-made-her-fearless-in-avengers-doomsday/",
+  "status": "skipped",
+  "date": "2026-12-08"
+ },
+ {
+  "slug": "2026-12-08-duke-jackman",
+  "title": "Screen Rant: Winston Duke 'Hugh Jackman is in it' in Betches UK two-truths-and-a-lie game (not offered: game answer, not a confirmation)",
+  "source_url": "https://screenrant.com/avengers-doomsday-hugh-jackman-wolverine-return-winston-duke-response/",
+  "status": "skipped",
   "date": "2026-12-08"
  }
 ]
