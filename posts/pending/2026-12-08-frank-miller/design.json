@@ -1,0 +1,25 @@
+{
+ "x": {
+  "pill": "IN MEMORIAM",
+  "headline": "<t>Frank Miller</t>, creator of Elektra, dies at 69",
+  "size": 54,
+  "sub": "The comics legend who redefined Daredevil died Sunday in New York. His family confirmed the news Tuesday.",
+  "panels": [{"img": "dd168.jpg", "fit": "contain"}]
+ },
+ "slides": [
+  {
+   "pill": "IN MEMORIAM",
+   "headline": "<t>Frank Miller</t> dies at 69",
+   "size": 70,
+   "sub": "The writer-artist who redefined Daredevil died Sunday in New York. On Daredevil from 1979 to 1983, he created Elektra, who debuted in Daredevil #168 (Jan. 1981).",
+   "img": "dd168.jpg", "fit": "contain"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Your favorite <t>Miller</t> story?",
+   "size": 66,
+   "sub": "In 1986 he and David Mazzucchelli made Born Again, the story Disney+'s Daredevil: Born Again is named after. Which Miller story stuck with you? 👇",
+   "img": "bornagain.jpg", "fit": "contain"
+  }
+ ]
+}
