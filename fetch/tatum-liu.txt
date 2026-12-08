@@ -1,0 +1,7 @@
+thr.jpg https://media.zenfs.com/en/the_hollywood_reporter_217/f2e74ca6a342d19f316e92a3c139b2db.jpg
+thr2.jpg https://s.yimg.com/lo/mysterio/api/6d3ce8c93d6e4722f0f2450dd09504e9445c1d36a31f193b31847e103ca32652/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hollywood_reporter_217%2Ff2e74ca6a342d19f316e92a3c139b2db.jpg
+epic.webp https://gdm-universal-media.b-cdn.net/epicstream/bb2527d9-shang-chi-and-gambit.webp?width=1600&height=840
+slash1.jpg https://www.slashfilm.com/img/gallery/the-avengers-doomsday-trailer-reveals-one-fight-marvel-fans-never-thought-theyd-see/l-intro-1784566784.jpg
+slash2.jpg https://www.slashfilm.com/img/gallery/the-avengers-doomsday-trailer-reveals-one-fight-marvel-fans-never-thought-theyd-see/why-gambit-battling-shang-chi-in-avengers-doomsday-is-exciting-1784566785.jpg
+gambit.webp https://gdm-universal-media.b-cdn.net/epicstream/1c46c41f-gambit.webp?width=1200
+shang.webp https://gdm-universal-media.b-cdn.net/epicstream/2851634f-shang-chi2.webp?width=1200
