@@ -1,0 +1,78 @@
+{
+ "pill": "AVENGERS: DOOMSDAY",
+ "follow_text": "Follow for more Marvel news",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "doom-green.jpg",
+   "right": "smoke.png",
+   "left_pos": "50% 30%",
+   "right_pos": "45% 30%",
+   "badge": "LIVE",
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "Watch the Doomsday premiere <t>from your couch</t>",
+   "sub": "Disney+ is streaming the world premiere live.",
+   "dur": 4.6
+  },
+  {
+   "type": "text",
+   "img": "stream.png",
+   "fit": "contain",
+   "pill": "WORLD PREMIERE",
+   "headline": "Streaming <t>live on Disney+</t>",
+   "sub": "Marvel and Disney+ will livestream the Avengers: Doomsday world premiere from Los Angeles.",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "smoke.png",
+   "fit": "cover",
+   "pos": "45% 30%",
+   "pill": "WHEN TO WATCH",
+   "headline": "Monday, <t>Dec 14</t>",
+   "sub": "The livestream starts at 6 PM PT / 9 PM ET.",
+   "dur": 4.6
+  },
+  {
+   "type": "text",
+   "img": "premiere-art.png",
+   "fit": "contain",
+   "pill": "WHAT YOU'LL SEE",
+   "headline": "The red carpet, <t>not the movie</t>",
+   "sub": "It's a live look at the premiere event. Avengers: Doomsday hits U.S. theaters four days later, on Friday, Dec 18.",
+   "dur": 5.0
+  },
+  {
+   "type": "poll",
+   "img": "doom-green.jpg",
+   "fit": "cover",
+   "pos": "50% 30%",
+   "pill": "YOUR TURN",
+   "question": "Will you be <t>tuning in?</t>",
+   "options": [
+    "📺 Watching live",
+    "🍿 Dec 18 for me"
+   ],
+   "colors": [
+    "#2ee0c4",
+    "#8a5cff"
+   ],
+   "dur": 4.6
+  }
+ ],
+ "yt_title": "You Can Watch the Avengers: Doomsday Premiere Live on Disney+",
+ "yt_description": "You can watch the Avengers: Doomsday world premiere from your couch. Marvel and Disney+ will livestream the movie's world premiere in Los Angeles on Monday, December 14, starting at 6 PM PT / 9 PM ET.\n\nIt's a live look at the red carpet event, not the movie itself. Avengers: Doomsday hits U.S. theaters four days later, on Friday, December 18.\n\nWill you be tuning in? Who are you hoping shows up on the carpet? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Marvel (via Laughing Place, The Disney Scoop)\n\n#shorts #AvengersDoomsday #DisneyPlus #DoctorDoom #Marvel #MCU #WorldPremiere",
+ "yt_tags": [
+  "Avengers Doomsday",
+  "Avengers Doomsday premiere",
+  "Avengers Doomsday world premiere",
+  "Disney Plus livestream",
+  "Doomsday premiere livestream",
+  "Doctor Doom",
+  "Robert Downey Jr",
+  "Marvel Studios",
+  "Marvel",
+  "MCU"
+ ],
+ "reel_caption": "You can watch the Avengers: Doomsday world premiere from your couch 🍿\n\nMarvel and Disney+ will livestream the movie's world premiere in Los Angeles on Monday, December 14, starting at 6 PM PT / 9 PM ET.\n\nIt's a live look at the red carpet event, not the movie itself. Avengers: Doomsday hits U.S. theaters four days later, on Friday, December 18.\n\nWill you be tuning in? 👇\n\nSource: Marvel (via Laughing Place, The Disney Scoop)\n\n#AvengersDoomsday #DisneyPlus #MCU #Marvel #DoctorDoom #WorldPremiere"
+}
