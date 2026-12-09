@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "THE AVENGERS (2012)",
+  "headline": "The Avengers is now in the <t>National Film Registry</t>",
+  "size": 44,
+  "sub": "The Library of Congress picked it to be preserved, one of 25 films added this year",
+  "panels": [
+   {"img": "avengers-keyart.jpg", "fit": "contain"}
+  ]
+ },
+ "slides": [
+  {
+   "pill": "LIBRARY OF CONGRESS",
+   "headline": "The Avengers is <t>preserved</t>",
+   "size": 60,
+   "sub": "The 2012 Marvel Studios film is one of 25 movies added to the National Film Registry this year. It's the most recent film on the 2026 list.",
+   "img": "avengers-keyart.jpg",
+   "fit": "cover",
+   "pos": "40% 30%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Which MCU movie <t>should be next</t>?",
+   "size": 58,
+   "sub": "It joins Batman (1989), Finding Nemo, Aladdin and more in this year's class, just days before Avengers: Doomsday hits theaters. 👇",
+   "img": "nfr-graphic.jpg",
+   "fit": "cover",
+   "pos": "50% 50%"
+  }
+ ]
+}
