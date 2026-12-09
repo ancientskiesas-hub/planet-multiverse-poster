@@ -999,7 +999,7 @@
     "slug": "2026-12-08-nova-waldron",
     "title": "Esquire: Michael Waldron to write & direct Marvel's Nova (Richard Rider); also doing a pass on X-Men script",
     "source_url": "https://www.esquire.com/entertainment/movies/a74633258/marvel-nova-michael-waldron/",
-    "status": "offered",
+    "status": "expired",
     "date": "2026-12-08",
     "reminded": "2026-12-09T00:45:00Z"
   },
@@ -1007,7 +1007,7 @@
     "slug": "2026-12-08-rivals-dracula-doomsday",
     "title": "Marvel Rivals Season 11.5 Dev Vision: Dracula Vanguard Dec 11; Doomsday PvE mode + Doomsday costumes Dec 17",
     "source_url": "https://beebom.com/marvel-rivals-season-11-5-dev-vision/",
-    "status": "offered",
+    "status": "expired",
     "date": "2026-12-08",
     "reminded": "2026-12-09T00:45:00Z"
   },
@@ -1079,7 +1079,8 @@
     "title": "Russo Brothers Instagram letter: 'Doom demands your silence', don't spoil Avengers: Doomsday (Variety, CBM, Cosmic Book News)",
     "source_url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-ask-fans-not-spoil-1236969871/",
     "status": "offered",
-    "date": "2026-12-09"
+    "date": "2026-12-09",
+    "reminded": "2026-12-09T14:50:00Z"
   },
   {
     "slug": "2026-12-09-magneto-end-of-days-bendis-podcast",
@@ -1093,6 +1094,13 @@
     "title": "Sportskeeda: Kai Cenat Marvel streaming marathon ahead of Doomsday (not offered: couldn't verify details/date)",
     "source_url": "https://www.sportskeeda.com/us/streamers/news-kai-cenat-teams-marvel-special-streaming-marathon-ahead-avengers-doomsday",
     "status": "skipped",
+    "date": "2026-12-09"
+  },
+  {
+    "slug": "2026-12-09-haazareth-emerald",
+    "title": "Hot Toys Doomsday figure names Doom's green Latverian Witch 'Haazareth Emerald' (Screen Rant, ComingSoon, Disney Scoop)",
+    "source_url": "https://screenrant.com/avengers-doomsday-latverian-witch-haazareth-emerald-hot-toys-collectible/",
+    "status": "offered",
     "date": "2026-12-09"
   }
 ]

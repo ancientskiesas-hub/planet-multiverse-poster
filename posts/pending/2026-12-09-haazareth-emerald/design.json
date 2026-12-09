@@ -1,0 +1,40 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Doom's green witch finally has a name: <t>Haazareth Emerald</t>",
+  "size": 46,
+  "sub": "Revealed on Hot Toys' new 1/6 scale figure of the masked Latverian Witch",
+  "panels": [
+   {"img": "figure.jpg", "fit": "contain"}
+  ]
+ },
+ "slides": [
+  {
+   "pill": "HOT TOYS REVEAL",
+   "headline": "Meet <t>Haazareth Emerald</t>",
+   "size": 62,
+   "sub": "Hot Toys' new Avengers: Doomsday figure gives the first name to one of Doctor Doom's masked Latverian Witches. Who plays her is still a secret.",
+   "img": "figure.jpg",
+   "fit": "cover",
+   "pos": "70% 35%"
+  },
+  {
+   "pill": "THE COMICS NOD",
+   "headline": "A name with <t>dark roots</t>",
+   "size": 62,
+   "sub": "She isn't a comics character, but the name echoes the Haazareth Three, the demons Doom made a pact with in Fantastic Four (2003). Joe Russo says the witches have a history \"from the books\" and one \"that is a surprise.\"",
+   "img": "witches.jpg",
+   "fit": "cover",
+   "pos": "40% 40%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Who's <t>under the mask</t>?",
+   "size": 62,
+   "sub": "Avengers: Doomsday hits U.S. theaters Dec 18. Drop your best guess 👇",
+   "img": "withdoom.jpg",
+   "fit": "cover",
+   "pos": "50% 35%"
+  }
+ ]
+}
