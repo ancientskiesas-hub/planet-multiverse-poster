@@ -1123,7 +1123,8 @@
     "title": "Avengers: Doomsday LA world premiere to livestream on Disney+ Mon Dec 14, 6 PM PT / 9 PM ET (Laughing Place, Disney Scoop, What's On Disney Plus)",
     "source_url": "https://www.laughingplace.com/disney-entertainment/avengers-doomsday-premiere-streaming-live-disney-plus/",
     "status": "offered",
-    "date": "2026-12-09"
+    "date": "2026-12-09",
+    "reminded": "2026-12-09T17:50:00Z"
   },
   {
     "slug": "2026-12-07-russo-only-doom",
@@ -1136,6 +1137,20 @@
     "slug": "2026-12-09-gma-ramirez-duke",
     "title": "Danny Ramirez & Winston Duke on GMA/GMA3 for Doomsday (not offered: no new clip or newsworthy quotes found)",
     "source_url": "",
+    "status": "skipped",
+    "date": "2026-12-09"
+  },
+  {
+    "slug": "2026-12-08-rdj-evans-woo-woo-workshop",
+    "title": "The National: RDJ says Evans joined Kirby's 'woo-woo' dream workshop before Doomsday (not offered: minor junket quote from Dec 8 presser)",
+    "source_url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/08/robert-downey-jr-says-chris-evans-joined-woo-woo-avengers-doomsday-workshop/",
+    "status": "skipped",
+    "date": "2026-12-09"
+  },
+  {
+    "slug": "2026-12-09-secret-wars-leak-resurfaced",
+    "title": "CBM: resurfaced Avengers: Secret Wars plot leak (not offered: old leak recirculating, not new)",
+    "source_url": "https://comicbookmovie.com/avengers/avengers-secret-wars/with-avengers-doomsday-approaching-resurfaced-avengers-secret-wars-plot-leak-sends-fans-into-a-frenzy-a231351",
     "status": "skipped",
     "date": "2026-12-09"
   }
