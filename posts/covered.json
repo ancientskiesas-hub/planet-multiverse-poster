@@ -1000,14 +1000,16 @@
     "title": "Esquire: Michael Waldron to write & direct Marvel's Nova (Richard Rider); also doing a pass on X-Men script",
     "source_url": "https://www.esquire.com/entertainment/movies/a74633258/marvel-nova-michael-waldron/",
     "status": "offered",
-    "date": "2026-12-08"
+    "date": "2026-12-08",
+    "reminded": "2026-12-09T00:45:00Z"
   },
   {
     "slug": "2026-12-08-rivals-dracula-doomsday",
     "title": "Marvel Rivals Season 11.5 Dev Vision: Dracula Vanguard Dec 11; Doomsday PvE mode + Doomsday costumes Dec 17",
     "source_url": "https://beebom.com/marvel-rivals-season-11-5-dev-vision/",
     "status": "offered",
-    "date": "2026-12-08"
+    "date": "2026-12-08",
+    "reminded": "2026-12-09T00:45:00Z"
   },
   {
     "slug": "2026-12-08-rdj-liu-snub-video",
@@ -1041,6 +1043,13 @@
     "slug": "2026-12-08-kirby-stewart-20-takes",
     "title": "PEOPLE: Kirby recalls Patrick Stewart doing '20 takes in a row' (not offered: minor junket quote, health-related angle)",
     "source_url": "https://people.com/vanessa-kirby-calls-patrick-stewarts-avengers-performance-perfection-12357224",
+    "status": "skipped",
+    "date": "2026-12-08"
+  },
+  {
+    "slug": "2026-12-08-antman-reed-teaser",
+    "title": "ComicBook.com: new Doomsday character teaser (Ant-Man, Mr. Fantastic, Thor 'Maybe when you're older' axe line) via fan account @cosmic_marvel (not offered: single outlet, minor TV spot, sourced from fan account)",
+    "source_url": "https://comicbook.com/movies/news/ant-man-mr-fantastic-show-off-their-powers-in-new-doomsday-character-teaser-video/",
     "status": "skipped",
     "date": "2026-12-08"
   }
