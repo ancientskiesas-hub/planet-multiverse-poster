@@ -1173,7 +1173,8 @@
   "title": "Library of Congress adds The Avengers (2012) to the National Film Registry (2026 class of 25)",
   "source_url": "https://newsroom.loc.gov/news/library-names-25-films-to-the-national-film-registry-for-preservation/s/8bc55b5d-25b3-484b-86a9-bdd27594aef2",
   "status": "offered",
-  "date": "2026-12-09"
+  "date": "2026-12-09",
+  "reminded": "2026-12-09T20:50:00Z"
  },
  {
   "slug": "2026-12-09-housewives-promo-doom-guard",
@@ -1193,6 +1194,20 @@
   "slug": "2026-09-09-magneto-secret-wars-rumor",
   "title": "SuperHeroHype: insider says McKellen's Magneto in Secret Wars (not offered: Sept 9, not fresh)",
   "source_url": "https://www.yahoo.com/entertainment/movies/articles/x-men-character-everyone-thought-204430488.html",
+  "status": "skipped",
+  "date": "2026-12-09"
+ },
+ {
+  "slug": "2026-12-08-doomsday-glass-mural-poster",
+  "title": "ComingSoon/SuperHeroHype: new Doomsday 'glass mural' poster from Marvel Instagram, winged Captain America (not offered: Dec 8 evening, not fresh)",
+  "source_url": "https://www.comingsoon.net/movies/news/2240807-avengers-doomsday-poster-different-look-captain-america",
+  "status": "skipped",
+  "date": "2026-12-09"
+ },
+ {
+  "slug": "2026-12-09-rdj-paltrow-goop-podcast",
+  "title": "SuperHeroHype: RDJ guests on Paltrow's The Goop Guide podcast, episode Dec 10, revisits Iron Man casting (not offered: single outlet, promo only, episode not out yet)",
+  "source_url": "https://www.superherohype.com/news/713871-robert-downey-jr-gwyneth-paltrow-reunite-the-goop-guide-podcast",
   "status": "skipped",
   "date": "2026-12-09"
  }
