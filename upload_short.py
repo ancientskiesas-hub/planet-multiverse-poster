@@ -69,9 +69,10 @@ def post_youtube(folder, spec):
 # ---------- Instagram Reel ----------
 def ig_existing(caption, token, ig):
     key = caption.strip()[:80]
-    r = requests.get(f"{GRAPH}/{ig}/media", params={"fields": "id,caption", "limit": 25, "access_token": token}, timeout=60)
+    # Only Reels (VIDEO) count: a news carousel with the same caption opening is not this Short (Dec 9, 2026).
+    r = requests.get(f"{GRAPH}/{ig}/media", params={"fields": "id,caption,media_type", "limit": 25, "access_token": token}, timeout=60)
     for m in (r.json().get("data", []) if r.ok else []):
-        if (m.get("caption") or "").strip()[:80] == key:
+        if m.get("media_type") == "VIDEO" and (m.get("caption") or "").strip()[:80] == key:
             return m["id"]
     return None
 
