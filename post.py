@@ -69,11 +69,14 @@ def ig_already_posted(spec, token, ig):
     key = (spec.get("ig_caption") or "").strip()[:80]
     if not key:
         return None
-    r = requests.get(f"{GRAPH}/{ig}/media", params={"fields": "id,caption", "limit": 25,
+    r = requests.get(f"{GRAPH}/{ig}/media", params={"fields": "id,caption,media_type", "limit": 25,
                                                    "access_token": token}, timeout=60)
     if not r.ok:
         raise RuntimeError(f"IG duplicate check failed: {r.status_code} {r.text[:300]}")
     for m in r.json().get("data", []):
+        # Only compare against feed posts: a Short's Reel can share the story's caption opening.
+        if m.get("media_type") == "VIDEO":
+            continue
         if (m.get("caption") or "").strip()[:80] == key:
             return m["id"]
     return None

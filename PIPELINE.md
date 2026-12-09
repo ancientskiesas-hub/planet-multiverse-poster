@@ -29,6 +29,8 @@ Platform rules: the X card goes on X and Facebook only. The carousel goes on Ins
 
 **Instagram blocks:** if Instagram rejects a publish (e.g. "Application request limit reached" / "action is blocked", code 4 / 2207051), leave it alone, don't hold it (Matthew's call, Dec 3, 2026). The carousel is uploaded once (`ig_container.json`, kept 24h), and every later posting run just retries the final publish (1–2 API calls). GitHub's 5-minute timer hasn't been firing reliably, so to retry now, dispatch **Post approved stories** (REST: `gh api -X POST repos/ancientskiesas-hub/planet-multiverse-poster/actions/workflows/post.yml/dispatches -f ref=main`), at most about once an hour while blocked. Tell Matthew Instagram is failing and being retried; X and Facebook still post.
 
+**Reels vs. carousel duplicate check (found Dec 9, 2026):** the Haazareth Emerald carousel was skipped on Instagram because the day's Short (a Reel) had the same caption opening. post.py's duplicate check now ignores Reels (media_type VIDEO).
+
 **Recording posts:** if a "Post approved stories" run posted but its "Save what was posted" step failed, write `posted.json` yourself from the log IDs right away, or the next 5-minute run will post the story again.
 
 
