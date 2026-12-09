@@ -984,7 +984,7 @@
     "slug": "2026-12-08-fellowship-clip",
     "title": "New Doomsday clip on GMA: X-Men & Avengers form 'unified fellowship' at ruined X-Mansion; Gambit flirts with Yelena",
     "source_url": "https://nerdist.com/article/x-men-and-avengers-unit-in-new-doomsday-clip/",
-    "status": "offered",
+    "status": "expired",
     "date": "2026-12-08",
     "reminded": "2026-12-08T21:45:00Z"
   },
@@ -1073,5 +1073,26 @@
     "source_url": "https://www.awn.com/news/thor-meets-old-friend-new-avengers-doomsday-clip",
     "status": "skipped",
     "date": "2026-12-08"
+  },
+  {
+    "slug": "2026-12-09-russo-silence",
+    "title": "Russo Brothers Instagram letter: 'Doom demands your silence', don't spoil Avengers: Doomsday (Variety, CBM, Cosmic Book News)",
+    "source_url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-ask-fans-not-spoil-1236969871/",
+    "status": "offered",
+    "date": "2026-12-09"
+  },
+  {
+    "slug": "2026-12-09-magneto-end-of-days-bendis-podcast",
+    "title": "Bendis on AIPT podcast: Magneto: End of Days story details (not offered: series/preview already covered widely, minor)",
+    "source_url": "https://comicbookclublive.com/2026/12/09/magnetos-final-days-get-teased-comic-book-news-roundup-december-9-2026/",
+    "status": "skipped",
+    "date": "2026-12-09"
+  },
+  {
+    "slug": "2026-12-09-kai-cenat-marathon",
+    "title": "Sportskeeda: Kai Cenat Marvel streaming marathon ahead of Doomsday (not offered: couldn't verify details/date)",
+    "source_url": "https://www.sportskeeda.com/us/streamers/news-kai-cenat-teams-marvel-special-streaming-marathon-ahead-avengers-doomsday",
+    "status": "skipped",
+    "date": "2026-12-09"
   }
 ]

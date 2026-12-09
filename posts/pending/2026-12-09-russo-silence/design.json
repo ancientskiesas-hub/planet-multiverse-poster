@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Russo Brothers to fans: \"<t>Doom demands your silence</t>\"",
+  "size": 48,
+  "sub": "New letter asks fans not to spoil Doomsday, just like they did for Endgame",
+  "panels": [
+   {"img": "doom.png", "fit": "cover", "pos": "50% 30%"}
+  ]
+ },
+ "slides": [
+  {
+   "pill": "THE RUSSO BROTHERS",
+   "headline": "\"<t>Doom demands</t> your silence\"",
+   "size": 62,
+   "sub": "In a signed letter on Instagram, Joe and Anthony Russo ask fans not to spoil Avengers: Doomsday: \"Some of the moments in this film have been protected for years.\"",
+   "img": "doom.png",
+   "fit": "cover",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Can you stay <t>spoiler-free</t>?",
+   "size": 62,
+   "sub": "Doomsday hits U.S. theaters Dec 18. Are you going opening night, or muting everything until you see it? 👇",
+   "img": "xavier.jpg",
+   "fit": "cover",
+   "pos": "40% 40%"
+  }
+ ]
+}
