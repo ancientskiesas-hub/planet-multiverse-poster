@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "The Doomsday world premiere is <t>streaming live on Disney+</t>",
+  "size": 46,
+  "sub": "Monday, Dec 14 at 6 PM PT / 9 PM ET from Los Angeles",
+  "panels": [
+   {"img": "premiere-art.png", "fit": "contain"}
+  ]
+ },
+ "slides": [
+  {
+   "pill": "WORLD PREMIERE",
+   "headline": "Premiere <t>live on Disney+</t>",
+   "size": 62,
+   "sub": "Marvel will livestream the Avengers: Doomsday world premiere in Los Angeles on Monday, Dec 14, starting at 6 PM PT / 9 PM ET.",
+   "img": "premiere-art.png",
+   "fit": "cover",
+   "pos": "62% 40%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Will you be <t>tuning in</t>?",
+   "size": 62,
+   "sub": "The premiere streams four days before Doomsday hits U.S. theaters on Dec 18. Who are you hoping shows up on the carpet? 👇",
+   "img": "doom-green.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  }
+ ]
+}
