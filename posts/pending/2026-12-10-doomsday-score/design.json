@@ -1,0 +1,39 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "Silvestri's <t>Doomsday</t> score is here",
+  "size": 46,
+  "sub": "28 tracks, including a 15-minute \"Doctor Doom\" piece. Out Dec 11, already live in Australia & NZ",
+  "panels": [
+   {"img": "cover.jpg", "fit": "contain"}
+  ]
+ },
+ "slides": [
+  {
+   "pill": "SOUNDTRACK",
+   "headline": "The <t>Doomsday</t> score is here",
+   "size": 62,
+   "sub": "Alan Silvestri's 28-track score (Hollywood Records) drops worldwide Dec 11, and it's already streaming in Australia and New Zealand.",
+   "img": "cover.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "TRACKLIST",
+   "headline": "A <t>15-minute</t> \"Doctor Doom\"",
+   "size": 58,
+   "sub": "Other titles include \"Sorry About the Lawn\", \"Small Man with a Plan\", \"We Are Avengers\" and \"The Coming Kingdom\". Careful: titles may hint at spoilers.",
+   "img": "cb-poster.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Listen now or <t>wait</t> for Dec 18?",
+   "size": 58,
+   "sub": "Avengers: Doomsday hits U.S. theaters Dec 18. Are you hitting play early or avoiding spoilers? Tell us 👇",
+   "img": "cb-doom.jpg",
+   "fit": "cover",
+   "pos": "50% 40%"
+  }
+ ]
+}
