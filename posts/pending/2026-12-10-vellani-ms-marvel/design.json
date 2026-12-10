@@ -1,0 +1,40 @@
+{
+ "x": {
+  "pill": "AVENGERS: DOOMSDAY",
+  "headline": "It's official: <t>Ms. Marvel</t> is in Avengers: Doomsday",
+  "size": 46,
+  "sub": "Iman Vellani's name was revealed on her chair at the end of Marvel's Countdown podcast",
+  "panels": [
+   {"img": "msmarvel.jpg", "fit": "contain"}
+  ]
+ },
+ "slides": [
+  {
+   "pill": "CONFIRMED",
+   "headline": "<t>Kamala Khan</t> is back",
+   "size": 62,
+   "sub": "Iman Vellani officially returns as Ms. Marvel in Avengers: Doomsday.",
+   "img": "msmarvel.jpg",
+   "fit": "cover",
+   "pos": "40% 30%"
+  },
+  {
+   "pill": "THE REVEAL",
+   "headline": "Hidden on <t>her own chair</t>",
+   "size": 62,
+   "sub": "Vellani co-hosted Marvel's official Countdown to Avengers: Doomsday podcast with Frank Alvarez. The final episode ended with the camera showing \"Iman Vellani\" on the back of her chair, with the Doomsday title behind it.",
+   "img": "podcast.jpg",
+   "fit": "cover",
+   "pos": "80% 40%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "<t>Young Avengers</t> next?",
+   "size": 62,
+   "sub": "Avengers: Doomsday hits U.S. theaters Dec 18. Is Kamala about to start the Young Avengers? Tell us 👇",
+   "img": "kamala.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  }
+ ]
+}
