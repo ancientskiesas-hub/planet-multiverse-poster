@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Marvel x Kai Cenat",
+  "headline": "The <t>Avengers</t> are joining<br>Kai Cenat's stream",
+  "img": "complex.jpg",
+  "pos": "50% 40%"
+ },
+ "slides": [
+  {
+   "pill": "Marvel x Kai Cenat",
+   "headline": "The <t>Avengers</t> are joining Kai Cenat live",
+   "sub": "Saturday, Dec 12 at 12 PM ET. Who's coming is still a surprise.",
+   "img": "complex.jpg",
+   "pos": "62% 50%"
+  },
+  {
+   "pill": "Road to Doomsday",
+   "headline": "<t>15 Marvel movies</t> streamed in 4 days",
+   "sub": "An official Marvel Studios marathon on Twitch, from X-Men (2000) to Fantastic Four: First Steps.",
+   "img": "nerdist-cover.webp",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Which <t>Avenger</t> do you want to show up?",
+   "img": "shh.jpg",
+   "fit": "contain"
+  }
+ ]
+}
