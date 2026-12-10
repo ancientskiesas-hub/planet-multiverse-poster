@@ -1435,7 +1435,8 @@
   "title": "Alan Silvestri's Avengers: Doomsday score (28 tracks, 15-min 'Doctor Doom') out Dec 11 via Hollywood Records, already streaming in AU/NZ",
   "source_url": "https://comicbook.com/movies/news/doomsday-soundtrack-leak-reveals-surprising-themes-that-spoil-unannounced-cameos/",
   "status": "offered",
-  "date": "2026-12-10"
+  "date": "2026-12-10",
+  "reminded": "2026-12-10T17:40:00Z"
  },
  {
   "slug": "2026-12-10-doc-ock-theme-rumor",
@@ -1455,6 +1456,20 @@
   "slug": "2026-12-08-stewart-tribute-video-leak",
   "title": "CBM: Patrick Stewart tribute video from London fan event leaks online (not offered: death-related, per Matthew's no-death rule)",
   "source_url": "",
+  "status": "skipped",
+  "date": "2026-12-10"
+ },
+ {
+  "slug": "2026-12-10-marvel-anz-melbourne-lockbox",
+  "title": "SuperHeroHype: Marvel Australia Melbourne lockbox scavenger hunt for Doomsday preview tickets (not offered: local AU giveaway, already closed)",
+  "source_url": "https://www.superherohype.com/movies/714262-marvel-hiding-free-avengers-doomsday-movie-tickets-catch",
+  "status": "skipped",
+  "date": "2026-12-10"
+ },
+ {
+  "slug": "2026-12-10-grammer-fox-news",
+  "title": "Bleeding Cool: Kelsey Grammer political remarks on FOX News (not offered: political, not Marvel news)",
+  "source_url": "https://bleedingcool.com/tv/matlock-stargate-fox-news-avengers-doomsday-bctv-daily-dispatch/",
   "status": "skipped",
   "date": "2026-12-10"
  }
