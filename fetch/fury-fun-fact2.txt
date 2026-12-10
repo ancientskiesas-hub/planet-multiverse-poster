@@ -1,4 +1,0 @@
-si-a.jpg https://lumiere-a.akamaihd.net/v1/images/2b42f4880b33d24c418cc2beaa98b8b2_4096x2730_f930ed9a.jpeg
-si-b.jpg https://lumiere-a.akamaihd.net/v1/images/secret_invasion_d60ba980.jpeg
-si-c.jpg https://lumiere-a.akamaihd.net/v1/images/scs1780_101_comp_ste_v0001_00088100_r_b80a6885.jpeg
-si-d.jpg https://lumiere-a.akamaihd.net/v1/images/jam-101-12923_r_f8d88c02.jpeg
