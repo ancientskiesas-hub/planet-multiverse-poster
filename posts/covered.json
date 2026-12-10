@@ -1384,12 +1384,27 @@
     "title": "Iman Vellani officially returns as Ms. Marvel in Avengers: Doomsday, revealed on her chair in final Countdown podcast episode (CBM, ComicBook.com, Express Tribune)",
     "source_url": "https://comicbookmovie.com/avengers/avengers-doomsday/ms-marvel-star-iman-vellani-officially-joins-avengers-doomsday-as-kamala-khan-a231435",
     "status": "offered",
-    "date": "2026-12-10"
+    "date": "2026-12-10",
+    "reminded": "2026-12-10T14:58:00Z"
   },
   {
     "slug": "2026-12-10-jackman-reynolds-sydney",
     "title": "Jackman & Reynolds Sydney charity evening Dec 10 + Marvel ANZ 'something is coming' tease (not offered: event announced Dec 7, not Marvel-tied; Doomsday link is fan speculation)",
     "source_url": "https://au.variety.com/2026/film/news/hugh-jackman-ryan-reynolds-tickets-sydney-event-43313/",
+    "status": "skipped",
+    "date": "2026-12-10"
+  },
+  {
+    "slug": "2026-11-13-angela-ongoing",
+    "title": "Marvel's new Angela ongoing by Wes Craig & Pere Perez, Feb 2027 (not offered: announced Nov 13, FandomWire rehash Dec 10)",
+    "source_url": "https://www.comicsbeat.com/marvel-angela-ongoing-series-announced/",
+    "status": "skipped",
+    "date": "2026-12-10"
+  },
+  {
+    "slug": "2026-12-10-fictionhorizon-250m-presales",
+    "title": "Fiction Horizon: Doomsday reportedly near $250M global presales (not offered: single outlet 'reportedly', presales angle heavily covered)",
+    "source_url": "https://fictionhorizon.com/avengers-doomsday-is-reportedly-about-to-hit-250-million-in-global-presales/",
     "status": "skipped",
     "date": "2026-12-10"
   }
