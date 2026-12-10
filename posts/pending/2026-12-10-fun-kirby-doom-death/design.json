@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Jack Kirby designed Doctor Doom as <t>Death itself</t>", "img": "doom-teaser.jpg", "pos": "50% 50%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Doctor Doom was designed to be <t>Death itself</t>", "img": "doom-hands.jpg", "pos": "50% 30%"},
+  {"pill": "The 1987 interview", "headline": "\"The classic conception of <t>Death</t>\"", "sub": "Jack Kirby, who co-created Doom with Stan Lee in Fantastic Four #5 (1962), said in a 1987 interview: \"Dr. Doom was the classic conception of Death, of approaching Death. It was the reason for the armor and the hood.\"", "img": "doom-mask-poster.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Did the MCU nail <t>Kirby's Doom</t>?", "img": "doom-throne.jpg", "pos": "50% 35%"}
+ ]
+}

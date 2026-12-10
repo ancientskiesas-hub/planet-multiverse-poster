@@ -1556,7 +1556,8 @@
   "title": "Mackie & Liu (NYT Pizza Interview) bonded over 'how much we hated a certain actor' (EW, RealityTea, SuperHeroHype)",
   "source_url": "https://ew.com/anthony-mackie-simu-liu-hated-avengers-doomsday-actor-12363572",
   "status": "offered",
-  "date": "2026-12-10"
+  "date": "2026-12-10",
+  "reminded": "2026-12-11T00:05:00Z"
  },
  {
   "slug": "2026-12-10-scarlet-witch-display",
@@ -1584,6 +1585,13 @@
   "title": "SuperHeroHype: Angela new-look variant covers for Feb 2027 ongoing (not offered: series announced Nov 13, minor covers)",
   "source_url": "https://www.superherohype.com/comics/714717-thor-older-sister-new-look-not-hela",
   "status": "skipped",
+  "date": "2026-12-10"
+ },
+ {
+  "slug": "2026-12-10-fun-kirby-doom-death",
+  "title": "FUN FACT: Jack Kirby designed Doctor Doom as 'the classic conception of Death' (1987 interview; Wikipedia, Inverse, Vida Extra)",
+  "source_url": "https://www.inverse.com/entertainment/doctor-doom-mravel-comics-history-origin-explained",
+  "status": "offered",
   "date": "2026-12-10"
  }
 ]
