@@ -1,103 +1,135 @@
-"""Render a Planet Multiverse post package in the house style.
+"""Render a Planet Multiverse post package in the house style (full-photo style, Matthew, Dec 10, 2026).
 
 Usage:  python3 render.py posts/pending/<slug>
-Reads <slug>/design.json and the images in that folder; writes x-card.png and ig-1..4.png.
+Reads <slug>/design.json and the images in that folder; writes x-card.png and ig-1..N.png.
+
+Look: the photo fills the whole post, dark fade at the bottom, big bold all-caps headline (Anton) on the
+picture with teal keywords, PM logo badge top-right, small topic pill top-left (red for LEAK/RUMOR),
+"SWIPE >" tag on slide 1. X card (16:9, X + Facebook) has its headline centered.
 
 design.json:
 {
-  "x": {"pill": "MCU NEWS", "headline": "Mobius is in<br>Avengers:<br><t>Doomsday</t>",
-        "sub": "Owen Wilson confirms his return.", "panels": [{"img": "a.jpg", "pos": "40% 22%"},
-                                                              {"img": "b.jpg", "pos": "50% 40%"}]},
-  "slides": [ {"pill": "MCU NEWS", "headline": "Mobius is <t>back</t>", "sub": "...", "img": "a.jpg", "pos": "40% 20%"},
+  "x": {"pill": "SOUNDTRACK", "headline": "Silvestri's <t>Doomsday</t> score is out early",
+        "img": "a.jpg", "pos": "50% 30%"},
+  "slides": [ {"pill": "SOUNDTRACK", "headline": "The <t>Doomsday</t> score is out",
+               "sub": "optional one short line", "img": "b.jpg", "pos": "50% 30%"},
               ... 2 to 4 slides (don't pad) ... ]
 }
-<t>word</t> = teal highlight. Leaks/rumors: use pill "LEAK" or "RUMOR" on every card.
-"pos" is CSS object-position (x% y%) to keep faces in frame. Use a different image per slide.
+<t>word</t> = teal highlight. Keep headlines short and punchy (about 4-10 words); details go in the caption.
+"pos" = focal point (x% y%) for the crop. "fit": "contain" shows the whole image on a blurred copy of
+itself (posters, covers, tall art). "size" overrides the headline font size. "swipe": false hides the tag.
+Old designs with x.panels still work (first panel is used).
+
+IMAGE QUALITY GATE (Matthew, Dec 10: "some images just seem pixelated"): a full-photo slide needs a big
+source. If an image would be blown up more than 1.35x, render.py stops with LOW-RES and names the image.
+Fix it by fetching a bigger version (drop ?w=/resize params, use the original upload, official stills),
+picking another image, or using "fit": "contain" for that slide. "lowres_ok": true overrides (avoid).
 """
-import base64, json, mimetypes, pathlib, re, sys
+import base64, io, json, pathlib, re, sys
+from PIL import Image, ImageFilter
 from playwright.sync_api import sync_playwright
 
 ROOT = pathlib.Path(__file__).parent
 folder = pathlib.Path(sys.argv[1])
 spec = json.loads((folder / "design.json").read_text())
+MAX_UPSCALE = 1.35
+ANTON = ROOT / "assets/fonts/Anton-Regular.ttf"
 
 
-def data(p):
-    p = pathlib.Path(p)
-    mime = mimetypes.guess_type(p.name)[0] or "image/jpeg"
-    return f"data:{mime};base64," + base64.b64encode(p.read_bytes()).decode()
+def b64(raw, mime):
+    return f"data:{mime};base64," + base64.b64encode(raw).decode()
 
 
-LOGO = data(ROOT / "assets/pm-logo.png")
-img = lambda name: data(folder / name)
+LOGO = b64((ROOT / "assets/pm-logo.png").read_bytes(), "image/png")
+FONT = b64(ANTON.read_bytes(), "font/ttf")
 fmt = lambda s: re.sub(r"<t>(.*?)</t>", r'<span class="t">\1</span>', s or "")
+problems = []
+
+
+def pct(pos):
+    try:
+        x, y = (float(v.strip("%")) / 100 for v in pos.split())
+        return x, y
+    except Exception:
+        return .5, .5
+
+
+def prepared(s, w, h, label):
+    """Crop/scale the image in Python (Lanczos + light sharpening) so the browser never upscales it."""
+    im = Image.open(folder / s["img"]).convert("RGB")
+    iw, ih = im.size
+    if s.get("fit") == "contain":
+        scale = min(w / iw, h / ih)
+        if scale > MAX_UPSCALE and not s.get("lowres_ok"):
+            problems.append(f"{label}: {s['img']} is {iw}x{ih}, would be blown up {scale:.2f}x")
+        fg = im.resize((max(1, round(iw * scale)), max(1, round(ih * scale))), Image.LANCZOS)
+        bg = im.resize((w // 8, h // 8)).filter(ImageFilter.GaussianBlur(4)).resize((w, h), Image.LANCZOS)
+        bg = Image.eval(bg, lambda v: int(v * .55))
+        bg.paste(fg, ((w - fg.width) // 2, (h - fg.height) // 2))
+        out = bg
+        scale_used = scale
+    else:
+        scale = max(w / iw, h / ih)
+        if scale > MAX_UPSCALE and not s.get("lowres_ok"):
+            problems.append(f"{label}: {s['img']} is {iw}x{ih}, would be blown up {scale:.2f}x")
+        cw, ch = w / scale, h / scale
+        fx, fy = pct(s.get("pos", "50% 35%"))
+        left, top = (iw - cw) * fx, (ih - ch) * fy
+        out = im.crop((round(left), round(top), round(left + cw), round(top + ch))).resize((w, h), Image.LANCZOS)
+        scale_used = scale
+    if scale_used > 1.05:
+        out = out.filter(ImageFilter.UnsharpMask(radius=1.4, percent=70, threshold=2))
+    buf = io.BytesIO()
+    out.save(buf, "JPEG", quality=93)
+    return b64(buf.getvalue(), "image/jpeg")
+
 
 CSS = """
+@font-face{font-family:Anton;src:url(%s)}
 *{margin:0;box-sizing:border-box}
-body{width:%dpx;height:%dpx;overflow:hidden;color:#fff;font-family:'Inter Display',Inter,sans-serif;position:relative;
- background:
-  linear-gradient(115deg,transparent 30%%,#ffffff10 38%%,transparent 46%%),
-  linear-gradient(115deg,transparent 55%%,#ffffff0c 62%%,transparent 70%%),
-  linear-gradient(115deg,transparent 8%%,#ffffff08 14%%,transparent 20%%),
-  radial-gradient(90%% 70%% at 100%% 10%%,#14757799,transparent 70%%),
-  radial-gradient(80%% 60%% at 0%% 0%%,#1b3f8acc,transparent 70%%),
-  radial-gradient(80%% 60%% at 100%% 100%%,#0f7a74cc,transparent 70%%),
-  linear-gradient(160deg,#16357a 0%%,#0f4f6c 45%%,#0c6468 100%%)}
-.brand{position:absolute;display:flex;align-items:center;gap:18px}
-.brand span{font:700 30px 'Inter Display',Inter;letter-spacing:.2px;opacity:.85}
-.pill{position:absolute;background:#2ee0c4;color:#062320;font:800 27px 'Inter Display',Inter;padding:12px 22px;border-radius:999px;text-transform:uppercase}
-.panel{position:absolute;border:3px solid #2ee0c4;border-radius:34px;overflow:hidden;background:#000}
-.panel img{width:100%%;height:100%%;object-fit:cover}
-.panel .bg{position:absolute;inset:-40px;width:calc(100%% + 80px);height:calc(100%% + 80px);filter:blur(28px) brightness(.6)}
-.panel .fit{position:absolute;inset:0;object-fit:contain}
-.h{position:absolute;font:800 76px/1.06 'Inter Display',Inter;letter-spacing:-1.5px}
+body{width:%dpx;height:%dpx;overflow:hidden;position:relative;background:#05070d;color:#fff;font-family:'Inter Display',Inter,sans-serif}
+.photo{position:absolute;inset:0;width:100%%;height:100%%}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,#05070d66 0%%,transparent 16%%,transparent 42%%,#05070dcc 66%%,#05070d 100%%)}
+.logo{position:absolute;top:34px;right:34px;display:flex;align-items:center;gap:12px;background:#05070d8c;padding:10px 18px 10px 12px;border-radius:999px;border:2px solid #2ee0c4aa}
+.logo img{height:46px}
+.logo span{font:800 22px 'Inter Display',Inter;letter-spacing:1px}
+.pill{position:absolute;top:40px;left:40px;background:#2ee0c4;color:#062320;font:800 24px 'Inter Display',Inter;padding:10px 20px;border-radius:999px;text-transform:uppercase}
+.pill.leak{background:#ff3b5c;color:#fff}
+.txt{position:absolute;left:%dpx;right:%dpx;bottom:%dpx;text-align:center}
+.swipe{display:inline-block;background:#2ee0c4;color:#062320;font:400 40px Anton;padding:4px 18px 6px;margin-bottom:22px;transform:skew(-8deg);letter-spacing:1px}
+.h{font:400 %dpx/1.02 Anton;text-transform:uppercase;letter-spacing:.5px;text-shadow:0 4px 24px #000a}
 .t{color:#2ee0c4}
-.sub{position:absolute;font:500 34px/1.35 'Inter Display',Inter}
-.foot{position:absolute;bottom:52px}
-.foot i{display:block;width:96px;height:7px;background:#2ee0c4;border-radius:4px;margin-bottom:16px}
-.foot span{font:500 26px 'Inter Display',Inter;opacity:.9}
-.num{position:absolute;right:70px;top:80px;font:600 26px 'Inter Display',Inter;opacity:.85}
+.sub{margin-top:18px;font:600 30px/1.3 'Inter Display',Inter;opacity:.92}
 """
 
-page = lambda w, h, body: f"<html><head><style>{CSS % (w, h)}</style></head><body>{body}</body></html>"
-BRAND = lambda l, t, h=62: f'<div class="brand" style="left:{l}px;top:{t}px"><img src="{LOGO}" style="height:{h}px"><span>PLANET MULTIVERSE</span></div>'
-FOOT = lambda l: f'<div class="foot" style="left:{l}px"><i></i><span>@PlntMultiverse</span></div>'
+
+def page(w, h, s, label, size, side, bottom, swipe):
+    p = (s.get("pill") or "").strip()
+    pill = f'<div class="pill{" leak" if p.upper() in ("LEAK", "RUMOR") else ""}">{p}</div>' if p else ""
+    sw = '<div class="swipe">SWIPE &#8250;</div><br>' if swipe else ""
+    sub = f'<div class="sub">{fmt(s["sub"])}</div>' if s.get("sub") else ""
+    return f"""<html><head><style>{CSS % (FONT, w, h, side, side, bottom, s.get('size', size))}</style></head><body>
+<img class="photo" src="{prepared(s, w, h, label)}"><div class="shade"></div>{pill}
+<div class="logo"><img src="{LOGO}"><span>PLANET MULTIVERSE</span></div>
+<div class="txt">{sw}<div class="h">{fmt(s['headline'])}</div>{sub}</div></body></html>"""
 
 
-def panel(style, p):
-    src = img(p["img"])
-    if p.get("fit", "contain") == "contain":  # default: whole image visible on a blurred fill (Matthew: "always do that so the photo fits")
-        inner = f'<img class="bg" src="{src}"><img class="fit" src="{src}">'
-    else:
-        inner = f'<img src="{src}" style="object-position:{p.get("pos", "50% 30%")}">'
-    return f'<div class="panel" style="{style}">{inner}</div>'
-
-
-x = spec["x"]
-panels = x["panels"]
-if len(panels) >= 2:
-    right = panel("left:760px;top:68px;width:772px;height:452px", panels[0]) + \
-            panel("left:760px;top:540px;width:772px;height:292px", panels[1])
-else:
-    right = panel("left:760px;top:68px;width:772px;height:764px", panels[0])
-X_CARD = page(1600, 900, f"""{BRAND(84, 82, 60)}
-<div class="pill" style="left:84px;top:216px">{x['pill']}</div>
-<div class="h" style="left:84px;top:312px;width:620px;font-size:{x.get('size', 66)}px">{fmt(x['headline'])}</div>
-<div class="sub" style="left:84px;top:{x.get('sub_top', 560)}px;width:620px;font-size:30px">{fmt(x.get('sub'))}</div>
-{FOOT(84)}{right}""")
-
-pages = [("x-card", X_CARD, 1600, 900)]
+x = dict(spec["x"])
+if "img" not in x and x.get("panels"):
+    x.update({k: v for k, v in x["panels"][0].items() if k in ("img", "pos", "fit", "lowres_ok")})
+n = len(spec["slides"])
+pages = [("x-card", 1600, 900, page(1600, 900, x, "x-card", 88, 120, 60, False))]
 for i, s in enumerate(spec["slides"], 1):
-    body = f"""{BRAND(70, 62)}<div class="num">{i}/{len(spec['slides'])}</div>
-<div class="pill" style="left:70px;top:160px">{s['pill']}</div>
-{panel('left:60px;right:60px;top:240px;height:560px', s)}
-<div class="h" style="left:70px;right:70px;top:858px;font-size:{s.get('size', 76)}px">{fmt(s['headline'])}</div>
-<div class="sub" style="left:70px;right:70px;top:{s.get('sub_top', 960)}px">{fmt(s.get('sub'))}</div>{FOOT(70)}"""
-    pages.append((f"ig-{i}", page(1080, 1350, body), 1080, 1350))
+    pages.append((f"ig-{i}", 1080, 1350, page(1080, 1350, s, f"slide {i}", 96, 56, 70, s.get("swipe", i == 1 and n > 1))))
 
-with sync_playwright() as p:
-    b = p.chromium.launch()
-    for name, html, w, h in pages:
+if problems:
+    print("LOW-RES: these images would look pixelated. Get a bigger version, pick another image, or use \"fit\": \"contain\".")
+    print("\n".join("  " + p for p in problems))
+    sys.exit(2)
+
+with sync_playwright() as pw:
+    b = pw.chromium.launch()
+    for name, w, h, html in pages:
         pg = b.new_page(viewport={"width": w, "height": h})
         pg.set_content(html)
         pg.wait_for_timeout(300)
