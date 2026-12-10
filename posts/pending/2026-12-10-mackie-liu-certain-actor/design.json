@@ -1,0 +1,23 @@
+{
+ "x": {
+  "pill": "Avengers: Doomsday",
+  "headline": "Mackie & Liu bonded over <t>hating</t><br>\"a certain actor\"",
+  "img": "ew.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Avengers: Doomsday",
+   "headline": "How Mackie & Liu <t>really</t> bonded",
+   "sub": "\"How much we hated a certain actor.\" Neither of them said who.",
+   "img": "ew.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Who's the <t>\"certain actor\"</t>?",
+   "img": "sam-bucky.jpg",
+   "pos": "30% 40%"
+  }
+ ]
+}
