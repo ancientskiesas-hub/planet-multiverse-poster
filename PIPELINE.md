@@ -13,6 +13,16 @@ Each hourly run (7:30 AM–9:30 PM Central) does this:
 **No death stories (Matthew, Dec 8, 2026):** don't offer obituaries or stories about someone dying (creators, actors, anyone). Matthew doesn't like reporting on deaths. Skip them during the scan and log them in covered.json as skipped.
 **Cross-check every story (Matthew, Dec 4, 2026):** before offering a story, confirm its key facts (who said what, dates, casting, numbers) in at least two independent sources, ideally the original source (the interview, the official post or press release) plus another reputable outlet. Check the publish date too, since search results can surface old articles as new. If a claim can't be confirmed beyond one outlet, either label it clearly (REPORT / RUMOR, naming the outlet) or don't offer it. Only send Matthew what has been checked.
 
+**Slow-news entertainment posts (Matthew, Dec 10, 2026):** when a run has no real news to offer, build ONE fun Marvel post instead and offer it the same way (numbered, cards + captions, he approves). At most one per slow run. Formats:
+   - **FUN FACT** / **BEHIND THE SCENES**: a true, well-documented Marvel fact (casting stories, on-set stories, Easter eggs, comics history). Cross-check in at least two sources like news; if sources disagree on a detail, leave that detail out. No fake viral "facts".
+   - **ON THIS DAY**: release anniversaries, first comic appearances, big casting days (check the date in two sources).
+   - **FAN DEBATE / POLL**: "Best MCU fight?", "Which line hits hardest?" Two-slide hook + "Your turn".
+   - **COMICS VS. MCU**: comic panel/costume next to the screen version.
+   - **TRENDING**: what Marvel fans are talking about right now (e.g. vidIQ's X trending post search), done as our own take, never a repost of someone's post.
+   - **No movie clips.** Don't download or repost film/TV clips (Disney copyright: Facebook/Instagram auto-detect them and X takes them down; strikes can cost the page). Use stills with a famous line written on as a quote card instead.
+   - Pill = the format name (FUN FACT, ON THIS DAY, THROWBACK, FAN DEBATE, COMICS VS. MCU) so it never reads as news. Captions still credit sources ("via Looper") and follow the same X/FB/IG rules. Log them in covered.json with slug prefix `fun-` so the same fact isn't repeated. Prefer topics that tie into what's current (Doomsday week → Doom, FF, X-Men, Avengers history).
+   - Don't send a fun post in a run that already has news; and if Matthew skips one, that's fine, the next slow run can try another.
+
 3. **Add** each offered story to `posts/covered.json` as `{"slug", "title", "source_url", "status": "offered", "date"}`, then push.
 4. **Notify Matthew** with the cards for each story and the captions, numbered. Ask which ones to post.
 **Remind about unanswered stories (Matthew, Dec 4, 2026):** if he gets busy and never answers, don't let those stories quietly sit there. At the start of each run, check `posts/pending/`: any story still `"status": "offered"` in covered.json that he never approved or passed on is unanswered.

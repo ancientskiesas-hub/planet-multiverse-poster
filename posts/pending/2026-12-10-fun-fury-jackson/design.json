@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Marvel drew Nick Fury as <t>Samuel L. Jackson</t> without asking him", "img": "looper-og.jpg", "pos": "50% 35%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Marvel drew <t>Sam Jackson</t> as Nick Fury, without asking", "img": "fury-patch.jpg", "pos": "47% 30%"},
+  {"pill": "The comics, 2002", "headline": "He didn't sue. He <t>got the role</t>", "sub": "Mark Millar & Bryan Hitch modeled Ultimate Fury on Jackson. In 2008 he debuted as Fury in Iron Man's post-credits scene.", "img": "popverse.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Best <t>Nick Fury</t> moment ever?", "img": "fury-gate.jpg", "pos": "33% 35%"}
+ ]
+}
