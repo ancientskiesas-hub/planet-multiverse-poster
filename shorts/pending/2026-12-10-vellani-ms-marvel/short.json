@@ -1,0 +1,79 @@
+{
+ "pill": "AVENGERS: DOOMSDAY",
+ "follow_text": "Follow for more Marvel news",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "msmarvel.jpg",
+   "right": "podcast.jpg",
+   "left_pos": "52% 30%",
+   "right_pos": "84% 40%",
+   "badge": "×",
+   "pill": "AVENGERS: DOOMSDAY",
+   "headline": "It's official: <t>Ms. Marvel</t> is <span style=\"white-space:nowrap\">in Doomsday</span>",
+   "sub": "Iman Vellani is back as Kamala Khan in <span style=\"white-space:nowrap\">Avengers: Doomsday.</span>",
+   "dur": 4.6
+  },
+  {
+   "type": "text",
+   "img": "podcast.jpg",
+   "fit": "contain",
+   "pill": "THE PODCAST",
+   "headline": "She was <t>hosting</t> the countdown",
+   "sub": "Vellani co-hosted Marvel's official Countdown to Avengers: Doomsday podcast with Frank Alvarez.",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "kamala.jpg",
+   "fit": "cover",
+   "pos": "50% 30%",
+   "pill": "THE REVEAL",
+   "headline": "Hidden on <t>her own chair</t>",
+   "sub": "The final episode ended with the camera showing \"Iman Vellani\" on the back of her chair, with the Doomsday title behind it.",
+   "dur": 5.0
+  },
+  {
+   "type": "text",
+   "img": "msmarvel.jpg",
+   "fit": "cover",
+   "pos": "52% 30%",
+   "pill": "IN THEATERS",
+   "headline": "Kamala's back <t>Dec 18</t>",
+   "sub": "Avengers: Doomsday hits U.S. theaters <span style=\"white-space:nowrap\">December 18.</span>",
+   "dur": 4.5
+  },
+  {
+   "type": "poll",
+   "img": "kamala.jpg",
+   "fit": "cover",
+   "pos": "50% 30%",
+   "pill": "YOUR TURN",
+   "question": "<t>Young Avengers</t> next?",
+   "options": [
+    "🙌 Yes, finally",
+    "🤔 Not yet"
+   ],
+   "colors": [
+    "#2ee0c4",
+    "#8a5cff"
+   ],
+   "dur": 4.6
+  }
+ ],
+ "yt_title": "It's Official: Ms. Marvel Is in Avengers: Doomsday",
+ "yt_description": "It's official: Iman Vellani is back as Kamala Khan, aka Ms. Marvel, in Avengers: Doomsday.\n\nVellani co-hosted Marvel's official Countdown to Avengers: Doomsday podcast with Frank Alvarez, and the reveal was hiding in plain sight. The final episode ended with the camera showing \"Iman Vellani\" on the back of her chair, with the Doomsday title behind it.\n\nAvengers: Doomsday hits U.S. theaters December 18. Is Kamala about to start the Young Avengers? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Marvel's Countdown to Avengers: Doomsday podcast (via ComicBookMovie, ComicBook.com)\n\n#shorts #AvengersDoomsday #MsMarvel #KamalaKhan #ImanVellani #Marvel #MCU",
+ "yt_tags": [
+  "Avengers Doomsday",
+  "Ms. Marvel",
+  "Kamala Khan",
+  "Iman Vellani",
+  "Ms Marvel Avengers Doomsday",
+  "Countdown to Avengers Doomsday",
+  "Marvel podcast",
+  "Young Avengers",
+  "Marvel",
+  "MCU"
+ ],
+ "reel_caption": "It's official: Iman Vellani is back as Kamala Khan, aka Ms. Marvel, in Avengers: Doomsday 💥\n\nVellani co-hosted Marvel's official Countdown to Avengers: Doomsday podcast with Frank Alvarez. The final episode ended with the camera showing \"Iman Vellani\" on the back of her chair, with the Doomsday title behind it.\n\nAvengers: Doomsday hits U.S. theaters Dec 18. Is Kamala about to start the Young Avengers? 👇\n\nSource: Marvel's Countdown to Avengers: Doomsday podcast (via ComicBookMovie, ComicBook.com)\n\n#AvengersDoomsday #MsMarvel #KamalaKhan #ImanVellani #MCU #Marvel #YoungAvengers"
+}
