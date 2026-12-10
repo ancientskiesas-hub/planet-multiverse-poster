@@ -59,13 +59,15 @@ def prepared(s, w, h, label):
     im = Image.open(folder / s["img"]).convert("RGB")
     iw, ih = im.size
     if s.get("fit") == "contain":
-        scale = min(w / iw, h / ih)
+        # whole image in the upper part of the post, so the headline sits below it on the dark fill
+        bw, bh, top = (w, round(h * .62), round(h * .085)) if h > w else (round(w * .62), h, 0)
+        scale = min(bw / iw, bh / ih)
         if scale > MAX_UPSCALE and not s.get("lowres_ok"):
             problems.append(f"{label}: {s['img']} is {iw}x{ih}, would be blown up {scale:.2f}x")
         fg = im.resize((max(1, round(iw * scale)), max(1, round(ih * scale))), Image.LANCZOS)
         bg = im.resize((w // 8, h // 8)).filter(ImageFilter.GaussianBlur(4)).resize((w, h), Image.LANCZOS)
         bg = Image.eval(bg, lambda v: int(v * .55))
-        bg.paste(fg, ((w - fg.width) // 2, (h - fg.height) // 2))
+        bg.paste(fg, ((w - fg.width) // 2, top + (bh - fg.height) // 2))
         out = bg
         scale_used = scale
     else:

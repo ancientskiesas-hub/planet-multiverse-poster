@@ -1,40 +1,8 @@
 {
- "x": {
-  "pill": "AVENGERS: DOOMSDAY",
-  "headline": "Feige reveals how <t>Wanda</t> came back",
-  "size": 46,
-  "sub": "\"There came an opportunity based on what we were doing with Doomsday\"",
-  "panels": [
-   {"img": "wanda-tag.jpg", "fit": "contain"}
-  ]
- },
+ "x": {"pill": "Avengers: Doomsday", "headline": "Feige reveals how <t>Wanda</t><br>came back", "img": "wanda-tag.jpg", "pos": "55% 40%"},
  "slides": [
-  {
-   "pill": "KEVIN FEIGE",
-   "headline": "Why <t>Wanda</t> is back",
-   "size": 62,
-   "sub": "Feige says VisionQuest creator Terry Matalas \"kept asking about Wanda\", and Doomsday opened the door for her surprise end tag.",
-   "img": "wanda-tag.jpg",
-   "fit": "cover",
-   "pos": "55% 40%"
-  },
-  {
-   "pill": "IN HIS WORDS",
-   "headline": "\"That <t>little bit</t> at the very end\"",
-   "size": 56,
-   "sub": "\"There came an opportunity based on what we were doing with Doomsday that we could include that little bit at the very end.\" On fans' reactions to the tag: \"I was very heartened by it.\"",
-   "img": "wanda-classic.jpg",
-   "fit": "cover",
-   "pos": "45% 25%"
-  },
-  {
-   "pill": "YOUR TURN",
-   "headline": "Hero or <t>Doom's weapon</t>?",
-   "size": 62,
-   "sub": "Avengers: Doomsday hits U.S. theaters Dec 18. Which side is Wanda on this time? Tell us 👇",
-   "img": "wanda-mom.jpg",
-   "fit": "cover",
-   "pos": "50% 30%"
-  }
+  {"pill": "Kevin Feige", "headline": "Feige reveals why <t>Wanda</t> is back", "img": "wanda-tag.jpg", "pos": "55% 40%"},
+  {"pill": "In his words", "headline": "\"That <t>little bit</t> at the very end\"", "sub": "VisionQuest creator Terry Matalas \"kept asking about Wanda\", and Doomsday opened the door.", "img": "wanda-classic.jpg", "pos": "45% 25%"},
+  {"pill": "Your turn", "headline": "Hero or <t>Doom's weapon</t>?", "img": "wanda-mom.jpg", "fit": "contain"}
  ]
 }
