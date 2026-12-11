@@ -1,0 +1,79 @@
+{
+ "pill": "FUN FACT",
+ "follow_text": "Follow for more Marvel news",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "thor2011.jpg",
+   "right": "liam.jpg",
+   "left_pos": "50% 30%",
+   "right_pos": "50% 30%",
+   "badge": "VS",
+   "pill": "FUN FACT",
+   "headline": "Chris Hemsworth almost lost <t>Thor</t> to <span style=\"white-space:nowrap\">his brother</span>",
+   "sub": "Before the hammer was his, his younger brother Liam was in <span style=\"white-space:nowrap\">the running too.</span>",
+   "dur": 4.6
+  },
+  {
+   "type": "text",
+   "img": "thor2011.jpg",
+   "fit": "cover",
+   "pos": "50% 30%",
+   "pill": "THE AUDITION",
+   "headline": "\"I think my audition <t>sucked</t>\"",
+   "sub": "Chris auditioned for Kenneth Branagh's Thor first and never got a callback, he said in a <span style=\"white-space:nowrap\">Wired interview.</span>",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "liam.jpg",
+   "fit": "cover",
+   "pos": "50% 30%",
+   "pill": "ENTER LIAM",
+   "headline": "Liam made the <t>final shortlist</t>",
+   "sub": "His little brother Liam then auditioned, made Marvel's final shortlist and screen-tested, but was <span style=\"white-space:nowrap\">passed over.</span>",
+   "dur": 5.0
+  },
+  {
+   "type": "text",
+   "img": "chris-lt.jpg",
+   "fit": "contain",
+   "pill": "SECOND SHOT",
+   "headline": "Chris came back <span style=\"white-space:nowrap\"><t>more motivated</t></span>",
+   "sub": "Chris got a second chance, came back with \"a little more motivation\" and won the role. Now he's back as Thor in Avengers: Doomsday, <span style=\"white-space:nowrap\">Dec 18.</span>",
+   "dur": 5.0
+  },
+  {
+   "type": "poll",
+   "img": "brothers.jpg",
+   "fit": "cover",
+   "pos": "50% 30%",
+   "pill": "YOUR TURN",
+   "question": "Could anyone else have been <t>Thor</t>?",
+   "options": [
+    "⚡ Only Chris",
+    "🔨 Liam could've"
+   ],
+   "colors": [
+    "#2ee0c4",
+    "#8a5cff"
+   ],
+   "dur": 4.6
+  }
+ ],
+ "yt_title": "Chris Hemsworth Almost Lost Thor to His Brother Liam",
+ "yt_description": "Fun fact: Chris Hemsworth almost lost Thor to his little brother Liam.\n\nChris auditioned for Kenneth Branagh's Thor first and never heard back. \"I think my audition sucked,\" he said in a Wired interview. Liam then auditioned, made Marvel's final shortlist and screen-tested, but was passed over too.\n\nChris got a second chance, came back with \"a little more motivation\" because his little brother had gotten a look, and won the role. Now he's back as Thor in Avengers: Doomsday, in theaters December 18.\n\nCould anyone else have been Thor? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: SlashFilm, CNBC\n\n#shorts #Thor #ChrisHemsworth #LiamHemsworth #AvengersDoomsday #Marvel #MCU #FunFact",
+ "yt_tags": [
+  "Chris Hemsworth",
+  "Liam Hemsworth",
+  "Thor",
+  "Thor audition",
+  "Thor casting",
+  "Kenneth Branagh",
+  "Avengers Doomsday",
+  "Marvel fun facts",
+  "Marvel",
+  "MCU"
+ ],
+ "reel_caption": "FUN FACT ⚡ Chris Hemsworth almost lost Thor to his little brother Liam.\n\nChris auditioned first and never got a callback. \"I think my audition sucked,\" he told Wired. Liam then made Marvel's final shortlist and screen-tested, but was passed over. Chris got a second shot, came back with \"a little more motivation\" and won the role.\n\nNow he's back as Thor in Avengers: Doomsday, in theaters Dec 18. Could anyone else have been Thor? 👇\n\nSource: SlashFilm, CNBC\n\n#Thor #ChrisHemsworth #LiamHemsworth #AvengersDoomsday #MCU #Marvel #FunFact"
+}
