@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "THE GAME AWARDS 2026",
+  "headline": "Marvel Tōkon wins <t>Best Fighting Game</t>",
+  "img": "team.jpg",
+  "pos": "50% 40%"
+ },
+ "slides": [
+  {
+   "pill": "THE GAME AWARDS 2026",
+   "headline": "Marvel Tōkon is the <t>Best Fighting Game</t> of 2026",
+   "img": "team.jpg",
+   "pos": "45% 40%"
+  },
+  {
+   "pill": "WHAT HAPPENED",
+   "headline": "A <t>4v4 Marvel</t> brawler takes the crown",
+   "sub": "Arc System Works' MARVEL Tōkon: Fighting Souls, published by Sony for PS5 and PC, won Best Fighting Game at The Game Awards. It beat 2XKO, Avatar Legends: The Fighting Game, Invincible VS and My Hero Academia: All's Justice.",
+   "img": "doom.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Have you played <t>Tōkon</t> yet?",
+   "sub": "Who's on your 4-hero team? 👇",
+   "img": "wolverine.jpg",
+   "pos": "50% 40%"
+  }
+ ]
+}

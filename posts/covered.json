@@ -1737,12 +1737,27 @@
   "title": "RDJ to Variety: 'Everything is harder without Paltrow', team wanted Pepper Potts back for Doomsday (Variety via Independent, Screen Rant, Far Out)",
   "source_url": "https://variety.com/2026/film/news/robert-downey-jr-avengers-doomsday-gwyneth-paltrow-return-1236970800/",
   "status": "offered",
-  "date": "2026-12-11"
+  "date": "2026-12-11",
+  "reminded": "2026-12-11T19:38:26Z"
  },
  {
   "slug": "2026-12-11-doom-avengers-campus",
   "title": "WDWINFO: Doctor Doom starts appearing at Disneyland's Avengers Campus Dec 11; Bucky & Yelena joined Nov 27 (not offered: minor parks item, single source)",
   "source_url": "https://www.wdwinfo.com/news-stories/disneyland-news/bucky-makes-his-disneyland-debut-at-avengers-campus/",
+  "status": "skipped",
+  "date": "2026-12-11"
+ },
+ {
+  "slug": "2026-12-11-tokon-tga-fighting",
+  "title": "MARVEL Tōkon: Fighting Souls wins Best Fighting Game at The Game Awards 2026 (EventHubs, GameSpark)",
+  "source_url": "https://www.eventhubs.com/news/2026/dec/11/marvel-tokon-game-awards-winner/",
+  "status": "offered",
+  "date": "2026-12-11"
+ },
+ {
+  "slug": "2026-12-02-blade-2028",
+  "title": "Pure Xbox/The Verge: Xbox near Arkane Lyon deal, Marvel's Blade pushed to 2028 (not offered: Dec 2 report, not fresh)",
+  "source_url": "https://www.purexbox.com/news/2026/12/report-xbox-close-to-finalising-deal-over-arkane-studios-marvels-blade-pushed-to-2028",
   "status": "skipped",
   "date": "2026-12-11"
  }
