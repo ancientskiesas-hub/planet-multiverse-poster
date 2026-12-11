@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Avengers: Doomsday", "headline": "Marvel cuts Doom to <t>MF DOOM</t>", "img": "doom-teaser.jpg", "pos": "50% 50%"},
+ "slides": [
+  {"pill": "Avengers: Doomsday", "headline": "Doom gets the <t>MF DOOM</t> treatment", "sub": "Marvel's one-week teaser runs on Madvillain's \"All Caps\"", "img": "doom-hands.jpg", "pos": "50% 30%"},
+  {"pill": "The details", "headline": "\"Maybe <t>more than one</t>\"", "sub": "Marvel Studios posted the teaser on X on Dec 11 with the caption \"ONE WEEK.\", cut to \"All Caps\" from MF DOOM and Madlib's 2004 album Madvillainy. Asked by Cineatomy about a tribute to MF DOOM in the film, Joe Russo answered: \"Maybe more than one.\"", "img": "doom-teaser.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Spot the <t>DOOM nods</t>?", "sub": "Avengers: Doomsday hits theaters December 18. 👇", "img": "doom-throne.jpg", "pos": "50% 35%"}
+ ]
+}
