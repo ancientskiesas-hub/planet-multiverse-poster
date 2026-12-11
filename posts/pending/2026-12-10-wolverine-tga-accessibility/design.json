@@ -1,0 +1,37 @@
+{
+ "x": {
+  "pill": "THE GAME AWARDS 2026",
+  "headline": "Marvel's Wolverine wins <t>Innovation in Accessibility</t>",
+  "size": 56,
+  "sub": "Insomniac's Wolverine took the award at tonight's Game Awards, beating Forza Horizon 6, Gears of War: E-Day, AC Black Flag Resynced and Rhythm Heaven Groove.",
+  "panels": [{"img": "hero.jpg"}]
+ },
+ "slides": [
+  {
+   "pill": "THE GAME AWARDS 2026",
+   "headline": "Wolverine takes home a <t>trophy</t>",
+   "size": 70,
+   "img": "keyart.jpg",
+   "fit": "cover",
+   "pos": "50% 40%"
+  },
+  {
+   "pill": "WHAT HAPPENED",
+   "headline": "<t>Innovation in Accessibility</t>",
+   "size": 64,
+   "sub": "The award honors games built to be playable by as many people as possible. Insomniac's Marvel's Wolverine won it during tonight's Game Awards pre-show, over Forza Horizon 6, Gears of War: E-Day, AC Black Flag Resynced and Rhythm Heaven Groove.",
+   "img": "tga-keyart.jpg",
+   "fit": "cover",
+   "pos": "88% 50%"
+  },
+  {
+   "pill": "YOUR TURN",
+   "headline": "Should Logan win <t>more</t> tonight?",
+   "size": 68,
+   "sub": "Liam McIntyre is also up for Best Performance as Wolverine. Does he deserve it? 👇",
+   "img": "hero.jpg",
+   "fit": "cover",
+   "pos": "30% 40%"
+  }
+ ]
+}
