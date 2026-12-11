@@ -1752,12 +1752,48 @@
   "title": "MARVEL Tōkon: Fighting Souls wins Best Fighting Game at The Game Awards 2026 (EventHubs, GameSpark)",
   "source_url": "https://www.eventhubs.com/news/2026/dec/11/marvel-tokon-game-awards-winner/",
   "status": "offered",
-  "date": "2026-12-11"
+  "date": "2026-12-11",
+  "reminded": "2026-12-11T20:50:00Z"
  },
  {
   "slug": "2026-12-02-blade-2028",
   "title": "Pure Xbox/The Verge: Xbox near Arkane Lyon deal, Marvel's Blade pushed to 2028 (not offered: Dec 2 report, not fresh)",
   "source_url": "https://www.purexbox.com/news/2026/12/report-xbox-close-to-finalising-deal-over-arkane-studios-marvels-blade-pushed-to-2028",
+  "status": "skipped",
+  "date": "2026-12-11"
+ },
+ {
+  "slug": "2026-12-11-mckellen-no-idea",
+  "title": "Simu Liu: Ian McKellen had 'no idea what's going on' filming Doomsday; Tatum 'Mm-mm' (TheWrap, ComingSoon)",
+  "source_url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ian-mckellen-no-idea-whats-going-on-simu-liu/",
+  "status": "offered",
+  "date": "2026-12-11"
+ },
+ {
+  "slug": "2026-12-11-cumberbatch-arsenal-tease",
+  "title": "Total Film/SHH: Cumberbatch 'I can't talk about Doomsday' in Arsenal interview (not offered: his Doomsday status has flip-flopped for a year; vague tease)",
+  "source_url": "https://www.superherohype.com/movies/715040-benedict-cumberbatch-avengers-doomsday-secret-wars-clue",
+  "status": "skipped",
+  "date": "2026-12-11"
+ },
+ {
+  "slug": "2026-12-11-kirby-only-started-sue",
+  "title": "SuperHeroHype via LRM: Vanessa Kirby 'only started' with Sue Storm (not offered: minor junket quote)",
+  "source_url": "https://www.superherohype.com/movies/715245-vanessa-kirby-fantastic-4-sequels-greate-update-sue-storm-mcu-future",
+  "status": "skipped",
+  "date": "2026-12-11"
+ },
+ {
+  "slug": "2026-12-11-disneyland-doom-witches-video",
+  "title": "Disneyland X: Doom summons his Latverian witches at Avengers Campus (not offered: Doom at Avengers Campus + witches already covered)",
+  "source_url": "https://www.superherohype.com/movies/715210-doctor-doom-haazareth-witches-new-reveal-marvel-fans",
+  "status": "skipped",
+  "date": "2026-12-11"
+ },
+ {
+  "slug": "2026-12-11-fnsm-s2-jan13",
+  "title": "SuperHeroHype: FNSM Season 2 on Disney+ Jan 13, 2027 (not offered: date known since Oct, recap piece)",
+  "source_url": "https://www.superherohype.com/news/713888-avengers-doomsday-spider-man-season-2-release-date-disney",
   "status": "skipped",
   "date": "2026-12-11"
  }
