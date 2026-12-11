@@ -1,0 +1,68 @@
+{
+ "pill": "MARVEL RIVALS",
+ "follow_text": "Follow for more Marvel news",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "doom-sentinels.jpg",
+   "right": "doom.jpg",
+   "left_pos": "45% 35%",
+   "right_pos": "50% 50%",
+   "badge": "👑",
+   "pill": "MARVEL RIVALS",
+   "headline": "<t>Doctor Doom</t> is <span style=\"white-space:nowrap\">finally playable</span>",
+   "sub": "Marvel Rivals has revealed Doom as a playable hero <span style=\"white-space:nowrap\">in Season 12.</span>",
+   "dur": 4.6
+  },
+  {
+   "type": "text",
+   "img": "doom-sentinels.jpg",
+   "fit": "cover",
+   "pos": "45% 35%",
+   "pill": "THE DATE",
+   "headline": "He arrives <t>January 8</t>",
+   "sub": "Season 12 kicks off on January 8, 2027, right after Season 11.5 <span style=\"white-space:nowrap\">wraps up.</span>",
+   "dur": 4.6
+  },
+  {
+   "type": "text",
+   "img": "doom.jpg",
+   "fit": "cover",
+   "pos": "50% 50%",
+   "pill": "BUT FIRST",
+   "headline": "Doom leads the <t>Sentinels</t>",
+   "sub": "Before he's playable, Doom is the villain of the Avengers: Doomsday PvE mode, arriving <span style=\"white-space:nowrap\">Dec 17.</span>",
+   "dur": 5.0
+  },
+  {
+   "type": "poll",
+   "img": "dracula-doom.jpg",
+   "fit": "cover",
+   "pos": "75% 35%",
+   "pill": "YOUR TURN",
+   "question": "Are you maining <t>Doom</t> on day one?",
+   "options": [
+    "👑 Day one main",
+    "🤔 Waiting to see"
+   ],
+   "colors": [
+    "#2ee0c4",
+    "#e0245e"
+   ],
+   "dur": 4.6
+  }
+ ],
+ "yt_title": "Doctor Doom Is Finally Playable in Marvel Rivals (Season 12)",
+ "yt_description": "Doctor Doom is finally coming to Marvel Rivals as a playable hero!\n\nMarvel Rivals has revealed Doom as a playable hero in Season 12, which starts January 8, 2027, right after Season 11.5 ends.\n\nBefore that, Doom is the villain of the new Avengers: Doomsday PvE mode, arriving in Season 11.5 on December 17, where he leads an army of Sentinels.\n\nAre you maining Doom on day one, or waiting to see his kit? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Marvel Rivals\n\n#shorts #MarvelRivals #DoctorDoom #AvengersDoomsday #Marvel #Gaming",
+ "yt_tags": [
+  "Marvel Rivals",
+  "Doctor Doom",
+  "Marvel Rivals Season 12",
+  "Marvel Rivals Doom",
+  "Avengers Doomsday",
+  "NetEase",
+  "Marvel",
+  "Gaming"
+ ],
+ "reel_caption": "Doctor Doom is finally coming to Marvel Rivals as a playable hero 👑\n\nHe arrives with Season 12 on January 8, 2027. Before that, he's the villain of the Avengers: Doomsday PvE mode on Dec 17, leading an army of Sentinels.\n\nAre you maining Doom on day one? 👇\n\nSource: Marvel Rivals\n\n#MarvelRivals #DoctorDoom #AvengersDoomsday #Marvel #Gaming"
+}
