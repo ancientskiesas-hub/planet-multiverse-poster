@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Avengers: Doomsday",
+  "headline": "A new <t>Doomsday special look</t><br>is now on Disney+",
+  "img": "doom-sentinels.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Avengers: Doomsday",
+   "headline": "A Doomsday special look <t>just hit Disney+</t>",
+   "sub": "Streaming now, a week before the movie",
+   "img": "doom-sentinels.jpg",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "The details",
+   "headline": "A <t>5-minute</t> special look",
+   "sub": "Marvel Studios released \"Avengers: Doomsday | A Special Look\" on Disney+ worldwide, a roughly five-minute featurette with members of the cast. It's a preview, not the movie. The film itself is only in theaters from December 18.",
+   "img": "special-look.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Watching it, or going in <t>spoiler-free</t>?",
+   "sub": "Avengers: Doomsday hits theaters December 18. 👇",
+   "img": "thor-steve.jpg",
+   "pos": "50% 25%"
+  }
+ ]
+}
