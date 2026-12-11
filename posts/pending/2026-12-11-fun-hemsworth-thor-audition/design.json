@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Liam Hemsworth almost became <t>Thor</t>", "img": "brothers.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Chris Hemsworth almost lost <t>Thor</t> to his little brother", "img": "thor2011.jpg", "fit": "contain"},
+  {"pill": "What happened", "headline": "\"I think my audition <t>sucked</t>\"", "sub": "Chris auditioned for Kenneth Branagh's Thor first and never got a callback. His younger brother Liam then made Marvel's final shortlist, but was passed over. Chris got a second shot, and the hammer was his.", "img": "liam.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Could anyone else have been <t>Thor</t>?", "img": "brothers.jpg", "fit": "contain"}
+ ]
+}

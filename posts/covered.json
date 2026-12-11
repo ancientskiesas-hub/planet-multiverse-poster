@@ -1692,12 +1692,27 @@
   "title": "Avengers: Doomsday | A Special Look (~5 min featurette with cast) released on Disney+ worldwide (Screen Rant, Softonic, Dec 11)",
   "source_url": "https://screenrant.com/avengers-doomsday-a-special-look-disney-plus-release/",
   "status": "offered",
-  "date": "2026-12-11"
+  "date": "2026-12-11",
+  "reminded": "2026-12-11T15:55:00Z"
  },
  {
   "slug": "2026-12-10-morrison-back-at-marvel",
   "title": "Grant Morrison tells Rolling Stone 'I just started on a Marvel thing that I can't talk about yet' + did 'a big Marvel show last year' (not offered: unnamed project, interview is a Frank Miller death tribute)",
   "source_url": "https://bleedingcool.com/comics/grant-morrison-back-at-marvel-comics-talks-dc-and-pronouns/",
+  "status": "skipped",
+  "date": "2026-12-11"
+ },
+ {
+  "slug": "2026-12-11-fun-hemsworth-thor-audition",
+  "title": "FUN FACT: Chris Hemsworth almost lost Thor to brother Liam (first audition 'sucked', Liam made final shortlist) (SlashFilm, CNBC, CinemaBlend)",
+  "source_url": "https://www.slashfilm.com/904895/chris-hemsworths-thor-audition-sucked-and-liam-hemsworth-almost-got-the-job-instead",
+  "status": "offered",
+  "date": "2026-12-11"
+ },
+ {
+  "slug": "2026-12-11-young-avengers-doomsday-rumor",
+  "title": "AOL/SuperHeroHype: Nerd Tower rumor of Kate/Kamala/Cassie scene in Doomsday (not offered: insider X post, unverified)",
+  "source_url": "https://www.aol.com/articles/avengers-doomsday-surprise-marvel-team-151838880.html",
   "status": "skipped",
   "date": "2026-12-11"
  }
