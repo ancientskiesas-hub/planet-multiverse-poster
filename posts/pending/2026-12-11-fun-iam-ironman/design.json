@@ -1,0 +1,29 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "\"I am <t>Iron Man</t>\" was never in the script",
+  "img": "presser.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "The line that launched the MCU was <t>improvised</t>",
+   "img": "desert.jpg",
+   "pos": "50% 20%"
+  },
+  {
+   "pill": "What happened",
+   "headline": "Tony was supposed to <t>stick to the alibi</t>",
+   "sub": "At the end of Iron Man (2008), Stark is handed a cover story: he was on his yacht, and the man in the suit was his bodyguard. Robert Downey Jr. went off script and said \"I am Iron Man.\" Kevin Feige later said it was \"very much in keeping with who that character is.\"",
+   "img": "presser.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Your favorite <t>RDJ</t> line ever?",
+   "img": "doom.jpg",
+   "pos": "50% 35%"
+  }
+ ]
+}
