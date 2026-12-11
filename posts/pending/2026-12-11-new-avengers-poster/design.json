@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Avengers: Doomsday",
+  "headline": "Doom crushes the tower in<br>the <t>New Avengers</t> poster",
+  "img": "poster-wide.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Avengers: Doomsday",
+   "headline": "Doom has the tower <t>in his fist</t>",
+   "sub": "Marvel Studios' new New Avengers poster",
+   "img": "poster-wide.jpg",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "The details",
+   "headline": "\"The New Avengers <t>will return</t>\"",
+   "sub": "Marvel Studios shared this illustrated poster by artist Ryan Shumate on Instagram. A giant Doctor Doom crushes the Avengers' building in one hand while the New Avengers (Bucky, Yelena, John Walker, Bob, Red Guardian and Ghost) look up from below.",
+   "img": "poster-full.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Can the New Avengers <t>stop Doom</t>?",
+   "sub": "Avengers: Doomsday hits theaters December 18. 👇",
+   "img": "yelena.jpg",
+   "pos": "50% 30%"
+  }
+ ]
+}
