@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Avengers: Doomsday",
+  "headline": "Doom takes the <t>throne</t><br>in new ODEON poster",
+  "img": "odeon-wide.jpg",
+  "pos": "50% 40%"
+ },
+ "slides": [
+  {
+   "pill": "Avengers: Doomsday",
+   "headline": "Doom takes the <t>throne</t>",
+   "sub": "A new teaser poster by artist Matt Ferguson",
+   "img": "odeon-wide.jpg",
+   "pos": "50% 35%"
+  },
+  {
+   "pill": "The details",
+   "headline": "An <t>ODEON exclusive</t>",
+   "sub": "Matt Ferguson made this teaser poster exclusively for ODEON Cinemas and nine European partner chains. Doom sits on his throne above a shattered Avengers logo. ODEON is giving away signed, framed A3 prints to UK fans who book Doomsday online by Dec 20.",
+   "img": "odeon-poster.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Poster Doom or <t>movie Doom</t>?",
+   "sub": "Which throne room looks more menacing?",
+   "img": "film-throne.jpg",
+   "pos": "50% 35%"
+  }
+ ]
+}
