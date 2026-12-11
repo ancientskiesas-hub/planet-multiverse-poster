@@ -1804,12 +1804,27 @@
   "source_url": "https://www.billboard.com/culture/tv-film/avengers-doomsday-teaser-madvillain-all-caps-1236403816/",
   "status": "offered",
   "date": "2026-12-11",
-  "offered": "2026-12-11T22:36:35Z"
+  "offered": "2026-12-11T22:36:35Z",
+  "reminded": "2026-12-11T23:40:00Z"
  },
  {
   "slug": "2026-12-11-avx-clip-cyclops",
   "title": "CBM: new Doomsday clip, Cyclops vs Sam Wilson Cap, Shang-Chi vs Gambit; Marsden 'turn up the volume' (not offered: only a fan-account embed, overlaps Dec 9 AvX promo and covered X-Men clips)",
   "source_url": "https://comicbookmovie.com/avengers/avengers-doomsday/you-messed-with-the-wrong-earth---avengers-vs-x-men-in-action-packed-new-avengers-doomsday-clip-a231473",
+  "status": "skipped",
+  "date": "2026-12-11"
+ },
+ {
+  "slug": "2026-12-10-tokyo-comiccon-deadpool-wolverine-statues",
+  "title": "ComicBook.com/Hollywood Handle: Doomsday display at Tokyo Comic-Con has Deadpool & Wolverine statues (not offered: Dec 10, regional display, not a casting confirmation)",
+  "source_url": "https://comicbook.com/movies/news/marvel-just-officially-revealed-wolverine-deadpool-for-doomsday-but-in-the-most-confusing-way-possible/",
+  "status": "skipped",
+  "date": "2026-12-11"
+ },
+ {
+  "slug": "2026-12-11-schwartz-sue-storm-surprise",
+  "title": "GeekTyrant via ScreenRant: producer Jonathan Schwartz says Sue Storm will surprise most in Doomsday (not offered: minor junket quote)",
+  "source_url": "https://geektyrant.com/news/avengers-doomsday-producer-reveals-which-marvel-hero-will-surprise-audiences-the-most",
   "status": "skipped",
   "date": "2026-12-11"
  }
