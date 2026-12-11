@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Behind the Scenes", "headline": "Endgame's portals scene was <t>a reshoot</t>", "img": "portals-cap.jpg", "pos": "40% 40%"},
+ "slides": [
+  {"pill": "Behind the Scenes", "headline": "The portals scene you love was <t>a reshoot</t>", "img": "portals-cap.jpg", "fit": "contain"},
+  {"pill": "What happened", "headline": "\"I remember fighting that one <t>for months</t>\"", "sub": "Joe Russo told Empire the first cut just circled the camera around Steve Rogers with everyone already gathered behind him. After months of edit-room debate, the Russos shot the portal arrivals during reshoots. Co-writer Stephen McFeely says he thought the first cut \"worked pretty well.\"", "img": "portals-wakanda.png", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Can Doomsday <t>top the portals</t>?", "sub": "Avengers: Doomsday hits theaters December 18.", "img": "doom-throne.jpg", "pos": "50% 35%"}
+ ]
+}
