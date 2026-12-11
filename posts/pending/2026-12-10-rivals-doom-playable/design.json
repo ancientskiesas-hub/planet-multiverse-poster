@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Marvel Rivals", "headline": "<t>Doctor Doom</t> is coming to<br>Marvel Rivals on Jan 8", "img": "doom-sentinels.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Marvel Rivals", "headline": "<t>Doom</t> is finally playable", "sub": "Season 12 arrives January 8", "img": "doom-sentinels.jpg", "pos": "45% 30%"},
+  {"pill": "The details", "headline": "The <t>Emperor</t> returns", "sub": "Marvel Rivals has revealed Doctor Doom as a playable hero in Season 12, which starts January 8, 2027. Before that, he's the villain of the Avengers: Doomsday PvE mode, coming to Season 11.5 on Dec 17.", "img": "doom.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Are you <t>maining Doom</t> on day one?", "img": "dracula-doom.jpg", "fit": "contain"}
+ ]
+}
