@@ -4,7 +4,11 @@
   "headline": "Marvel's Wolverine wins <t>Innovation in Accessibility</t>",
   "size": 56,
   "sub": "Insomniac's Wolverine took the award at tonight's Game Awards, beating Forza Horizon 6, Gears of War: E-Day, AC Black Flag Resynced and Rhythm Heaven Groove.",
-  "panels": [{"img": "hero.jpg"}]
+  "panels": [
+   {
+    "img": "hero.jpg"
+   }
+  ]
  },
  "slides": [
   {
@@ -26,9 +30,9 @@
   },
   {
    "pill": "YOUR TURN",
-   "headline": "Should Logan win <t>more</t> tonight?",
+   "headline": "Have you played <t>Wolverine</t> yet?",
    "size": 68,
-   "sub": "Liam McIntyre is also up for Best Performance as Wolverine. Does he deserve it? 👇",
+   "sub": "A Game Awards win for making Logan's game playable by more people. Is it on your list? 👇",
    "img": "hero.jpg",
    "fit": "cover",
    "pos": "30% 40%"
