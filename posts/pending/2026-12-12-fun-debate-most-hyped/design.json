@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fan Debate", "headline": "6 days to Doomsday: who are you <t>most hyped</t> to see?", "img": "doom-throne.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Fan Debate", "headline": "<t>6 days</t> to Doomsday. Who are you most hyped for?", "img": "thor-steve.jpg", "pos": "68% 30%"},
+  {"pill": "Who's back", "headline": "Steve, Thor, Gambit and <t>Ms. Marvel</t>", "sub": "Chris Evans is back as Steve Rogers and Chris Hemsworth as Thor. Channing Tatum returns as Gambit, and Marvel confirmed Iman Vellani's Ms. Marvel this week. Robert Downey Jr. leads as Doctor Doom. In theaters December 18.", "img": "gambit-dw.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Steve? Thor? Gambit? <t>Ms. Marvel?</t> Tell us below", "img": "msmarvel.jpg", "pos": "60% 30%"}
+ ]
+}
