@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Channing Tatum waited <t>10 years</t> to play Gambit", "img": "gambit-dw.jpg", "pos": "50% 35%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Channing Tatum waited <t>10 years</t> to play Gambit", "img": "gambit-dw.jpg", "pos": "55% 40%"},
+  {"pill": "What happened", "headline": "\"It was like <t>losing a friend</t>\"", "sub": "Tatum signed on for a solo Gambit movie at Fox in 2014. Three directors came and went over five years, and the film was shelved after Disney bought Fox in 2019. Tatum told Variety in 2022: \"I was so ready to play him.\"", "img": "tatum.jpg", "fit": "contain"},
+  {"pill": "Finally", "headline": "\"I thought I had <t>lost Gambit</t> forever\"", "sub": "He finally suited up as Remy LeBeau in Deadpool & Wolverine (2024), and he's back as Gambit in Avengers: Doomsday, in theaters December 18.", "img": "gambit-deadpool.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Should Gambit finally get <t>his own movie</t>?", "img": "gambit-card.png", "fit": "contain"}
+ ]
+}
