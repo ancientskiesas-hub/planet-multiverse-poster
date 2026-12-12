@@ -1,0 +1,29 @@
+{
+ "x": {
+  "pill": "Avengers: Doomsday",
+  "headline": "Russos: <t>\"Never leave your seat\"</t>",
+  "img": "doom-powers.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Avengers: Doomsday",
+   "headline": "Don't leave when the <t>credits</t> start",
+   "img": "doom-powers.jpg",
+   "pos": "62% 30%"
+  },
+  {
+   "pill": "What they said",
+   "headline": "\"There's a lot of <t>nuggets</t>\"",
+   "sub": "Joe and Anthony Russo, in an interview shared by UK cinema chain Cineworld: \"Never leave your seat… Once those credits start, there's a lot of nuggets. Not just post credit.\" They didn't say how many scenes or who's in them. Doomsday opens December 18 (India December 17).",
+   "img": "cast.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Who do you want in the <t>post-credits</t>?",
+   "img": "doom-sentinels.jpg",
+   "pos": "50% 30%"
+  }
+ ]
+}
