@@ -1,0 +1,29 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Hugh Jackman <t>wasn't</t> the first Wolverine",
+  "img": "claws.jpg",
+  "pos": "50% 35%"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Hugh Jackman <t>wasn't</t> the first Wolverine cast",
+   "img": "claws.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "What happened",
+   "headline": "\"Tom Cruise <t>didn't let me</t> do it\"",
+   "sub": "Dougray Scott was cast as Wolverine in X-Men (2000), but Mission: Impossible 2 ran far past its schedule and he couldn't leave. Scott told The Telegraph in 2020 that Cruise kept him on the film. Jackman got the claws, and Scott later said: \"I love what Hugh did with it.\"",
+   "img": "scott.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Could anyone else have been <t>Wolverine</t>?",
+   "img": "logan.jpg",
+   "fit": "contain"
+  }
+ ]
+}
