@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Tom Hiddleston auditioned for <t>Thor</t>, not Loki", "img": "loki-mcu.png", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Loki's actor auditioned for <t>Thor</t>", "img": "test-mjolnir.png", "fit": "contain"},
+  {"pill": "What happened", "headline": "\"I only ever auditioned for <t>Thor</t>\"", "sub": "For Kenneth Branagh's Thor (2011), Tom Hiddleston bulked up and screen-tested with a long blond wig and Mjolnir. \"I never auditioned for Loki,\" he told Jimmy Fallon. \"I only ever auditioned for Thor, which is nuts.\"", "img": "test-wig.png", "fit": "contain"},
+  {"pill": "The twist", "headline": "Branagh saw a <t>Loki</t>", "sub": "Branagh, who knew Hiddleston from the stage, cast him as the villain instead and gave Thor to Chris Hemsworth. \"Tom gave you an impression that he could be ready for anything,\" Branagh told Entertainment Weekly. Now he's back as Loki in Avengers: Doomsday, December 18.", "img": "loki-mcu.png", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Would Hiddleston have made a good <t>Thor</t>?", "img": "loki-avengers.jpg", "fit": "contain"}
+ ]
+}
