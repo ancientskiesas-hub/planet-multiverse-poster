@@ -1,0 +1,29 @@
+{
+ "x": {
+  "pill": "Marvel x Kai Cenat",
+  "headline": "<t>RDJ</t> crashed Kai Cenat's<br>Avengers stream",
+  "img": "yt-max.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Marvel x Kai Cenat",
+   "headline": "<t>RDJ</t> crashed Kai Cenat's <t>Avengers</t> stream",
+   "img": "yt-max.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "What happened",
+   "headline": "A standing ovation, then <t>keyboard chaos</t>",
+   "sub": "The Doomsday cast joined Kai's stream from the LA press junket. Robert Downey Jr. mashed the keyboard until the stream cut out, a bit ComicBook.com calls obviously staged. It ran about 45 minutes with nearly 500K viewers.",
+   "img": "cast.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Was it an <t>accident</t> or pure <t>Doom</t>?",
+   "img": "kino.jpg",
+   "fit": "contain"
+  }
+ ]
+}
