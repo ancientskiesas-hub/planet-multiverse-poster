@@ -1,5 +1,0 @@
-cast.jpg https://comicbook.com/wp-content/uploads/sites/4/2026/11/The-cast-of-Avengers-Doomsday.jpg
-secretcast.jpg https://comicbook.com/wp-content/uploads/sites/4/2026/12/Avengers-Doomsday-Secret-Cast-Members-Characters-.jpg
-yt-max.jpg https://i.ytimg.com/vi/o7RZhs3tSPo/maxresdefault.jpg
-yt-hq.jpg https://i.ytimg.com/vi/o7RZhs3tSPo/hqdefault.jpg
-kino.jpg https://static.kino.de/81/31/8c/4cca1c5d0eecc627ec898c4db1_ZmMgODg1Zjg5MmRmZmZmIDEyMDAgNjc1IHUDODE0YTVlYzc4Y2I=.jpg
