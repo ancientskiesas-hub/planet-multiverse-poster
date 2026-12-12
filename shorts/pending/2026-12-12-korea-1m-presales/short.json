@@ -1,0 +1,89 @@
+{
+ "pill": "AVENGERS: DOOMSDAY",
+ "follow_text": "Follow for more Marvel news",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "doom-korea.jpg",
+   "right": "thor-steve.jpg",
+   "left_pos": "50% 25%",
+   "right_pos": "65% 30%",
+   "badge": "1M",
+   "pill": "BOX OFFICE",
+   "headline": "<t>1 million</t> presales in Korea",
+   "sub": "Avengers: Doomsday just passed 1 million advance tickets in South Korea, four days before it <span style=\"white-space:nowrap\">opens there.</span>",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "film-throne.jpg",
+   "fit": "cover",
+   "pos": "50% 35%",
+   "pill": "THE NUMBERS",
+   "headline": "<t>1,030,586</t> tickets",
+   "sub": "Korea's KOBIS box office network counted 1,030,586 advance tickets on the morning of <span style=\"white-space:nowrap\">Dec 12</span>, with a 66.5% booking rate.",
+   "dur": 5.0
+  },
+  {
+   "type": "text",
+   "img": "doom-korea.jpg",
+   "fit": "cover",
+   "pos": "50% 25%",
+   "pill": "RECORD PACE",
+   "headline": "<t>500K</t> by day 4",
+   "sub": "It sold about 320,000 tickets in the first 24 hours, hit 500,000 on day 4 and passed 1 million <span style=\"white-space:nowrap\">on Dec 11.</span>",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "thor-steve.jpg",
+   "fit": "cover",
+   "pos": "65% 30%",
+   "pill": "VS SPIDER-MAN",
+   "headline": "Ahead of <t>Brand New Day</t>",
+   "sub": "That's the biggest presale of any 2026 release in Korea, beating Spider-Man: Brand New Day <span style=\"white-space:nowrap\">(about 934,000).</span>",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "wikitree.jpg",
+   "fit": "contain",
+   "pill": "DEC 16",
+   "headline": "Doom vs <t>Dune</t>",
+   "sub": "Korea gets Doomsday first in the world on Dec 16, the same day as Dune: Part Three (about <span style=\"white-space:nowrap\">323,000 presales).</span>",
+   "dur": 5.0
+  },
+  {
+   "type": "poll",
+   "img": "film-throne.jpg",
+   "fit": "cover",
+   "pos": "50% 35%",
+   "pill": "YOUR TURN",
+   "question": "Which are you seeing <t>first</t>?",
+   "options": [
+    "🛡️ Doomsday",
+    "🏜️ Dune"
+   ],
+   "colors": [
+    "#2ee0c4",
+    "#e8a33c"
+   ],
+   "dur": 4.6
+  }
+ ],
+ "yt_title": "Avengers: Doomsday Passes 1 Million Presales in Korea",
+ "yt_description": "Avengers: Doomsday just passed 1 million advance tickets in South Korea, four days before it opens there.\n\nAccording to Korea's KOBIS box office network, Doomsday had 1,030,586 advance tickets on the morning of December 12, with a 66.5% booking rate. That's the biggest presale of any 2026 release in Korea, ahead of Spider-Man: Brand New Day (about 934,000). It sold about 320,000 in the first 24 hours, hit 500,000 on day 4 and passed 1 million on December 11.\n\nKorea gets Avengers: Doomsday first in the world on December 16, the same day as Dune: Part Three (about 323,000 presales).\n\nDoom or Dune first? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Segye Ilbo, Dailian (KOBIS data)\n\n#shorts #AvengersDoomsday #BoxOffice #DoctorDoom #Marvel #MCU #Korea",
+ "yt_tags": [
+  "Avengers Doomsday",
+  "Avengers Doomsday box office",
+  "Avengers Doomsday presales",
+  "Korea box office",
+  "Doctor Doom",
+  "Spider-Man Brand New Day",
+  "Dune Part Three",
+  "Marvel",
+  "MCU",
+  "Marvel Studios"
+ ],
+ "reel_caption": "Avengers: Doomsday just passed 1 MILLION advance tickets in South Korea 🔥\n\nKorea's KOBIS box office network counted 1,030,586 advance tickets on the morning of December 12 (66.5% booking rate). That's the biggest presale of any 2026 release in Korea, ahead of Spider-Man: Brand New Day (about 934,000). It hit 500,000 on day 4 and passed 1 million on December 11.\n\nKorea gets Doomsday first in the world on December 16, the same day as Dune: Part Three (about 323,000 presales).\n\nDoom or Dune first? 👇\n\nSource: Segye Ilbo, Dailian (KOBIS data)\n\n#AvengersDoomsday #BoxOffice #DoctorDoom #MCU #Marvel #MarvelStudios #Korea"
+}
