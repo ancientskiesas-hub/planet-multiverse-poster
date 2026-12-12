@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Box office",
+  "headline": "Doomsday passes <t>1 million</t> presales in Korea",
+  "img": "thor-steve.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Box office",
+   "headline": "<t>1 million</t> presales in Korea",
+   "sub": "Biggest advance sale of any 2026 release there",
+   "img": "doom-korea.jpg",
+   "pos": "50% 20%"
+  },
+  {
+   "pill": "The numbers",
+   "headline": "Ahead of <t>Brand New Day</t>",
+   "sub": "Korea's KOBIS network had Avengers: Doomsday at 1,030,586 advance tickets on the morning of Dec 12, with a 66.5% booking rate. That beats Spider-Man: Brand New Day's presale total (about 934,000), the year's previous high. It hit 500,000 on day 4 and passed 1 million on Dec 11 (Dailian, Segye Ilbo).",
+   "img": "film-throne.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Doom vs Dune on <t>Dec 16</t>",
+   "sub": "Korea gets Doomsday first in the world, the same day as Dune: Part Three (about 323,000 presales). Which are you seeing first?",
+   "img": "wikitree.jpg",
+   "fit": "contain"
+  }
+ ]
+}

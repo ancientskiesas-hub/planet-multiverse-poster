@@ -1931,5 +1931,27 @@
   "source_url": "https://www.koimoi.com/hollywood-news/avengers-doomsdays-last-minute-production-update-raises-questions-about-marvels-strategy-to-its-multiverse-crossover/",
   "status": "skipped",
   "date": "2026-12-12"
+ },
+ {
+  "slug": "2026-12-12-korea-1m-presales",
+  "title": "Avengers: Doomsday passes 1M advance tickets in Korea (1,030,586, 66.5%, KOBIS), year's biggest, beats BND ~934K; Dune 3 ~323K",
+  "source_url": "https://www.segye.com/newsView/20261212503523",
+  "status": "offered",
+  "date": "2026-12-12",
+  "offered": "2026-12-12T17:36:24Z"
+ },
+ {
+  "slug": "2026-12-12-koimoi-400m-global-presales",
+  "title": "Koimoi: Doomsday global presales reportedly cross $400M (not offered: unverified single outlet, presales angle heavily covered)",
+  "source_url": "https://www.koimoi.com/box-office/avengers-doomsday-box-office-global-pre-sales-cross-a-massive-400m-milestone-with-still-5-days-to-go/",
+  "status": "skipped",
+  "date": "2026-12-12"
+ },
+ {
+  "slug": "2026-12-12-boxofficepro-370-400m",
+  "title": "Main Street Mouse: Boxoffice Pro tracks $370-400M domestic opening (not offered: tracking/forecast angle already covered)",
+  "source_url": "https://themainstreetmouse.com/2026/12/12/avengers-doomsday-presales-record-opening-box-office",
+  "status": "skipped",
+  "date": "2026-12-12"
  }
 ]
