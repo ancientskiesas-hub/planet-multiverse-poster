@@ -1989,9 +1989,10 @@
   "slug": "2026-12-12-kai-cenat-rdj-ends-stream",
   "title": "Doomsday cast joins Kai Cenat's stream from LA junket; RDJ standing ovation, mashes keyboard and the stream cuts out (~45 min, ~500K viewers) (ComicBook.com, DiscussingFilm, Digg)",
   "source_url": "https://comicbook.com/movies/news/doomsday-cast-assembled-for-kai-cenats-livestream-then-rdj-mistakenly-cut-it-off-early-video/",
-  "status": "offered",
+  "status": "approved",
   "date": "2026-12-12",
-  "offered": "2026-12-12T21:34:29Z"
+  "offered": "2026-12-12T21:34:29Z",
+  "auto_approved": "2026-12-12T22:32:03Z"
  },
  {
   "slug": "2026-11-27-villeneuve-dunesday-disappointed",
