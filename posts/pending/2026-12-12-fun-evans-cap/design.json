@@ -1,0 +1,29 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Chris Evans said <t>no</t> to Captain America",
+  "img": "cap2011.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Chris Evans almost <t>passed</t> on Captain America",
+   "img": "cap2011.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "What happened",
+   "headline": "\"I was saying no out of <t>fear</t>\"",
+   "sub": "Marvel offered Evans a nine-picture contract, and he turned it down more than once. He told Jimmy Kimmel in 2016 that social anxiety about the industry scared him off. After talking it over with family and friends, he said yes: \"You can't do anything out of fear.\"",
+   "img": "endgame.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Could anyone else have been <t>Cap</t>?",
+   "img": "steve.jpg",
+   "pos": "70% 30%"
+  }
+ ]
+}

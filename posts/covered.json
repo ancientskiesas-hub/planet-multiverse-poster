@@ -1721,7 +1721,7 @@
   "slug": "2026-12-11-fun-iam-ironman",
   "title": "FUN FACT: RDJ improvised 'I am Iron Man' at the end of Iron Man (2008) instead of the alibi; Feige: 'very much in keeping with who that character is' (SYFY, SlashFilm, GamesRadar)",
   "source_url": "https://www.syfy.com/syfy-wire/kevin-feige-reflects-on-how-one-ad-lib-in-iron-man-set-the-tone-for-the-mcu",
-  "status": "offered",
+  "status": "expired",
   "date": "2026-12-11",
   "reminded": "2026-12-11T18:45:00Z"
  },
@@ -1736,7 +1736,7 @@
   "slug": "2026-12-11-rdj-pepper",
   "title": "RDJ to Variety: 'Everything is harder without Paltrow', team wanted Pepper Potts back for Doomsday (Variety via Independent, Screen Rant, Far Out)",
   "source_url": "https://variety.com/2026/film/news/robert-downey-jr-avengers-doomsday-gwyneth-paltrow-return-1236970800/",
-  "status": "offered",
+  "status": "expired",
   "date": "2026-12-11",
   "reminded": "2026-12-11T19:38:26Z"
  },
@@ -1751,7 +1751,7 @@
   "slug": "2026-12-11-tokon-tga-fighting",
   "title": "MARVEL Tōkon: Fighting Souls wins Best Fighting Game at The Game Awards 2026 (EventHubs, GameSpark)",
   "source_url": "https://www.eventhubs.com/news/2026/dec/11/marvel-tokon-game-awards-winner/",
-  "status": "offered",
+  "status": "expired",
   "date": "2026-12-11",
   "reminded": "2026-12-11T20:50:00Z"
  },
@@ -1766,7 +1766,7 @@
   "slug": "2026-12-11-mckellen-no-idea",
   "title": "Simu Liu: Ian McKellen had 'no idea what's going on' filming Doomsday; Tatum 'Mm-mm' (TheWrap, ComingSoon)",
   "source_url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ian-mckellen-no-idea-whats-going-on-simu-liu/",
-  "status": "offered",
+  "status": "expired",
   "date": "2026-12-11",
   "reminded": "2026-12-11T21:35:00Z"
  },
@@ -1802,7 +1802,7 @@
   "slug": "2026-12-11-mfdoom-one-week",
   "title": "Marvel Studios 'ONE WEEK.' Doomsday teaser set to Madvillain's 'All Caps'; Joe Russo on MF DOOM tributes: 'Maybe more than one' (Billboard, ComingSoon, Complex)",
   "source_url": "https://www.billboard.com/culture/tv-film/avengers-doomsday-teaser-madvillain-all-caps-1236403816/",
-  "status": "offered",
+  "status": "expired",
   "date": "2026-12-11",
   "offered": "2026-12-11T22:36:35Z",
   "reminded": "2026-12-11T23:40:00Z"
@@ -1890,5 +1890,27 @@
   "source_url": "https://www.superherohype.com/video-games/715409-marvel-studios-kevin-feige-gta-6-connection",
   "status": "skipped",
   "date": "2026-12-11"
+ },
+ {
+  "slug": "2026-12-12-russo-week-and-half",
+  "title": "Anthony Russo: stopped touching Doomsday 'maybe a week and a half ago' (UK presser via GamesRadar) (not offered: Dec 10, not fresh)",
+  "source_url": "https://kotaku.com/avengers-doomsday-anthony-joe-russo-interview-wrapped-2001007069",
+  "status": "skipped",
+  "date": "2026-12-12"
+ },
+ {
+  "slug": "2026-12-12-feige-india-first",
+  "title": "Feige to NDTV on Doomsday opening in India Dec 17, a day before US; hopes for an Indian character (not offered: Dec 11, India release story covered)",
+  "source_url": "https://www.thedailyjagran.com/entertainment/news/kevin-feige-explains-why-avengers-doomsday-is-releasing-in-india-before-the-us-10339507",
+  "status": "skipped",
+  "date": "2026-12-12"
+ },
+ {
+  "slug": "2026-12-12-fun-evans-cap",
+  "title": "FUN FACT: Chris Evans turned down Captain America more than once (nine-picture deal, 'I was saying no out of fear', Kimmel 2016; Mental Floss, SlashFilm)",
+  "source_url": "https://www.mentalfloss.com/entertainment/movies/chris-evans-turned-down-captain-america-several-times",
+  "status": "offered",
+  "date": "2026-12-12",
+  "offered": "2026-12-12T13:50:00Z"
  }
 ]
