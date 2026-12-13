@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "On This Day", "headline": "5 years ago today, <t>No Way Home</t> premiered", "img": "still1.jpeg", "pos": "50% 35%"},
+ "slides": [
+  {"pill": "On This Day", "headline": "5 years ago today, <t>No Way Home</t> premiered", "img": "still1.jpeg", "pos": "62% 40%"},
+  {"pill": "The secret", "headline": "Two Spider-Men <t>missed</t> their own premiere", "sub": "Spider-Man: No Way Home had its world premiere in Los Angeles on Dec 13, 2021. Tobey Maguire and Andrew Garfield's returns were still being kept secret to protect spoilers, so neither could walk the red carpet.", "img": "lab.jpg", "fit": "contain"},
+  {"pill": "The twist", "headline": "So they <t>snuck into</t> a theater", "sub": "\"Me and Tobey snuck into a theater together and no one knew we were there,\" Garfield told Entertainment Tonight. He watched on opening night in a baseball cap and a mask.", "img": "meme.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Doomsday premieres <t>tomorrow</t>. Who's hiding this time?", "img": "three-together.jpg", "fit": "contain"}
+ ]
+}
