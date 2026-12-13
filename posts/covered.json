@@ -2028,9 +2028,10 @@
   "slug": "2026-12-12-fun-hiddleston-thor",
   "title": "FUN FACT: Tom Hiddleston auditioned for Thor, not Loki (blond wig + Mjolnir screen test; 'I only ever auditioned for Thor, which is nuts', Fallon; Branagh cast him as Loki; back in Doomsday) (Mental Floss, Cheat Sheet, Complex, GamesRadar)",
   "source_url": "https://www.mentalfloss.com/entertainment/movies/tom-hiddleston-actor-facts",
-  "status": "offered",
+  "status": "approved",
   "date": "2026-12-12",
-  "offered": "2026-12-12T23:45:00Z"
+  "offered": "2026-12-12T23:45:00Z",
+  "auto_approved": "2026-12-13T00:40:00Z"
  },
  {
   "slug": "2026-12-12-feige-miles-not-doomsday",
