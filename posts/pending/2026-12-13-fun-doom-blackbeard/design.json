@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Doctor Doom's first evil plan? <t>Pirate treasure</t>", "img": "ff5-cover.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Doctor Doom's first evil plan? <t>Pirate treasure</t>", "img": "ff5-cover.jpg", "fit": "contain"},
+  {"pill": "What happened", "headline": "Bring me <t>Blackbeard's treasure</t>", "sub": "In his debut, Fantastic Four #5 (July 1962) by Stan Lee and Jack Kirby, Doom took Sue Storm hostage and sent Reed, Ben and Johnny back centuries on his time machine to bring him Blackbeard's legendary treasure. To blend in, the Thing put on Blackbeard's clothes.", "img": "panel-blackbeard.jpg", "pos": "50% 45%"},
+  {"pill": "The twist", "headline": "The Thing <t>was</t> Blackbeard", "sub": "The team realized Ben, in his disguise, was the Blackbeard that history remembers. As the comic puts it: \"He came back to the past to find... himself!\"", "img": "panel-twist.jpg", "pos": "50% 0%"},
+  {"pill": "Your turn", "headline": "Pirate Doom or <t>multiverse Doom</t>?", "sub": "Doom returns in Avengers: Doomsday, in theaters December 18. Which era of Doom do you want?", "img": "doom-throne.jpg", "pos": "50% 35%"}
+ ]
+}
