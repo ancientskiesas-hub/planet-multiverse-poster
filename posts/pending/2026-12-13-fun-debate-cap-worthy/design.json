@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Fan Debate",
+  "headline": "Could Cap lift <t>Mjolnir</t> in Age of Ultron?",
+  "img": "dog.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fan Debate",
+   "headline": "Was Cap <t>worthy</t> all along?",
+   "img": "cb.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The debate",
+   "headline": "Even <t>Marvel</t> can't agree",
+   "sub": "Anthony Russo: \"In our heads he was able to wield it.\" Cap felt it move and let go, out of deference to Thor's ego. Kevin Feige: \"always worthy and was being polite.\" Writer Christopher Markus: \"not completely worthy yet.\" He still had the secret of Tony's parents' death to resolve.",
+   "img": "dog.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Worthy in <t>Ultron</t>, or not yet?",
+   "sub": "Steve calls Mjolnir again in the official Avengers: Doomsday clip \"Still worthy.\" In theaters December 18.",
+   "img": "thor-ff-ship.jpg",
+   "fit": "contain"
+  }
+ ]
+}
