@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Avengers: Doomsday",
+  "headline": "Gambit's comic <t>red eyes</t> didn't make Doomsday",
+  "img": "doomsday-gambit.jpg",
+  "pos": "60% 35%"
+ },
+ "slides": [
+  {
+   "pill": "Avengers: Doomsday",
+   "headline": "Gambit's comic <t>red eyes</t> didn't make Doomsday",
+   "img": "doomsday-gambit.jpg",
+   "pos": "62% 30%"
+  },
+  {
+   "pill": "What he said",
+   "headline": "\"I really <t>fought</t> for them\"",
+   "sub": "Channing Tatum told ComicBook.com his Gambit doesn't get the comics' red-and-black eyes in Avengers: Doomsday. \"I think the words were 'not relatable.' Like, you couldn't see the emotion,\" he said. \"I really fought for them because he's like my guy.\"",
+   "img": "tatum-gambit.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Red eyes or <t>no red eyes</t>?",
+   "sub": "Tatum says this Gambit is \"more of an emotional thing\" than his Deadpool & Wolverine cameo. Avengers: Doomsday is in theaters December 18.",
+   "img": "dw-smirk.jpg",
+   "fit": "contain"
+  }
+ ]
+}
