@@ -1,6 +1,0 @@
-og.webp https://media.eventhubs.com/images/2026/11/11_doomcarnageskint.webp
-hero.webp https://media.eventhubs.com/images/2026/11/11_doomcarnageskin.webp
-g1.jpg https://media.eventhubs.com/images/2026/12/11_carnage-doom-skin01.jpg
-g2.jpg https://media.eventhubs.com/images/2026/12/11_carnage-doom-skin02.jpg
-g3.jpg https://media.eventhubs.com/images/2026/12/11_carnage-doom-skin03.jpg
-g1t.jpg https://media.eventhubs.com/images/2026/12/11_carnage-doom-skin01t.jpg
