@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Avengers: Doomsday",
+  "headline": "<t>Magneto</t> takes on <t>Doctor Doom</t> in new clip",
+  "img": "magneto-cb.png",
+  "pos": "50% 35%"
+ },
+ "slides": [
+  {
+   "pill": "Avengers: Doomsday",
+   "headline": "<t>Magneto</t> takes on <t>Doctor Doom</t> in new clip",
+   "img": "magneto-cb.png",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "What happened",
+   "headline": "\"I will be <t>your end</t>\"",
+   "sub": "Marvel released a new Avengers: Doomsday clip today. Ian McKellen's Magneto hurls a ball of metal shrapnel at Doom, who blocks it with a green magic shield. Magneto even pulls Doom's mask a few inches loose before Doom forces it back on. Via ComicBook.com and Dark Horizons.",
+   "img": "doom-teaser.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Who wins: <t>Magneto</t> or <t>Doom</t>?",
+   "sub": "Doom's answer in the clip: \"Are you satiated, mutant?\" Avengers: Doomsday is in theaters December 18.",
+   "img": "clip-dh.jpg",
+   "fit": "contain"
+  }
+ ]
+}
