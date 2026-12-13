@@ -2136,14 +2136,37 @@
   "slug": "2026-12-13-fun-nwh-premiere",
   "title": "ON THIS DAY: No Way Home world premiere, LA, Dec 13 2021 (5 yrs); Maguire & Garfield kept secret, snuck into opening-night screening ('no one knew we were there', Garfield to ET)",
   "source_url": "https://variety.com/2022/film/news/tobey-maguire-andrew-garfield-watch-spider-man-no-way-home-1235148851",
-  "status": "offered",
+  "status": "approved",
   "date": "2026-12-13",
-  "offered": "2026-12-13T13:43:57Z"
+  "offered": "2026-12-13T13:43:57Z",
+  "auto_approved": "2026-12-13T14:39:13Z"
  },
  {
   "slug": "2026-12-13-india-71-crore-day1",
   "title": "Bollywood Hungama: Doomsday India Day 1 advance Rs 71.13 crore, 18.42 lakh tickets (not offered: presales angle heavily covered)",
   "source_url": "https://bollywoodhungama.com/news/box-office-special-features/avengers-doomsday-day-1-advance-booking-marvel-juggernaut-crosses-rs-71-crores-sells-18-42-lakh-tickets-for-thursday",
+  "status": "skipped",
+  "date": "2026-12-13"
+ },
+ {
+  "slug": "2026-12-13-fun-rdj-ironman-casting",
+  "title": "BEHIND THE SCENES: Marvel refused to cast RDJ as Iron Man ('Under no circumstances... for any price', Favreau via MCU: Reign of Marvel Studios); screen test one take, crew applauded (Latcham); Feige 'greatest decisions'; now Doom (SlashFilm, CBR, CinemaBlend, Marvel.com)",
+  "source_url": "https://www.slashfilm.com/1409983/marvel-iron-man-jon-favreau-robert-downey-jr-casting",
+  "status": "offered",
+  "date": "2026-12-13",
+  "offered": "2026-12-13T14:39:13Z"
+ },
+ {
+  "slug": "2026-12-13-feige-jtbc-newsroom",
+  "title": "Star News Korea: Feige to appear on JTBC Newsroom Dec 13 (not offered: announcement only, no interview content yet)",
+  "source_url": "https://www.starnewskorea.com/en/star/2026/12/12/2026121211054565693",
+  "status": "skipped",
+  "date": "2026-12-13"
+ },
+ {
+  "slug": "2026-12-10-feige-stewart-dream",
+  "title": "WDWNT/ABS-CBN: Feige on Patrick Stewart's final Xavier performance (not offered: tied to a death, Matthew's no-death rule; Dec 10)",
+  "source_url": "https://wdwnt.com/2026/12/kevin-feige-patrick-stewarts-return-was-a-dream-come-true/",
   "status": "skipped",
   "date": "2026-12-13"
  }
