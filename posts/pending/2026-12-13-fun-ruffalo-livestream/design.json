@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Behind the Scenes",
+  "headline": "Mark Ruffalo once <t>livestreamed</t> a Marvel premiere by accident",
+  "img": "hulk-header.jpg",
+  "pos": "60% 35%"
+ },
+ "slides": [
+  {
+   "pill": "Behind the Scenes",
+   "headline": "The Hulk <t>leaked</t> Thor: Ragnarok from his pocket",
+   "img": "hulk-header.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "What happened",
+   "headline": "\"I snuck you in. <t>In my pocket.</t>\"",
+   "sub": "At the Thor: Ragnarok premiere in LA on October 10, 2017, Ruffalo went on Instagram Live, then put his phone in his pocket without ending it. About 2,500 people heard the audio of the film's opening minutes. His apology: \"I'm sorry @Marvel. Can I have my phone back?\"",
+   "img": "banner.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Who's most likely to <t>spoil</t> Doomsday?",
+   "sub": "The Russo brothers have asked fans to keep Avengers: Doomsday spoiler-free. In theaters December 18.",
+   "img": "doomsday-poster.jpg",
+   "pos": "50% 30%"
+  }
+ ]
+}
