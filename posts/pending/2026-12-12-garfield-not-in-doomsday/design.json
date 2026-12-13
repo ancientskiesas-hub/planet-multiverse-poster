@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Avengers: Doomsday", "headline": "Andrew Garfield: <t>\"I'm not in this movie\"</t>", "img": "cb-spidey.jpg", "pos": "40% 30%"},
+ "slides": [
+  {"pill": "Avengers: Doomsday", "headline": "Garfield says he's <t>not in Doomsday</t>", "sub": "Six days out, he shut it down again", "img": "cb-spidey.jpg", "pos": "38% 30%"},
+  {"pill": "What he said", "headline": "He says he's <t>\"nowhere near\"</t> it", "sub": "Asked by Entertainment Tonight at the premiere of his film Artificial, Andrew Garfield said: \"I'm not in this movie. I'm very excited to see the movie.\" Fans remember he also denied being in No Way Home for months before it came out.", "img": "cb-nwh.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Do you <t>believe</t> him?", "sub": "Avengers: Doomsday hits theaters Dec. 18", "img": "poster-full.jpg", "pos": "50% 30%"}
+ ]
+}

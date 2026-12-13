@@ -2092,5 +2092,27 @@
   "date": "2026-12-12",
   "offered": "2026-12-13T01:36:22Z",
   "auto_approved": "2026-12-13T02:34:00Z"
+ },
+ {
+  "slug": "2026-12-12-garfield-not-in-doomsday",
+  "title": "Andrew Garfield to ET at Artificial premiere: 'I'm not in this movie' re Avengers: Doomsday (ComicBook.com, The News)",
+  "source_url": "https://comicbook.com/movies/news/andrew-garfield-gives-definitive-answer-to-if-his-spider-man-is-in-avengers-doomsday",
+  "status": "offered",
+  "date": "2026-12-12",
+  "offered": "2026-12-13T02:52:00Z"
+ },
+ {
+  "slug": "2026-12-12-bsp-vision-quietly-confirmed",
+  "title": "Bam Smack Pow: 'Marvel quietly confirms' Vision in Doomsday from fireplace video (not offered: speculation)",
+  "source_url": "https://bamsmackpow.com/marvel-quietly-confirms-vision-paul-bettany-mcu-return-avengers-doomsday",
+  "status": "skipped",
+  "date": "2026-12-12"
+ },
+ {
+  "slug": "2026-12-12-msm-100m-presales",
+  "title": "Main Street Mouse: Doomsday presales top $100M (not offered: presales angle heavily covered)",
+  "source_url": "https://themainstreetmouse.com/2026/12/12/avengers-doomsday-presales-record-opening-box-office/",
+  "status": "skipped",
+  "date": "2026-12-12"
  }
 ]
