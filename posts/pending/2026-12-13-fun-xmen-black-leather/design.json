@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Behind the Scenes", "headline": "The X-Men wore black leather because of <t>The Matrix</t>", "img": "leather-matrix.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Behind the Scenes", "headline": "Blame <t>The Matrix</t> for the X-Men's black leather", "img": "leather-matrix.jpg", "fit": "contain"},
+  {"pill": "What happened", "headline": "\"Put them in <t>black leather</t>\"", "sub": "The Matrix was a hit in 1999, months before X-Men (2000) started shooting. \"There were studio execs in charge, who knew that The Matrix had been a big hit,\" Kevin Feige said at the Deadpool & Wolverine press conference. Even the \"yellow spandex\" joke was aimed at fans, producer Ralph Winter told SYFY Wire.", "img": "leather-vs-yellow.jpg", "fit": "contain"},
+  {"pill": "24 years later", "headline": "Wolverine <t>finally</t> got the yellow suit", "sub": "Hugh Jackman wore the comic suit for the first time in Deadpool & Wolverine (2024). \"There were grown men, like, sobbing on the set,\" executive producer Wendy Jacobson said.", "img": "yellow-suit.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Black leather or <t>comic colors</t>?", "sub": "The X-Men are back in Avengers: Doomsday, in theaters December 18.", "img": "cyclops.jpg", "fit": "contain"}
+ ]
+}
