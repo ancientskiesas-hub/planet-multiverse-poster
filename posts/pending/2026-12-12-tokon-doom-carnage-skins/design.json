@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Marvel Tōkon", "headline": "New <t>Doctor Doom</t> & <t>Carnage</t><br>skins coming to Marvel Tōkon", "img": "split.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Marvel Tōkon", "headline": "<t>Doom</t> gets a new look", "sub": "Plus Carnage, in the store next week", "img": "doom-classic.jpg", "pos": "35% 30%"},
+  {"pill": "The details", "headline": "<t>Classic & Legacy</t> Doom, <t>King in Black</t> Carnage", "sub": "Marvel Tōkon: Fighting Souls revealed two new DLC costumes: Doctor Doom's \"Classic & Legacy\" look and Carnage's \"King in Black\" look. Both come to the in-game Store next week, the official Tōkon account said.", "img": "carnage-kib.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Which one are you <t>adding</t> first?", "img": "doom-blast.jpg", "pos": "40% 35%"}
+ ]
+}
