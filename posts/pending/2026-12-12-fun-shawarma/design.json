@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "The Avengers' <t>shawarma</t> scene was shot after the premiere", "img": "cb-1280.jpg", "pos": "50% 40%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "The <t>shawarma</t> scene was shot after the premiere", "img": "cb-1280.jpg", "fit": "contain"},
+  {"pill": "What happened", "headline": "\"The greatest idea I've ever <t>heard</t>\"", "sub": "After The Avengers premiered in April 2012, the cast reunited at a nearby shawarma restaurant to shoot a silent post-credits scene, paying off Tony's \"have you ever tried shawarma?\" line. Kevin Feige says that was his reaction when Joss Whedon pitched it.", "img": "sr-og.jpg", "fit": "contain"},
+  {"pill": "The twist", "headline": "Cap was hiding a <t>beard</t>", "sub": "Chris Evans had grown a beard for Snowpiercer, so he wore a fake jaw. \"We put this prosthetic face on him that looked horrific,\" Feige said, \"which is why if you watch the scene again he's covering his face.\"", "img": "sr-bts.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Can Doomsday's <t>post-credits</t> top shawarma?", "img": "lp-l-intro.jpg", "fit": "contain"}
+ ]
+}
