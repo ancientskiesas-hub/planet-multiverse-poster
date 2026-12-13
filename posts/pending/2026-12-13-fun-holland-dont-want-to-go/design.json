@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Behind the Scenes",
+  "headline": "\"I don't want to go\" <t>wasn't in the script</t>",
+  "img": "cb-dust.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Behind the Scenes",
+   "headline": "Spider-Man's <t>saddest line</t> wasn't <t>scripted</t>",
+   "img": "cb-dust.jpg",
+   "pos": "40% 30%"
+  },
+  {
+   "pill": "What happened",
+   "headline": "\"You're a kid and you <t>don't want to go</t>\"",
+   "sub": "The script had \"I don't feel so good\" and \"I'm sorry.\" The Russos felt it wasn't hitting hard enough, so Joe Russo told Tom Holland to fight it like a kid who doesn't want to go. \"Everything in-between is Tom,\" Russo said. Holland said he repeats a phrase to cry, \"and I just thought I would say it out loud.\"",
+   "img": "sr-titan.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Saddest <t>MCU</t> moment ever?",
+   "sub": "Robert Downey Jr. is back in Avengers: Doomsday, this time as Doctor Doom. In theaters December 18.",
+   "img": "joblo-main.jpg",
+   "fit": "contain"
+  }
+ ]
+}
