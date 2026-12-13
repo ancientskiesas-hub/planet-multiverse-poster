@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Doctor Doom put his mask on while it was still <t>hot</t>", "img": "doom-teaser.jpg", "pos": "50% 35%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Doom put his mask on while it was still <t>hot</t>", "img": "doom-mask-poster.jpg", "pos": "50% 25%"},
+  {"pill": "The origin", "headline": "It started with a <t>tiny scar</t>", "sub": "In Fantastic Four Annual #2 (1964), Victor von Doom's machine to reach his late mother blows up at college, after Reed Richards warned him his math was off. Jack Kirby said the scar was meant to be tiny. Doom fled to Tibet, where monks forged his armor.", "img": "sf-intro.jpg", "fit": "contain"},
+  {"pill": "The twist", "headline": "He wouldn't wait for it to <t>cool</t>", "sub": "In John Byrne's retelling in Fantastic Four #278 (1985), Doom has the mask put on straight out of the forge, and that's what truly disfigures him. RDJ is Doom in Avengers: Doomsday, Dec. 18.", "img": "bgr-intro.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Should the MCU ever show what's under <t>the mask</t>?", "img": "doom-teaser.jpg", "pos": "50% 35%"}
+ ]
+}
