@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Behind the Scenes", "headline": "Marvel said <t>no</t> to RDJ as Iron Man", "img": "workshop.jpg", "pos": "50% 35%"},
+ "slides": [
+  {"pill": "Behind the Scenes", "headline": "Marvel <t>refused</t> to cast RDJ as Iron Man", "img": "cbr-ironman.jpg", "fit": "contain"},
+  {"pill": "What happened", "headline": "\"Under no circumstances\"", "sub": "Marvel's bosses were wary of Downey's troubled past. \"Under no circumstances are we prepared to hire him for any price,\" Jon Favreau recalled being told. Favreau kept pushing, and at Downey's screen test \"the entire crew bursts into applause,\" producer Jeremy Latcham said.", "img": "workshop.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "18 years later, he's <t>Doctor Doom</t>. Ready?", "sub": "Avengers: Doomsday hits theaters December 18.", "img": "doom-teaser.jpg", "pos": "50% 40%"}
+ ]
+}
