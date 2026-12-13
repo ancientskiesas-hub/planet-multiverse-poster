@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "The X-Men were almost called <t>The Mutants</t>", "img": "xmen1-cover.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "The X-Men were almost called <t>The Mutants</t>", "img": "xmen1-cover.jpg", "fit": "contain"},
+  {"pill": "What happened", "headline": "\"Nobody knows what a <t>mutant</t> is\"", "sub": "Stan Lee wanted to call the 1963 comic The Mutants, but publisher Martin Goodman said readers wouldn't know what a mutant was. Lee's fix, as he told Rolling Stone in 2014: \"They're men and women with extra powers, and their leader is Professor Xavier, why don't I call them the X-Men?\"", "img": "xavier.jpg", "fit": "contain"},
+  {"pill": "Issue #1", "headline": "X-Men, for <t>EX-tra power</t>", "sub": "In The X-Men #1 (September 1963) by Stan Lee and Jack Kirby, Professor X says he calls his students X-Men \"for EX-tra power!\" As Lee later put it: \"If nobody would know what a mutant is, how is anybody gonna know what an X-Men is?\"", "img": "x-logo.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "X-Men or <t>The Mutants</t>?", "sub": "The X-Men are back in Avengers: Doomsday, in theaters December 18. Which name would you pick?", "img": "cyclops.jpg", "fit": "contain"}
+ ]
+}
