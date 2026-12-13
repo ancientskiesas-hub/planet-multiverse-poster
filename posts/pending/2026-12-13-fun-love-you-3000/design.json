@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Behind the Scenes",
+  "headline": "\"I love you <t>3000</t>\" came from RDJ's <t>real kids</t>",
+  "img": "inverse.jpg",
+  "pos": "50% 35%"
+ },
+ "slides": [
+  {
+   "pill": "Behind the Scenes",
+   "headline": "\"I love you <t>3000</t>\" was a <t>real family</t> line",
+   "img": "tony-morgan.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "What happened",
+   "headline": "The script said \"I love you <t>tons</t>\"",
+   "sub": "Endgame writer Stephen McFeely said the line was first written as \"I love you tons,\" but Robert Downey Jr.'s kids really say \"I love you 3000\" to him. \"It was something that I think Exton, my now-8-year-old, used to say to me,\" Downey said in 2020.",
+   "img": "inverse.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Most <t>emotional</t> line in the MCU?",
+   "sub": "Downey is back in Avengers: Doomsday, this time as Doctor Doom. In theaters December 18.",
+   "img": "sr-ironman.jpg",
+   "fit": "contain"
+  }
+ ]
+}
