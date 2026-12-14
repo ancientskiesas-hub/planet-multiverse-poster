@@ -2277,14 +2277,30 @@
   "slug": "2026-12-13-fortnite-reload-doom",
   "title": "Fortnite: Doctor Doom lands in Fortnite Reload Dec 17 with a new Marvel map; RDJ introduces the announcement video with Doomsday Magneto vs Doom preview (official @Fortnite X post; CrowdLevels, Pro-Gamer, TalkEsport, Digg/Polygon)",
   "source_url": "https://x.com/Fortnite/status/2132187436801528269",
-  "status": "offered",
+  "status": "approved",
   "date": "2026-12-13",
-  "offered": "2026-12-14T00:40:35Z"
+  "offered": "2026-12-14T00:40:35Z",
+  "auto_approved": "2026-12-14T01:35:49Z"
  },
  {
   "slug": "2026-12-13-mickeyblog-400m-projection",
   "title": "MickeyBlog/THR: Doomsday projected $400M opening, Dunesday weekend (not offered: box-office projection angle already covered)",
   "source_url": "https://mickeyblog.com/2026/12/13/marvels-avengers-doomsday-may-make-box-office-history",
+  "status": "skipped",
+  "date": "2026-12-13"
+ },
+ {
+  "slug": "2026-12-13-fun-groot-languages",
+  "title": "FUN FACT: Vin Diesel recorded 'I am Groot' himself in other languages (Russian, Portuguese, French, Spanish) for Guardians of the Galaxy's international versions (TIME 2014, Complex, Bustle)",
+  "source_url": "https://time.com/3070761/watch-vin-diesel-say-his-only-line-in-guardians-of-the-galaxy-in-4-different-languages/",
+  "status": "offered",
+  "date": "2026-12-13",
+  "offered": "2026-12-14T01:35:49Z"
+ },
+ {
+  "slug": "2026-12-13-feige-newsroom-forget-ironman",
+  "title": "JTBC Newsroom: Feige says fans will forget RDJ's Iron Man once they see his Doom (not offered: only Korean headlines readable, full quote unverifiable; RDJ-Doom angle heavily covered)",
+  "source_url": "https://m.news.nate.com/view/20261213n14358",
   "status": "skipped",
   "date": "2026-12-13"
  }

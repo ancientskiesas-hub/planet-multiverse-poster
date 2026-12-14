@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Vin Diesel said \"I am Groot\" in <t>other languages</t>", "img": "groot-glow.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Groot's one line? Vin Diesel said it in <t>other languages</t>", "img": "groot-glow.jpg", "pos": "50% 30%"},
+  {"pill": "Behind the scenes", "headline": "No dub actors. <t>Just Vin.</t>", "sub": "For Guardians of the Galaxy (2014), Diesel recorded \"I am Groot\" himself in other languages for the film's international versions, including Russian, Portuguese, French and Spanish, instead of leaving the line to local dub actors.", "img": "diesel.jpg", "pos": "60% 30%"},
+  {"pill": "Your turn", "headline": "Best <t>\"I am Groot\"</t> moment?", "sub": "Three words, endless meanings. Which Groot scene gets you every time?", "img": "team-walk.jpg", "pos": "50% 40%"}
+ ]
+}
