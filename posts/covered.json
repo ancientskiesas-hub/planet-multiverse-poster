@@ -2364,9 +2364,10 @@
   "slug": "2026-12-14-amc-dunesday-100m",
   "title": "AMC: Avengers: Doomsday + Dune: Part Three top $100M combined presales at AMC/ODEON, AMC's record; ~250K Stubs members seeing both; 12M+ seats, 60+ 24-hour locations (TheWrap, TheFly, JoBlo/Deadline)",
   "source_url": "https://www.thewrap.com/industry-news/box-office/avengers-doomsday-dune-part-three-amc-presale-record/",
-  "status": "offered",
+  "status": "approved",
   "date": "2026-12-14",
-  "offered": "2026-12-14T14:45:00Z"
+  "offered": "2026-12-14T14:45:00Z",
+  "auto_approved": "2026-12-14T15:40:00Z"
  },
  {
   "slug": "2026-12-14-fnsm-s2-jan13",
