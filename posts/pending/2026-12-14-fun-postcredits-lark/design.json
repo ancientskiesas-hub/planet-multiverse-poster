@@ -1,0 +1,38 @@
+{
+ "x": {
+  "pill": "Behind the Scenes",
+  "headline": "The MCU's first post-credits scene was <t>\"a lark\"</t>",
+  "img": "col-fury.jpg",
+  "pos": "65% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Behind the Scenes",
+   "headline": "The MCU's first stinger was <t>\"a lark\"</t>",
+   "sub": "How Nick Fury crashed Iron Man (2008) and kicked off the whole MCU.",
+   "img": "col-fury.jpg",
+   "pos": "66% 30%"
+  },
+  {
+   "pill": "What happened",
+   "headline": "\"That was a bit of <t>a lark</t>\"",
+   "sub": "Director Jon Favreau told Entertainment Weekly in 2018 the Nick Fury scene \"wasn't really in the script originally.\" Casting Samuel L. Jackson was a nod to The Ultimates comics, which drew Fury in his likeness, and Kevin Feige \"really lit up\" at the idea.",
+   "img": "favreau.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Written overnight",
+   "headline": "\"Samuel L. Jackson is <t>showing up tomorrow</t>\"",
+   "sub": "Comics writer Brian Michael Bendis told Inverse that Feige called him with that news and asked him to write lines. \"I stayed up all night.\" One option was a Snakes on a Plane joke. Marvel went with the Avengers Initiative.",
+   "img": "cbr-fury.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Best MCU <t>post-credits scene</t> ever?",
+   "sub": "The Avengers: Doomsday world premiere is tonight, and the movie hits theaters December 18. Which stinger is your all-time favorite?",
+   "img": "doomsday-poster.jpg",
+   "pos": "50% 25%"
+  }
+ ]
+}
