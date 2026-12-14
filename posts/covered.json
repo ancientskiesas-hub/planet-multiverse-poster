@@ -2312,5 +2312,27 @@
   "status": "offered",
   "date": "2026-12-13",
   "offered": "2026-12-14T02:41:36Z"
+ },
+ {
+  "slug": "2026-12-13-romijn-not-true",
+  "title": "Rebecca Romijn on X: fake quote that she'd only return as Mystique without body paint is 'NOT TRUE'; Doomsday costume 'more comic book accurate' (ComicBook.com, Just Jared, Romijn X post)",
+  "source_url": "https://comicbook.com/movies/news/rebecca-romijn-debunks-reported-condition-for-returning-as-mystique-not-true/",
+  "status": "offered",
+  "date": "2026-12-13",
+  "offered": "2026-12-14T03:35:14Z"
+ },
+ {
+  "slug": "2026-12-13-feige-miles-spiderverse",
+  "title": "ScreenRant: Feige on Kai Cenat says Miles will be seen next in Beyond the Spider-Verse (not offered: Kai Cenat stream already covered, days old)",
+  "source_url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-biggest-spider-man-010829388.html",
+  "status": "skipped",
+  "date": "2026-12-13"
+ },
+ {
+  "slug": "2026-12-11-feige-built-to-adapt",
+  "title": "Fiction Horizon: Feige 'built to adapt' (ABS-CBN) (not offered: Dec 11, recap)",
+  "source_url": "https://fictionhorizon.com/kevin-feige-says-marvel-was-built-to-adapt-and-avengers-doomsday-is-the-proof/",
+  "status": "skipped",
+  "date": "2026-12-13"
  }
 ]

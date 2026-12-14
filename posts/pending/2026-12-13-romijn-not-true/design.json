@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Avengers: Doomsday",
+  "headline": "Rebecca Romijn: Mystique rumor is <t>\"NOT TRUE\"</t>",
+  "img": "cb-og.jpg",
+  "pos": "50% 25%"
+ },
+ "slides": [
+  {
+   "pill": "Avengers: Doomsday",
+   "headline": "Romijn shuts down a <t>fake Mystique</t> quote",
+   "img": "cb-og.jpg",
+   "pos": "50% 20%"
+  },
+  {
+   "pill": "What she said",
+   "headline": "\"I love every moment of <t>Mystique process</t>\"",
+   "sub": "A since-deleted post on X claimed Rebecca Romijn only agreed to return as Mystique if she could skip the full blue body paint. Romijn replied on X: \"NOT TRUE. I love every moment of Mystique process.\"",
+   "img": "jj-og.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Her new look is more <t>comic accurate</t>",
+   "sub": "\"Happily would have done it this go-around but her costume in DOOMSDAY is more comic book accurate. See ya 12/18!\" Avengers: Doomsday is in theaters December 18. Thoughts on the new Mystique?",
+   "img": "jj-still.jpg",
+   "fit": "contain"
+  }
+ ]
+}
