@@ -1,0 +1,38 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Cap's <t>\"all day\"</t> line spans 3 movies",
+  "img": "sr-civilwar.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "\"I can do this <t>all day</t>\"",
+   "sub": "Steve Rogers' signature line shows up in three MCU movies.",
+   "img": "sr-civilwar.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Where it started",
+   "headline": "A skinny kid <t>in an alley</t>",
+   "sub": "Captain America: The First Avenger (2011): before the serum, Steve gets beaten by a bully behind a movie theater, won't stay down, and says it for the first time. He says it again to Tony Stark at the end of their fight in Captain America: Civil War (2016).",
+   "img": "cbr-alley.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The payoff",
+   "headline": "Cap vs. Cap: <t>\"I know, I know\"</t>",
+   "sub": "Avengers: Endgame (2019): during the time heist, 2012 Cap thinks 2023 Cap is Loki in disguise. Mid-fight, the younger Steve says \"I can do this all day,\" and older Steve sighs, \"Yeah, I know. I know.\"",
+   "img": "sr-endgame.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Will Steve say it <t>in Doomsday</t>?",
+   "sub": "Chris Evans is back as Steve Rogers in Avengers: Doomsday, in theaters December 18. What's your favorite time he said it?",
+   "img": "doomsday-poster.jpg",
+   "pos": "50% 25%"
+  }
+ ]
+}
