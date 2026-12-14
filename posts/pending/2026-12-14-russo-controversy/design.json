@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Avengers: Doomsday",
+  "headline": "Russo: Doomsday's controversy is <t>on purpose</t>",
+  "img": "rdj-doom.jpg",
+  "pos": "60% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Avengers: Doomsday",
+   "headline": "\"We know where the <t>controversy</t> will lie\"",
+   "sub": "Joe Russo says it's all premeditated",
+   "img": "doom-witches.jpg",
+   "pos": "50% 25%"
+  },
+  {
+   "pill": "What he said",
+   "headline": "\"These are <t>companion stories</t>\"",
+   "sub": "Asked if fan reaction could change Secret Wars, Joe Russo told ComicBook.com: \"We know where the controversy will lie; those are premeditated, and we've already thought them through.\" He says they listen, \"but we never make decisions because of it.\"",
+   "img": "sr-poster.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "What will fans <t>fight about</t>?",
+   "sub": "Doomsday opens Dec 18 (UK Dec 16). Secret Wars follows Dec 17, 2027. Guess the controversial moment below.",
+   "img": "sw-logo.jpg",
+   "fit": "contain"
+  }
+ ]
+}
