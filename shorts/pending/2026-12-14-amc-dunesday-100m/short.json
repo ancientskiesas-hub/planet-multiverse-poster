@@ -1,0 +1,81 @@
+{
+ "pill": "AVENGERS: DOOMSDAY",
+ "follow_text": "Follow for more Marvel news",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "doom-hood.jpg",
+   "right": "paul.jpg",
+   "left_pos": "55% 40%",
+   "right_pos": "50% 35%",
+   "badge": "VS",
+   "pill": "BOX OFFICE",
+   "headline": "<t>Dunesday</t> sets a record",
+   "sub": "Avengers: Doomsday and Dune: Part Three just set AMC's all-time presale record, days before <span style=\"white-space:nowrap\">they open.</span>",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "doom-teaser.jpg",
+   "fit": "cover",
+   "pos": "62% 40%",
+   "pill": "THE NUMBER",
+   "headline": "<t>$100M+</t> in presales",
+   "sub": "AMC says the two films passed $100 million in combined advance ticket sales at AMC (U.S.) and ODEON (Europe), its highest <span style=\"white-space:nowrap\">ever.</span>",
+   "dur": 5.0
+  },
+  {
+   "type": "text",
+   "img": "joblo-dunesday.jpg",
+   "fit": "cover",
+   "pill": "DOUBLE FEATURE",
+   "headline": "<t>250,000</t> fans seeing both",
+   "sub": "Nearly 250,000 AMC Stubs members already have tickets to see both films between Thursday, Dec 17 and <span style=\"white-space:nowrap\">Sunday, Dec 20.</span>",
+   "dur": 5.0,
+   "pos": "40% 30%"
+  },
+  {
+   "type": "text",
+   "img": "doomsday-poster.jpg",
+   "fit": "cover",
+   "pos": "50% 8%",
+   "pill": "OPENING WEEKEND",
+   "headline": "<t>24-hour</t> showtimes",
+   "sub": "AMC has 12M+ U.S. seats for opening weekend, and 60+ U.S. theaters will run 24-hour shows. Previews start Dec 17, both open <span style=\"white-space:nowrap\">Dec 18.</span>",
+   "dur": 5.0
+  },
+  {
+   "type": "poll",
+   "img": "joblo-dunesday.jpg",
+   "fit": "cover",
+   "pos": "50% 30%",
+   "pill": "YOUR TURN",
+   "question": "Which are you seeing <t>first</t>?",
+   "options": [
+    "🛡️ Doomsday",
+    "🏜️ Dune"
+   ],
+   "colors": [
+    "#2ee0c4",
+    "#e8a33c"
+   ],
+   "dur": 4.6
+  }
+ ],
+ "yt_title": "Avengers: Doomsday + Dune 3 Break AMC's Presale Record",
+ "yt_description": "Avengers: Doomsday and Dune: Part Three just broke AMC's all-time presale record.\n\nAMC says the two films have passed $100 million in combined advance ticket sales at AMC Theatres in the U.S. and ODEON Cinemas in Europe, the highest presales AMC has ever recorded. Nearly 250,000 AMC Stubs members already have tickets to see both films between Thursday, December 17 and Sunday, December 20.\n\nAMC has more than 12 million U.S. seats for opening weekend, and more than 60 U.S. locations will run 24-hour showtimes at least once. \"What an extraordinary way to kick off the 2026 holiday moviegoing season,\" said AMC CEO Adam Aron.\n\nPreviews start Thursday, December 17, and both films open Friday, December 18.\n\nDoom or Dune first? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: AMC via TheWrap, TheFly\n\n#shorts #AvengersDoomsday #Dunesday #DunePartThree #BoxOffice #DoctorDoom #Marvel #MCU",
+ "yt_tags": [
+  "Avengers Doomsday",
+  "Dune Part Three",
+  "Dunesday",
+  "Avengers Doomsday presales",
+  "AMC presale record",
+  "Avengers Doomsday box office",
+  "Doctor Doom",
+  "Marvel",
+  "MCU",
+  "Marvel Studios"
+ ],
+ "reel_caption": "Avengers: Doomsday and Dune: Part Three just broke AMC's presale record 🔥\n\nAMC says the two films have passed $100 MILLION in combined advance ticket sales at AMC Theatres in the U.S. and ODEON Cinemas in Europe, the highest presales AMC has ever recorded. Nearly 250,000 AMC Stubs members already have tickets to see BOTH between Thursday, Dec 17 and Sunday, Dec 20.\n\nAMC has 12 million+ U.S. seats for opening weekend, and 60+ U.S. locations will run 24-hour showtimes at least once.\n\nPreviews start Thursday, Dec 17, and both films open Friday, Dec 18.\n\nDoom or Dune first? 👇\n\nSource: AMC via TheWrap, TheFly\n\n#AvengersDoomsday #Dunesday #DunePartThree #BoxOffice #DoctorDoom #MCU #Marvel #MarvelStudios",
+ "offered": "2026-12-14T16:41:38Z"
+}
