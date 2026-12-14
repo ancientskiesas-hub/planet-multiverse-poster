@@ -2271,5 +2271,20 @@
   "status": "offered",
   "date": "2026-12-13",
   "offered": "2026-12-13T23:46:26Z"
+ },
+ {
+  "slug": "2026-12-13-fortnite-reload-doom",
+  "title": "Fortnite: Doctor Doom lands in Fortnite Reload Dec 17 with a new Marvel map; RDJ introduces the announcement video with Doomsday Magneto vs Doom preview (official @Fortnite X post; CrowdLevels, Pro-Gamer, TalkEsport, Digg/Polygon)",
+  "source_url": "https://x.com/Fortnite/status/2132187436801528269",
+  "status": "offered",
+  "date": "2026-12-13",
+  "offered": "2026-12-14T00:40:35Z"
+ },
+ {
+  "slug": "2026-12-13-mickeyblog-400m-projection",
+  "title": "MickeyBlog/THR: Doomsday projected $400M opening, Dunesday weekend (not offered: box-office projection angle already covered)",
+  "source_url": "https://mickeyblog.com/2026/12/13/marvels-avengers-doomsday-may-make-box-office-history",
+  "status": "skipped",
+  "date": "2026-12-13"
  }
 ]

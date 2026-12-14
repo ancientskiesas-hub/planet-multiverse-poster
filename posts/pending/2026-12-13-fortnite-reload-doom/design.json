@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Fortnite",
+  "headline": "Doctor Doom lands in <t>Fortnite Reload</t> Dec 17",
+  "img": "rdj-mask.jpg",
+  "pos": "55% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fortnite",
+   "headline": "Doctor Doom lands in <t>Fortnite Reload</t> Dec 17",
+   "img": "fortnite-doom.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "<t>RDJ</t> brings Doom to Fortnite",
+   "sub": "Fortnite announced on X that Doctor Doom arrives in Fortnite Reload on December 17 with a new Marvel map. Robert Downey Jr. introduces the announcement video, which also previews Avengers: Doomsday's Magneto vs. Doom fight.",
+   "img": "rdj-mask.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Dropping in as <t>Doom</t>?",
+   "sub": "Doom hits Fortnite Reload one day before Avengers: Doomsday opens in theaters on December 18.",
+   "img": "doom-teaser.jpg",
+   "pos": "50% 30%"
+  }
+ ]
+}
