@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Simu Liu <t>called his shot</t> on Twitter", "img": "gage1.jpg", "pos": "50% 18%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Simu Liu <t>tweeted at Marvel</t> for Shang-Chi. Then he got it.", "img": "gage1.jpg", "pos": "50% 20%"},
+  {"pill": "Behind the scenes", "headline": "\"OK @Marvel, are we gonna <t>talk or what</t>\"", "sub": "Liu tweeted that on Dec 3, 2018 (back in 2014 he'd asked Marvel for an Asian American hero). He was announced as Shang-Chi at San Diego Comic-Con in July 2019. Kevin Feige later said Marvel only found out about the tweet after he was cast.", "img": "cb.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "What do you want from <t>Shang-Chi</t> in Doomsday?", "sub": "He's back in Avengers: Doomsday, in theaters Dec 18. Tell us below.", "img": "gage2.jpg", "pos": "50% 20%"}
+ ]
+}
