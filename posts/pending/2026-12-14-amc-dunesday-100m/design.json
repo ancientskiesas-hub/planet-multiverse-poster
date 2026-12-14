@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Box office",
+  "headline": "Doomsday + Dune 3 break <t>AMC's presale record</t>",
+  "img": "wrap-split.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Box office",
+   "headline": "<t>$100M+</t> in presales at AMC",
+   "sub": "A new record, four days before Dunesday",
+   "img": "doom-teaser.jpg",
+   "pos": "60% 30%"
+  },
+  {
+   "pill": "The details",
+   "headline": "\"They're planning to see <t>both</t>\"",
+   "sub": "AMC says Avengers: Doomsday and Dune: Part Three passed $100 million in combined advance sales at AMC (U.S.) and ODEON (Europe), its highest ever. Nearly 250,000 AMC Stubs members already have tickets to both. AMC has 12M+ opening-weekend seats and 60+ U.S. theaters running 24-hour shows (AMC via TheWrap, TheFly).",
+   "img": "wrap-split.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Doom or Dune <t>first</t>?",
+   "sub": "Previews start Thursday, Dec 17. Both open Friday, Dec 18. Which one are you seeing first?",
+   "img": "doomsday-poster.jpg",
+   "fit": "contain"
+  }
+ ]
+}
