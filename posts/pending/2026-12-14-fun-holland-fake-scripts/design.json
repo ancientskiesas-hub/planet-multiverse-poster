@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Behind the Scenes", "headline": "Marvel gave Tom Holland <t>fake scripts</t>", "img": "bustle-2.jpg", "pos": "60% 30%"},
+ "slides": [
+  {"pill": "Behind the Scenes", "headline": "Marvel gave Tom Holland <t>fake scripts</t>", "img": "bustle-1.jpg", "pos": "50% 20%"},
+  {"pill": "What happened", "headline": "\"A <t>really fake script</t> for Tom Holland\"", "sub": "For Avengers: Infinity War, Joe Russo told BBC Radio Scotland: \"We wrote fake scripts, we wrote a really fake script for Tom Holland.\" For Endgame, he said Holland \"gets his lines and that's it. He doesn't even know who he's acting opposite of.\"", "img": "bustle-2.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Doomsday premieres <t>tonight</t>. No spoilers?", "sub": "The Avengers: Doomsday world premiere is tonight in Los Angeles. It hits theaters December 18. Can you stay spoiler-free until then?", "img": "doomsday-poster.jpg", "pos": "50% 25%"}
+ ]
+}
