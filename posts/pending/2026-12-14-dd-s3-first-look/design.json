@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Daredevil: Born Again",
+  "headline": "First look: <t>Matt Murdock</t> behind bars",
+  "img": "empire.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Daredevil: Born Again",
+   "headline": "Matt Murdock is <t>behind bars</t>",
+   "sub": "First look at the final season, via Empire",
+   "img": "empire.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "Prison orange for <t>the final season</t>",
+   "sub": "Empire's 2027 Preview issue shows Charlie Cox's Matt in an orange jumpsuit and red glasses in a prison cell doorway. Season 3 is the show's last, with the Defenders reunion, and is expected on Disney+ in March 2027.",
+   "img": "matt-glasses.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Can Matt <t>break out</t>?",
+   "sub": "Cox told Empire he'd \"jump at any chance\" to keep playing Daredevil. How does his story end? Tell us below.",
+   "img": "s2suit.jpg",
+   "fit": "contain"
+  }
+ ]
+}
