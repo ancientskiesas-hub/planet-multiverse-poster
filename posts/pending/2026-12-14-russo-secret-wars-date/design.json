@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Secret Wars",
+  "headline": "Russo on Secret Wars' date: <t>\"all options are on the table\"</t>",
+  "img": "assemble.jpg",
+  "pos": "50% 35%"
+ },
+ "slides": [
+  {
+   "pill": "Secret Wars",
+   "headline": "Could Secret Wars <t>move again</t>?",
+   "sub": "Anthony Russo won't rule it out",
+   "img": "doom.jpg",
+   "pos": "55% 30%"
+  },
+  {
+   "pill": "What they said",
+   "headline": "\"Listen, <t>all options</t> are on the table\"",
+   "sub": "Asked by Vanity Fair if Dec. 17, 2027 is still realistic, Anthony Russo didn't rule out a change. Kevin Feige says he's confident it holds: it \"puts us on a very similar schedule\" to Spider-Man: Brand New Day.",
+   "img": "feige.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Would you rather <t>wait longer</t>?",
+   "sub": "Doomsday opens Dec 18. Secret Wars is dated Dec 17, 2027. Rushed on time, or delayed and done right? Tell us below.",
+   "img": "sw-logo.jpg",
+   "fit": "contain"
+  }
+ ]
+}
