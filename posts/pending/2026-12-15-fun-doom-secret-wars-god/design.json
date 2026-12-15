@@ -1,0 +1,38 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Doom has stolen <t>god-level power</t> twice",
+  "img": "doom-powers.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Doom has already <t>become a god</t>. Twice.",
+   "sub": "Both times, in Marvel's Secret Wars comics.",
+   "img": "doom-powers.jpg",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "Secret Wars (1984)",
+   "headline": "Doom <t>steals the Beyonder's</t> power",
+   "sub": "In the original 12-issue Secret Wars, Doom builds a machine on Battleworld and takes the cosmic Beyonder's power for himself, becoming a god. It doesn't last: the Beyonder gets his power back.",
+   "img": "doom-classic.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Secret Wars (2015)",
+   "headline": "<t>God Emperor</t> Doom",
+   "sub": "In Jonathan Hickman's nine-issue Secret Wars, Doom and Molecule Man take the power of the godlike Beyonders. Doom builds Battleworld from what's left of the multiverse and rules it for about eight years, until Reed Richards beats him and Doom admits Reed would have done a better job.",
+   "img": "doom-throne.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Third time <t>in the MCU</t>?",
+   "sub": "Avengers: Doomsday hits theaters December 18, with Avengers: Secret Wars set for December 17, 2027. Does RDJ's Doom go full God Emperor?",
+   "img": "doom-mask-poster.jpg",
+   "pos": "50% 25%"
+  }
+ ]
+}
