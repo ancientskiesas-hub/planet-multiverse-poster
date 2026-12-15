@@ -2551,5 +2551,27 @@
   "status": "offered",
   "date": "2026-12-14",
   "offered": "2026-12-15T00:47:30Z"
+ },
+ {
+  "slug": "2026-12-14-edge-of-spider-verse-2027",
+  "title": "Marvel: Edge of Spider-Verse returns, 5 issues from Mar 10 2027; #1 Spiders-Man (North/Robinson) + alternate Ben Reilly Scarlet Spider (DeMatteis/Skroce); Spinstress, Spider-Man India later (AIPT, Laughing Place, GateCrashers, Comic Book Club)",
+  "source_url": "https://aiptcomics.com/2026/12/14/edge-of-spider-verse-returns-2027/",
+  "status": "offered",
+  "date": "2026-12-14",
+  "offered": "2026-12-15T01:38:39Z"
+ },
+ {
+  "slug": "2026-12-04-hemsworth-gold-coast-gatecrasher",
+  "title": "Man lunges at Chris Hemsworth at Gold Coast Doomsday event (not offered: Dec 4, old)",
+  "source_url": "https://thenightly.com.au/culture/chris-hemsworth-rushed-at-by-notorious-celebrity-event-gatecrasher-at-gold-coast-premier-of-avengers-doomsday-c-23252187",
+  "status": "skipped",
+  "date": "2026-12-14"
+ },
+ {
+  "slug": "2026-12-13-rivals-doomsday-week-rivalsinfo",
+  "title": "HappyGamer/RivalsInfo: free Thor & Magneto Doomsday skins + Path to Doomsday PvE this week (not offered: Doomsday PvE/costumes Dec 17 already covered in Season 11.5 Dev Vision; leaker list)",
+  "source_url": "https://happygamer.com/marvel-rivals-free-thor-magneto-doomsday-skins-196206",
+  "status": "skipped",
+  "date": "2026-12-14"
  }
 ]
