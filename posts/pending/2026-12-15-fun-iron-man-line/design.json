@@ -1,0 +1,37 @@
+{
+ "x": {
+  "pill": "Behind the Scenes",
+  "headline": "\"I am Iron Man\" <t>wasn't in the script</t>",
+  "img": "snap.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Behind the Scenes",
+   "headline": "Endgame's biggest line was <t>a late addition</t>",
+   "img": "snap.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "What happened",
+   "headline": "Tony first snapped <t>without a word</t>",
+   "sub": "In the original cut, Tony said nothing before the snap. In the editing room, editor Jeff Ford suggested answering Thanos' \"I am inevitable\" with the line from the end of Iron Man (2008), and the Russo brothers went for it.",
+   "img": "ironman-2008.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The reshoot",
+   "headline": "Back in the suit, <t>where it started</t>",
+   "sub": "Downey suited up again for reshoots at Raleigh Studios in Hollywood, on a stage next to the one where he screen-tested for Iron Man. The Russos told the story in May 2019, right after release.",
+   "img": "battlefield.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Best <t>last line</t> in the MCU?",
+   "sub": "RDJ returns as Doctor Doom in Avengers: Doomsday, in theaters December 18. Does anything top \"I am Iron Man\"?",
+   "img": "endgame-poster.jpg",
+   "fit": "contain"
+  }
+ ]
+}
