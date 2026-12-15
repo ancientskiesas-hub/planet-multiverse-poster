@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Avengers: Doomsday", "headline": "Doomsday is the first <t>Rotten</t> Avengers movie", "img": "rdj-collider.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Avengers: Doomsday", "headline": "Reviews are in: Doomsday goes <t>Rotten</t>", "sub": "Below 50% on Rotten Tomatoes in the first hours", "img": "rdj-collider.jpg", "pos": "55% 30%"},
+  {"pill": "What happened", "headline": "The <t>lowest-rated</t> Avengers movie", "sub": "Full reviews landed at 3 p.m. PT on Dec 15. Early on, Doomsday sat between 46% and 49% on the Tomatometer (Collider: 46% from 69 reviews). Anything under 60% counts as Rotten, a first for an Avengers film.", "img": "mckellen.jpg", "fit": "contain"},
+  {"pill": "How it compares", "headline": "Endgame <t>94%</t>. Doomsday under <t>50%</t>.", "sub": "The Avengers 91%, Infinity War 85%, Age of Ultron 75%. Forbes notes Doomsday joins Eternals, Quantumania and Brave New World as the MCU's Rotten-rated films.", "img": "doom-forbes.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Do the reviews <t>change</t> your plans?", "sub": "Avengers: Doomsday opens Dec 18 (UK Dec 16). Seeing it opening weekend anyway?", "img": "rdj-premiere.jpg", "pos": "50% 30%"}
+ ]
+}
