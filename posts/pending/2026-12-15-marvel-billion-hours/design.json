@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Streaming",
+  "headline": "<t>1 billion hours</t> of MCU movies streamed",
+  "img": "disney1.jpg",
+  "pos": "40% 35%"
+ },
+ "slides": [
+  {
+   "pill": "Streaming",
+   "headline": "Fans streamed <t>1 billion hours</t> of MCU movies",
+   "sub": "U.S. viewers, since January 2025 (Nielsen)",
+   "img": "disney1.jpg",
+   "pos": "28% 35%"
+  },
+  {
+   "pill": "The details",
+   "headline": "The Avengers is up <t>31%</t>",
+   "sub": "New Nielsen data shared by Disney: MCU streaming minutes rose 12% (Jan–Oct 2026) with no new MCU movie hitting streaming this year. October alone hit 2.2 billion minutes, up 42%. Biggest gains: The Avengers +31%, Thor +28%, Infinity War +24%. Teens 12–17 watched 41% more.",
+   "img": "disney2.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Rewatching before <t>Doomsday</t>?",
+   "sub": "The four Avengers movies averaged 4.3 million viewers a month in 2026. Doomsday opens Dec 18. Which one are you rewatching?",
+   "img": "doomsday-still.jpg",
+   "fit": "contain"
+  }
+ ]
+}
