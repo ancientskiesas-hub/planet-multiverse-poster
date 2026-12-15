@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Spider-Man",
+  "headline": "Peter gets the <t>symbiote suit</t> in Season 2",
+  "img": "venom.jpg",
+  "pos": "50% 35%"
+ },
+ "slides": [
+  {
+   "pill": "Spider-Man",
+   "headline": "The <t>symbiote</t> is coming for Peter",
+   "sub": "Your Friendly Neighborhood Spider-Man Season 2 trailer",
+   "img": "venom.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "Sophomore year gets <t>sinister</t>",
+   "sub": "Marvel Animation's Season 2 trailer shows Peter bonding with the alien symbiote, plus Doctor Octopus and Charlie Cox's Daredevil. Hudson Thames returns as Peter. The 10-episode season premieres January 13, 2027 on Disney+.",
+   "img": "s2.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Black suit: <t>yes or no</t>?",
+   "sub": "Season 2 premieres January 13 on Disney+. Are you watching? Tell us below.",
+   "img": "poster.jpg",
+   "fit": "contain"
+  }
+ ]
+}
