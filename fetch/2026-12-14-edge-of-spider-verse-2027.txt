@@ -1,0 +1,8 @@
+coverA.jpg https://aiptcomics.com/wp-content/uploads/2026/12/EDGESV2027001_CoverA_Leon-1.jpg
+coverB.jpg https://aiptcomics.com/wp-content/uploads/2026/12/EDGESV2027001_CoverB_Hughes.jpg
+coverC.jpg https://aiptcomics.com/wp-content/uploads/2026/12/EDGESV2027001_CoverC_Manhanini.jpg
+coverD.jpg https://aiptcomics.com/wp-content/uploads/2026/12/EDGESV2027001_CoverD_Skroce.jpg
+coverE.jpg https://aiptcomics.com/wp-content/uploads/2026/12/EDGESV2027001_CoverE_Hughes.jpg
+coverB675.jpg https://aiptcomics.com/wp-content/uploads/2026/12/EDGESV2027001_CoverB_Hughes-675x1024.jpg
+lp2.jpg https://www.laughingplace.com/uploads/media/2026/12/Spiders-Man-and-a-New-Ben-Reilly-Lead-Marvel%E2%80%99s-Next-%E2%80%9CEdge-of-Spider-Verse%E2%80%9D-Series-source-2.jpg
+lp3.jpg https://www.laughingplace.com/uploads/media/2026/12/Spiders-Man-and-a-New-Ben-Reilly-Lead-Marvel%E2%80%99s-Next-%E2%80%9CEdge-of-Spider-Verse%E2%80%9D-Series-source-3.jpg
