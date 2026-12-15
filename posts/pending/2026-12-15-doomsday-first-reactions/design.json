@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Avengers: Doomsday", "headline": "Doomsday first reactions are <t>mixed</t>", "img": "forbes.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Avengers: Doomsday", "headline": "First reactions are in, and they're <t>split</t>", "sub": "Critics weigh in after the LA world premiere", "img": "giz-doom.jpg", "pos": "50% 25%"},
+  {"pill": "The praise", "headline": "\"A <t>big, ambitious swing</t>\"", "sub": "Fandango's Erik Davis called it \"the kind of big, ambitious swing the MCU needs right now.\" io9's Germain Lussier: \"a wild ride. I loved a lot of it. I cheered. I cried.\"", "img": "thr.jpg", "fit": "contain"},
+  {"pill": "The knocks", "headline": "\"Way too much <t>fan service</t>\"", "sub": "The Playlist's Gregory Ellwood: \"way too much fan service, the logic is whack.\" Critic Mike Ryan flagged \"a lot of exposition, a fairly convoluted plot.\"", "img": "sc-cyclops.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Full reviews drop <t>today</t>. Still hyped?", "sub": "Reviews lift at 3 p.m. PT on Dec 15. Avengers: Doomsday opens Dec 18 (UK Dec 16).", "img": "forbes.jpg", "pos": "50% 30%"}
+ ]
+}
