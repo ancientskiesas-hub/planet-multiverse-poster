@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fan debate", "headline": "Doomsday reviews drop <t>tonight</t>. Fresh or rotten?", "img": "doom-teaser.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Fan debate", "headline": "Reviews drop <t>tonight</t>. Fresh or rotten?", "img": "doom-teaser.jpg", "pos": "50% 30%"},
+  {"pill": "The context", "headline": "First reactions were <t>split</t>", "sub": "The review embargo lifts tonight at 3 PM PT / 6 PM ET. Monday's premiere reactions were mixed: some called it a big, ambitious swing, others flagged fan service and exposition. For scale: Age of Ultron sits in the mid-70s on Rotten Tomatoes, Infinity War at 85%, Endgame in the 90s.", "img": "doomsday-team.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Your call: <t>80%+</t> or under?", "sub": "Drop your Rotten Tomatoes prediction below before the score goes live.", "img": "doom-powers.jpg", "pos": "50% 35%"}
+ ]
+}
