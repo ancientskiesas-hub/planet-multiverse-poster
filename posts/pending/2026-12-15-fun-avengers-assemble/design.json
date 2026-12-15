@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Behind the Scenes", "headline": "\"Avengers assemble\" took <t>4 years</t> to finish", "img": "portals-cap.jpg", "pos": "40% 40%"},
+ "slides": [
+  {"pill": "Behind the Scenes", "headline": "Cap's big line took <t>4 years</t> to finish", "img": "portals-cap.jpg", "fit": "contain"},
+  {"pill": "What happened", "headline": "Age of Ultron cut him off <t>mid-word</t>", "sub": "Age of Ultron (2015) ends with Cap facing the new team: \"Avengers, A—\" and blackout. Joss Whedon told Empire it was in the script exactly like that, and \"I made sure that we never shot Chris Evans saying it.\"", "img": "ultron-cap.jpg", "pos": "35% 30%"},
+  {"pill": "The payoff", "headline": "Endgame finally <t>said it</t>", "sub": "Four years later, Cap says the full line in Avengers: Endgame (2019) as the portals open. On the Endgame commentary, Joe Russo said having Evans say it quietly \"felt like it would be more interesting,\" and that fans cheering the Mjolnir catch may have drowned it out that first weekend.", "img": "endgame-cap.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Who should <t>say it</t> in Doomsday?", "sub": "Avengers: Doomsday hits theaters December 18. Steve, Sam, or someone else?", "img": "doomsday-team.jpg", "fit": "contain"}
+ ]
+}
