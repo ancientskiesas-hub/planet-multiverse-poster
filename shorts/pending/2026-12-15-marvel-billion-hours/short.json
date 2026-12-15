@@ -1,0 +1,81 @@
+{
+ "pill": "MARVEL",
+ "follow_text": "Follow for more Marvel news",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "disney1.jpg",
+   "right": "endgame-poster.jpg",
+   "left_pos": "25% 35%",
+   "right_pos": "50% 30%",
+   "badge": "1B",
+   "pill": "STREAMING",
+   "headline": "<t>1 billion hours</t> of MCU",
+   "sub": "U.S. fans have streamed more than 1 billion hours of MCU movies since January 2025, per new Nielsen data shared <span style=\"white-space:nowrap\">by Disney.</span>",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "disney2.jpg",
+   "fit": "cover",
+   "pos": "45% 40%",
+   "pill": "THE SURGE",
+   "headline": "Up <t>12%</t> with no new movie",
+   "sub": "MCU streaming minutes rose 12% from Jan to Oct 2026 with no new MCU movie on streaming. October alone: 2.2 billion minutes, <span style=\"white-space:nowrap\">up 42%.</span>",
+   "dur": 5.0
+  },
+  {
+   "type": "text",
+   "img": "endgame-poster.jpg",
+   "fit": "cover",
+   "pos": "50% 30%",
+   "pill": "BIGGEST GAINS",
+   "headline": "The Avengers <t>+31%</t>",
+   "sub": "The biggest jumps this year: The Avengers +31%, Thor +28%, Infinity War +24% and Age of <span style=\"white-space:nowrap\">Ultron +18%.</span>",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "snap.jpg",
+   "fit": "cover",
+   "pos": "62% 35%",
+   "pill": "WHO'S WATCHING",
+   "headline": "Teens up <t>41%</t>",
+   "sub": "The four Avengers movies averaged 4.3 million viewers a month in 2026, up 33%. Teens 12–17 streamed 41% more, ages 18–24 <span style=\"white-space:nowrap\">up 33%.</span>",
+   "dur": 5.0
+  },
+  {
+   "type": "poll",
+   "img": "doomsday-still.jpg",
+   "fit": "cover",
+   "pos": "50% 40%",
+   "pill": "YOUR TURN",
+   "question": "Rewatching before <t>Doomsday</t>?",
+   "options": [
+    "🍿 Rewatching",
+    "👀 Going in fresh"
+   ],
+   "colors": [
+    "#2ee0c4",
+    "#e8a33c"
+   ],
+   "dur": 4.6
+  }
+ ],
+ "yt_title": "Marvel Fans Streamed 1 BILLION Hours of MCU Movies",
+ "yt_description": "Marvel fans in the U.S. have streamed more than 1 billion hours of MCU movies since January 2025, according to new Nielsen data shared by Disney.\n\nMCU streaming minutes rose 12% from January through October 2026, even though no new MCU movie debuted on streaming this year. October alone hit 2.2 billion minutes, up 42%.\n\nThe biggest gains: The Avengers +31%, Thor +28%, Avengers: Infinity War +24%, Age of Ultron +18%, Iron Man 2 +16% and Iron Man +12%. The four Avengers movies averaged 4.3 million viewers a month in 2026, up 33%, and teens 12–17 streamed 41% more.\n\nThe big rewatch is on before Avengers: Doomsday opens December 18.\n\nRewatching first or going in fresh? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: The Walt Disney Company / Nielsen, Laughing Place\n\n#shorts #MCU #Marvel #AvengersDoomsday #Avengers #DisneyPlus #MarvelStudios",
+ "yt_tags": [
+  "MCU streaming",
+  "Marvel 1 billion hours",
+  "Nielsen Marvel",
+  "Disney Plus Marvel",
+  "The Avengers",
+  "Avengers Doomsday",
+  "Infinity War",
+  "Marvel",
+  "MCU",
+  "Marvel Studios"
+ ],
+ "reel_caption": "Marvel fans in the U.S. have streamed more than 1 BILLION hours of MCU movies since January 2025, according to new Nielsen data shared by Disney 🍿\n\n• MCU streaming minutes up 12% from January through October 2026, with no new MCU movie debuting on streaming this year\n• October alone: 2.2 billion minutes, up 42%\n• Biggest gains: The Avengers +31%, Thor +28%, Infinity War +24%, Age of Ultron +18%\n• The four Avengers movies averaged 4.3 million viewers a month in 2026, up 33%\n• Teens 12–17 streamed 41% more\n\nThe big rewatch is on before Avengers: Doomsday opens December 18.\n\nRewatching first or going in fresh? 👇\n\nSource: The Walt Disney Company / Nielsen, Laughing Place\n\n#MCU #Marvel #AvengersDoomsday #Avengers #DisneyPlus #MarvelStudios #InfinityWar",
+ "offered": "2026-12-15T19:41:03Z"
+}
