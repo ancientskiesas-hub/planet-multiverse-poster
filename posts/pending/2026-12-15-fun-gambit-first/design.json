@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Gambit showed up <t>before</t> his own debut", "img": "cbr-display.jpg", "pos": "50% 40%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Gambit showed up <t>before</t> his own debut", "img": "cbr-266-0.jpg", "fit": "contain"},
+  {"pill": "What happened", "headline": "The later story came out <t>first</t>", "sub": "Uncanny X-Men #266 (1990) was written as Gambit's big introduction, the issue where he meets Storm. But X-Men Annual #14, which is set after it, went on sale about three weeks earlier, so that's where readers saw him first. Collectors still argue over which one is his real first appearance.", "img": "cbr-ann-0.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Comics Gambit or <t>Tatum's Gambit</t>?", "sub": "Channing Tatum is back as Gambit in Avengers: Doomsday, in theaters December 18.", "img": "doomsday-gambit.jpg", "pos": "50% 35%"}
+ ]
+}
