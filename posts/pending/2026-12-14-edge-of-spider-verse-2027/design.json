@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Marvel Comics",
+  "headline": "<t>Edge of Spider-Verse</t> is back",
+  "img": "cover-a.jpg",
+  "pos": "50% 42%"
+ },
+ "slides": [
+  {
+   "pill": "Marvel Comics",
+   "headline": "<t>Edge of Spider-Verse</t> is back",
+   "sub": "A new 5-issue series, starting March 10, 2027",
+   "img": "cover-a.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "A spider swarm and <t>a new Ben Reilly</t>",
+   "sub": "Issue #1 has two stories: Ryan North and Alan Robinson give Spiders-Man (thousands of spiders who think they're Peter Parker) his first full-length story, and J.M. DeMatteis and Steve Skroce introduce an alternate Ben Reilly, the Scarlet Spider. Spinstress and Spider-Man India return in later issues.",
+   "img": "cover-b.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Who should get <t>the spotlight</t> next?",
+   "sub": "Spider-Gwen debuted in the first Edge of Spider-Verse in 2014. The new series lands three months before Beyond the Spider-Verse (June 18, 2027). Tell us below.",
+   "img": "btsv-still.jpg",
+   "pos": "50% 40%"
+  }
+ ]
+}
