@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Avengers: Doomsday", "headline": "The Avengers assemble at Doomsday's <t>world premiere</t>", "img": "rdj.jpg", "pos": "50% 18%"},
+ "slides": [
+  {"pill": "Avengers: Doomsday", "headline": "The Avengers <t>assemble</t> in L.A.", "sub": "Doomsday's world premiere at the Intuit Dome", "img": "rdj.jpg", "pos": "50% 20%"},
+  {"pill": "The details", "headline": "Nearly the <t>whole cast</t> showed up", "sub": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Florence Pugh, Anthony Mackie, Paul Rudd, Hayley Atwell, Channing Tatum and more walked the green carpet on Dec 14, with the Russos and Kevin Feige. Guests then watched the film inside the arena, per Variety and Attractions Magazine.", "img": "pascal.jpg", "pos": "50% 22%"},
+  {"pill": "Your turn", "headline": "Who are you most <t>hyped</t> to see?", "sub": "Avengers: Doomsday opens in theaters Dec 18 (UK Dec 16). Tell us below.", "img": "mackie.jpg", "pos": "50% 22%"}
+ ]
+}

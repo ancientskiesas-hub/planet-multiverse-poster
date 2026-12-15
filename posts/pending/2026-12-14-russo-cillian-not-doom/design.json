@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Avengers: Doomsday", "headline": "Russos: Cillian Murphy is <t>not</t> in Doomsday", "img": "cbm-banner.jpg", "pos": "50% 40%"},
+ "slides": [
+  {"pill": "Avengers: Doomsday", "headline": "Cillian Murphy is <t>not</t> in Doomsday", "sub": "The Russos shut down the fan theory", "img": "cs-og.jpg", "fit": "contain"},
+  {"pill": "What he said", "headline": "\"Unfortunately, he is <t>not in this movie</t>\"", "sub": "Fans had theorized Murphy was secretly in the film as Doctor Doom. Joe Russo told JOE.ie: \"Unfortunately, he is not in this movie. I just want to clear that up.\" He'd still work with Murphy \"without question.\"", "img": "joe-og.png", "fit": "contain"},
+  {"pill": "Your turn", "headline": "RDJ is Doom. <t>Happy</t> with that?", "sub": "Robert Downey Jr. plays Victor Von Doom. Avengers: Doomsday opens Dec 18 (UK & Ireland Dec 16).", "img": "rdj-doom.jpg", "pos": "60% 30%"}
+ ]
+}
