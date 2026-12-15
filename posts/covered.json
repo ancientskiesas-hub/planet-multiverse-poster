@@ -2701,9 +2701,10 @@
     "slug": "2026-12-15-fun-gambit-first",
     "title": "FUN FACT: Gambit showed up before his own debut: Uncanny X-Men #266 (1990) written as his intro/meets Storm, but X-Men Annual #14 (set after it) went on sale ~3 weeks earlier; CGC: Annual = cameo, #266 = first full (CBR, Bleeding Cool, Comicsxf, Key Collector)",
     "source_url": "https://www.cbr.com/x-men-gambit-real-first-appearance-annual/",
-    "status": "offered",
+    "status": "approved",
     "date": "2026-12-15",
-    "offered": "2026-12-15T20:44:51Z"
+    "offered": "2026-12-15T20:44:51Z",
+    "auto_approved": "2026-12-15T21:38:45Z"
   },
   {
     "slug": "2026-12-15-feige-kang-someday",
@@ -2716,6 +2717,13 @@
     "slug": "2026-12-15-abc-russo-credits-tease",
     "title": "ABC: Russos tease Doomsday credits 'You never leave your seat', 'lots of nuggets' (not offered: same Cineworld quotes as russo-credits-nuggets, Dec 12)",
     "source_url": "https://abcnews.com/GMA/Culture/avengers-doomsday-post-credit-scene/story?id=138941551",
+    "status": "skipped",
+    "date": "2026-12-15"
+  },
+  {
+    "slug": "2026-12-15-russo-talk-rdj-out",
+    "title": "PEOPLE exclusive via SoapCentral: Joe Russo at premiere says he told RDJ 'Don't do it' about returning (not offered: repeats the Russos-resisted story reported since March 2025; PEOPLE page couldn't be read to confirm)",
+    "source_url": "https://www.soapcentral.com/entertainment/remember-exhausting-is-joe-russo-recalls-trying-talk-robert-downey-jr-marvel-return-directing-avengers-doomsday",
     "status": "skipped",
     "date": "2026-12-15"
   }
