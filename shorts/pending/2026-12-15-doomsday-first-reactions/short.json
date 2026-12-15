@@ -1,0 +1,81 @@
+{
+  "pill": "AVENGERS: DOOMSDAY",
+  "follow_text": "Follow for more Marvel news",
+  "beats": [
+    {
+      "type": "opener",
+      "left": "forbes.jpg",
+      "right": "giz-doom.jpg",
+      "left_pos": "45% 30%",
+      "right_pos": "50% 30%",
+      "badge": "VS",
+      "pill": "FIRST REACTIONS",
+      "headline": "Doomsday reactions are <t>split</t>",
+      "sub": "Critics posted their first reactions after Avengers: Doomsday's LA world premiere, and they <span style=\"white-space:nowrap\">don't agree.</span>",
+      "dur": 4.8
+    },
+    {
+      "type": "text",
+      "img": "thr.jpg",
+      "fit": "cover",
+      "pos": "58% 50%",
+      "pill": "THE PRAISE",
+      "headline": "\"A big, <t>ambitious swing</t>\"",
+      "sub": "Fandango's Erik Davis: \"the kind of big, ambitious swing the MCU needs right now.\" io9's Germain Lussier: \"I cheered. <span style=\"white-space:nowrap\">I cried.\"</span>",
+      "dur": 5.0
+    },
+    {
+      "type": "text",
+      "img": "sc-cyclops.jpg",
+      "fit": "cover",
+      "pos": "45% 40%",
+      "pill": "THE KNOCKS",
+      "headline": "\"Way too much <t>fan service</t>\"",
+      "sub": "The Playlist's Gregory Ellwood: \"the logic is whack.\" Critic Mike Ryan flagged \"a lot of exposition, a fairly <span style=\"white-space:nowrap\">convoluted plot.\"</span>",
+      "dur": 5.0
+    },
+    {
+      "type": "text",
+      "img": "forbes.jpg",
+      "fit": "cover",
+      "pos": "45% 30%",
+      "pill": "WHAT'S NEXT",
+      "headline": "Full reviews drop <t>today</t>",
+      "sub": "Reviews lift at 3 p.m. PT on Dec 15. Avengers: Doomsday opens in theaters Dec 18 (UK <span style=\"white-space:nowrap\">Dec 16).</span>",
+      "dur": 4.6
+    },
+    {
+      "type": "poll",
+      "img": "giz-doom.jpg",
+      "fit": "cover",
+      "pos": "50% 30%",
+      "pill": "YOUR TURN",
+      "question": "Still hyped for <t>Doomsday</t>?",
+      "options": [
+        "🔥 Still hyped",
+        "😬 Worried now"
+      ],
+      "colors": [
+        "#2ee0c4",
+        "#e8a33c"
+      ],
+      "dur": 4.6
+    }
+  ],
+  "yt_title": "Avengers: Doomsday First Reactions Are Split",
+  "yt_description": "The first reactions to Avengers: Doomsday are in after the LA world premiere, and critics are split.\n\nThe praise: Fandango's Erik Davis called it \"the kind of big, ambitious swing the MCU needs right now.\" io9's Germain Lussier said it's \"a wild ride. I loved a lot of it. I cheered. I cried.\"\n\nThe knocks: The Playlist's Gregory Ellwood said there's \"way too much fan service, the logic is whack,\" and critic Mike Ryan pointed to \"a lot of exposition, a fairly convoluted plot.\"\n\nFull reviews drop today, December 15, at 3 p.m. PT. Avengers: Doomsday opens in theaters December 18 (UK December 16).\n\nStill hyped? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Gizmodo, The Hollywood Reporter, ScreenCrush\n\n#shorts #AvengersDoomsday #DoctorDoom #Avengers #Marvel #MCU #MarvelStudios",
+  "yt_tags": [
+    "Avengers Doomsday",
+    "Avengers Doomsday reactions",
+    "Avengers Doomsday first reactions",
+    "Avengers Doomsday review",
+    "Doctor Doom",
+    "Robert Downey Jr",
+    "Marvel",
+    "MCU",
+    "Marvel Studios",
+    "Avengers"
+  ],
+  "reel_caption": "The first reactions to Avengers: Doomsday are in after the LA world premiere, and critics are split 👀\n\nThe praise: Fandango's Erik Davis called it \"the kind of big, ambitious swing the MCU needs right now.\" io9's Germain Lussier: \"a wild ride. I loved a lot of it. I cheered. I cried.\"\n\nThe knocks: The Playlist's Gregory Ellwood said there's \"way too much fan service, the logic is whack,\" and critic Mike Ryan pointed to \"a lot of exposition, a fairly convoluted plot.\"\n\nFull reviews drop today at 3 p.m. PT. Avengers: Doomsday opens December 18 (UK December 16).\n\nStill hyped? 👇\n\nSource: Gizmodo, The Hollywood Reporter, ScreenCrush\n\n#AvengersDoomsday #DoctorDoom #Avengers #MCU #Marvel #MarvelStudios",
+  "offered": "2026-12-15T16:37:03Z"
+}
