@@ -2621,8 +2621,23 @@
   "slug": "2026-12-15-fun-doom-secret-wars-god",
   "title": "FUN FACT: Doom became a god twice in Secret Wars comics: 1984 (12 issues) steals Beyonder's power, Beyonder takes it back; 2015 (Hickman, 9 issues) with Molecule Man takes Beyonders' power, Battleworld from multiverse remains, God Emperor ~8 yrs, Reed beats him, Doom admits Reed would've done better (Marvel.com, CBR, Popverse)",
   "source_url": "https://www.marvel.com/articles/comics/secret-wars-official-marvel-guide",
-  "status": "offered",
+  "status": "approved",
   "date": "2026-12-15",
-  "offered": "2026-12-15T14:40:00Z"
+  "offered": "2026-12-15T14:40:00Z",
+  "auto_approved": "2026-12-15T15:35:21Z"
+ },
+ {
+  "slug": "2026-12-15-rdj-doctors-orders-card",
+  "title": "RDJ posts in-character Doom card 'No Spoilers: Doctor's Orders!!' (not offered: repeats covered #DoomDemandsYourSilence angle, light)",
+  "source_url": "https://www.thebiglead.com/robert-downey-jr-announces-doctor-doom-orders-fans-avengers-doomsday/",
+  "status": "skipped",
+  "date": "2026-12-15"
+ },
+ {
+  "slug": "2026-12-15-kotaku-worst-mcu-reactions",
+  "title": "Kotaku: Doomsday social reactions incl. Ehrlich 'worst movie in the MCU' (not offered: first reactions already posted)",
+  "source_url": "https://kotaku.com/avengers-doomsday-early-review-social-media-impressions-2001009318",
+  "status": "skipped",
+  "date": "2026-12-15"
  }
 ]
