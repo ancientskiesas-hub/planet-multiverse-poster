@@ -2580,16 +2580,18 @@
   "slug": "2026-12-14-la-world-premiere",
   "title": "Avengers: Doomsday LA world premiere at Intuit Dome Dec 14: RDJ, Evans, Hemsworth, Pascal, Pugh and ~30 cast on green carpet",
   "source_url": "https://variety.com/gallery/avengers-doomsday-premiere-photos-robert-downey-jr-chris-evans/",
-  "status": "offered",
+  "status": "approved",
   "date": "2026-12-14",
-  "offered": "2026-12-15T03:36:53Z"
+  "offered": "2026-12-15T03:36:53Z",
+  "auto_approved": "2026-12-15T04:38:40Z"
  },
  {
   "slug": "2026-12-14-russo-cillian-not-doom",
   "title": "Joe Russo to JOE.ie: Cillian Murphy 'is not in this movie' (Doomsday)",
   "source_url": "https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543",
-  "status": "offered",
+  "status": "approved",
   "date": "2026-12-14",
-  "offered": "2026-12-15T03:36:53Z"
+  "offered": "2026-12-15T03:36:53Z",
+  "auto_approved": "2026-12-15T04:38:40Z"
  }
 ]
