@@ -1,0 +1,8 @@
+sr-imax.jpg https://static0.srcdn.com/wordpress/wp-content/uploads/2019/04/Endgame-IMAX.jpg
+sr-rdj.jpg https://static0.srcdn.com/wordpress/wp-content/uploads/2019/05/Robert-Downey-Jr.-as-Tony-Stark-Iron-Man-in-Avengers-Endgame.jpg
+cb.png https://comicbook.com/wp-content/uploads/sites/4/2024/05/eb9b8d3d-fe15-45d5-ab1e-bc17074dabe4.png
+sf-intro.jpg https://www.slashfilm.com/img/gallery/tony-starks-final-scene-in-avengers-endgame/intro-import.jpg
+sf-l-intro.jpg https://www.slashfilm.com/img/gallery/tony-starks-final-line-in-avengers-endgame-wasnt-in-the-original-cut/l-intro-1659110420.jpg
+inv.png https://imgix.bustle.com/inverse/32/97/14/c9/033f/4ac9/a023/bbdc07fe72a0/avengers-endgame-iron-man-death-scene.png
+looper.jpg https://www.looper.com/img/gallery/downey-jr-did-not-want-to-say-his-final-line-in-endgame/intro-1557246019.jpg
+nfs.jpg https://nofilmschool.com/media-library/avengers-endgame.jpg?id=34065015
