@@ -1,0 +1,69 @@
+# OPTIONAL, off by default: narrates a script in Matthew's cloned voice (Chatterbox, MIT license, CPU).
+# The normal daily Shorts never use this. Start it by hand:
+#   gh api -X POST repos/ancientskiesas-hub/planet-multiverse-poster/actions/workflows/clone-voice.yml/dispatches \
+#     -f ref=main -f inputs[folder]=shorts/tests/<slug> -f inputs[engine]=standard
+# The folder needs script.txt (and optionally compare.json). See tools/clone_voice.py.
+# Only ever clone Matthew's own voice.
+name: Clone voice
+
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "Folder with script.txt, e.g. shorts/tests/<slug>"
+        required: true
+      engine:
+        description: "standard (best quality), turbo (faster) or both"
+        required: false
+        default: "standard"
+
+concurrency:
+  group: clone-voice
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  clone:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/pip
+          key: clone-voice-chatterbox-0.1.7
+      - name: Install
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install chatterbox-tts==0.1.7 faster-whisper soundfile
+      - name: Clone voice
+        env:
+          FOLDER: ${{ inputs.folder }}
+          ENGINE: ${{ inputs.engine }}
+        run: |
+          case "$FOLDER" in shorts/tests/*|shorts/pending/*) ;; *) echo "bad folder"; exit 1;; esac
+          case "$FOLDER" in *..*) echo "bad folder"; exit 1;; esac
+          case "$ENGINE" in standard|turbo|both) ;; *) echo "bad engine"; exit 1;; esac
+          python tools/clone_voice.py "$FOLDER" --engine "$ENGINE"
+      - name: Commit
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          git config user.name "pm-poster"
+          git config user.email "pm-poster@users.noreply.github.com"
+          git add "$FOLDER"/vo-*.wav "$FOLDER"/lines-*.json "$FOLDER"/clone-report.txt
+          git add "$FOLDER"/compare-*.wav 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Clone voice $(basename "$FOLDER")"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done
