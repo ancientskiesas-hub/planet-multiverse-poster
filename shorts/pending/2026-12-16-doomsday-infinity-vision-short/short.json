@@ -1,0 +1,92 @@
+{
+ "pill": "AVENGERS: DOOMSDAY",
+ "follow_text": "Follow for more Marvel news",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "doom-cb.jpg",
+   "right": "premiere-mj.jpg",
+   "left_pos": "50% 35%",
+   "right_pos": "60% 35%",
+   "badge": "ONLY",
+   "pill": "POST-CREDITS",
+   "headline": "Not every ticket gets <t>the <span style=\"white-space:nowrap\">end-credits scene</span></t>",
+   "sub": "Disney says Doomsday's post-credits scene plays only at Infinity <span style=\"white-space:nowrap\">Vision screenings.</span>",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "doom-cb.jpg",
+   "fit": "cover",
+   "pos": "50% 35%",
+   "pill": "CONFIRMED",
+   "headline": "Disney confirmed it <t>to IGN</t>",
+   "sub": "It's Infinity Vision screenings only. That's not a new camera or projector format <span style=\"white-space:nowrap\">like IMAX.</span>",
+   "dur": 4.8
+  },
+  {
+   "type": "text",
+   "img": "evans-gizmodo.jpg",
+   "fit": "cover",
+   "pos": "55% 30%",
+   "pill": "WHAT IT IS",
+   "headline": "What is <t>Infinity Vision</t>?",
+   "sub": "It's Disney's badge for existing premium large-format screens, at least 45 feet wide. Reportedly about 5,500 <span style=\"white-space:nowrap\">screens worldwide.</span>",
+   "dur": 5.0
+  },
+  {
+   "type": "text",
+   "img": "yahoo-lead.jpg",
+   "fit": "cover",
+   "pos": "35% 35%",
+   "pill": "CHECK YOUR TICKET",
+   "headline": "Look for the <t>Infinity Vision</t> label",
+   "sub": "It shows next to the showtime and on your ticket or confirmation email. Not sure? Call <span style=\"white-space:nowrap\">the theater.</span>",
+   "dur": 5.0
+  },
+  {
+   "type": "text",
+   "img": "premiere-mj.jpg",
+   "fit": "cover",
+   "pos": "60% 30%",
+   "pill": "STILL UNKNOWN",
+   "headline": "Standard screens? <t>Disney+?</t>",
+   "sub": "It's not yet known if the scene will reach standard screens or Disney+ later. Doomsday opens <span style=\"white-space:nowrap\">Dec 18.</span>",
+   "dur": 4.8
+  },
+  {
+   "type": "poll",
+   "img": "doom-cb.jpg",
+   "fit": "cover",
+   "pos": "50% 35%",
+   "pill": "YOUR TURN",
+   "question": "Will you <t>rebook</t> for it?",
+   "options": [
+    "🎟️ Rebooking",
+    "🍿 Keeping mine"
+   ],
+   "colors": [
+    "#2ee0c4",
+    "#e8a33c"
+   ],
+   "dur": 4.6
+  }
+ ],
+ "yt_title": "Avengers: Doomsday's End-Credits Scene Is Infinity Vision Only",
+ "yt_description": "Not every Avengers: Doomsday ticket gets the end-credits scene.\n\nDisney has confirmed to IGN that the Avengers: Doomsday post-credits scene will play only at Infinity Vision screenings. Infinity Vision is Disney's certification for existing premium large-format screens (at least 45 feet wide, with premium sound and picture), reportedly about 5,500 screens worldwide. It isn't a new camera or projector format like IMAX.\n\nHow to check: look for the Infinity Vision label next to your showtime on the theater's site or app, or on your ticket or confirmation email. If it isn't there, call the theater. It's not yet known whether the scene will come to standard screens or Disney+ later.\n\nAvengers: Doomsday opens December 18. Will you rebook for the scene? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: IGN, Yahoo Entertainment, Men's Journal, ComicBook.com\n\n#shorts #AvengersDoomsday #DoctorDoom #InfinityVision #PostCredits #Avengers #Marvel #MCU #MarvelStudios",
+ "yt_tags": [
+  "Avengers Doomsday",
+  "Avengers Doomsday post credits scene",
+  "Avengers Doomsday end credits",
+  "Infinity Vision",
+  "Doomsday Infinity Vision",
+  "Doctor Doom",
+  "Robert Downey Jr",
+  "Marvel",
+  "MCU",
+  "Marvel Studios"
+ ],
+ "reel_caption": "Not every Avengers: Doomsday ticket gets the end-credits scene 🎬\n\n• Disney confirmed to IGN the post-credits scene plays only at Infinity Vision screenings\n• Infinity Vision = Disney's badge for existing premium large-format screens (45 ft+ wide), reportedly about 5,500 worldwide\n• Check for the Infinity Vision label next to your showtime or on your ticket / confirmation email\n• Not yet known if the scene reaches standard screens or Disney+ later\n\nDoomsday opens Dec 18. Rebooking or keeping your ticket? 👇\n\nSource: IGN, Yahoo Entertainment, Men's Journal, ComicBook.com\n\n#AvengersDoomsday #DoctorDoom #InfinityVision #PostCredits #Avengers #MCU #Marvel #MarvelStudios",
+ "offered": "2026-12-16T19:45:22Z",
+ "slot": "15:30"
+}
