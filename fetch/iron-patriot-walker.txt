@@ -1,0 +1,14 @@
+ip.jpg https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/ip.jpg
+ip-cs.jpg https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/ip.jpg
+p1.jpg https://bleedingcool.com/wp-content/uploads/2026/12/pva-dbf5541fa14afffa060f0bce4e495312.jpg
+p2.jpg https://bleedingcool.com/wp-content/uploads/2026/12/pva-5e0571bc3d7857b50b5a42ddea05cf1a.jpg
+p3.jpg https://bleedingcool.com/wp-content/uploads/2026/12/pva-7fb9d3ea8e926b985af36bfe858efec3.jpg
+p4.jpg https://bleedingcool.com/wp-content/uploads/2026/12/pva-f378e35648e5cf0762ca7fdd6f855251.jpg
+p5.jpg https://bleedingcool.com/wp-content/uploads/2026/12/pva-fc548cbefdacfb2d746190195ca0ea10.jpg
+cov-stegman.jpg https://bleedingcool.com/wp-content/uploads/2026/12/pva-ac2d748970d0e4642d81af4e9f857eba.jpg
+cov-vecchio.jpg https://bleedingcool.com/wp-content/uploads/2026/12/pva-5a991f6c732bc8508db752ba3d6f072f.jpg
+cov-melnikov.jpg https://bleedingcool.com/wp-content/uploads/2026/12/pva-1440d35cb38b318510a074d369bb4441.jpg
+cov-fornes.jpg https://bleedingcool.com/wp-content/uploads/2026/12/pva-165a27da3f02bb7cf4f6875d917aeb46.jpg
+cov-clarke.jpg https://bleedingcool.com/wp-content/uploads/2026/12/pva-ebb2b31760f1afc7149466c1af1cd9e0.jpg
+cw.jpeg https://comic-watch.com/wp-content/uploads/2026/12/IMG_0072.jpeg
+cw2.jpeg https://comic-watch.com/wp-content/uploads/2026/12/IMG_0073.jpeg
