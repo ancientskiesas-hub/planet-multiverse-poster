@@ -7,7 +7,7 @@ House structure (matches Matthew's Deadpool & Wolverine swap Short):
   * opener = two side-by-side panels with a round teal badge ("SWAP", "VS", "×"...)
   * big left-aligned headline under the panel, teal keywords; fades in with a soft pop
   * poll screen (image panel + question + two buttons + "Tell us in the comments" + bouncing arrow)
-  * end card: big PM logo, "Follow for more Marvel news", Follow button gets tapped -> "Following",
+  * end card: big PM logo, "Follow for more Marvel news", a mouse pointer clicks Follow -> "Following",
     confetti, @PlntMultiverse
 Audio: the PM news bed (100 BPM electric piano, ~-25 dB), soft low pops on text changes, light pops on buttons, a tap on Follow.
 
@@ -136,7 +136,9 @@ body{{width:{W}px;height:{H}px;overflow:hidden;color:#fff;font-family:'Inter Dis
 .end .btn{{position:absolute;left:50%;top:1010px;transform:translateX(-50%);background:#2ee0c4;color:#062320;
   font:800 46px 'Inter Display';padding:22px 70px;border-radius:999px;white-space:nowrap}}
 .end .handle{{position:absolute;left:0;right:0;top:1170px;font:500 36px 'Inter Display';opacity:.85}}
-.tap{{position:absolute;width:64px;height:64px;border-radius:50%;background:#ffffffee;opacity:0;z-index:9}}
+.tap{{position:absolute;width:72px;height:96px;opacity:0;z-index:9;transform-origin:6px 6px;filter:drop-shadow(0 6px 10px #0009)}}
+.tap svg{{width:100%;height:100%;display:block}}
+.ring{{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border:5px solid #ffffff;border-radius:50%;opacity:0;z-index:9}}
 .cf{{position:absolute;width:16px;height:26px;border-radius:4px;opacity:0;z-index:8}}
 </style></head><body>
 <div id="bgs"></div><div class="grad"></div><div class="plain" id="plain"></div>
@@ -150,7 +152,7 @@ body{{width:{W}px;height:{H}px;overflow:hidden;color:#fff;font-family:'Inter Dis
 <div class="end" id="end"><div class="logo"><img src="{LOGO}"></div>
   <div class="ft">{spec.get('follow_text', 'Follow for more Marvel news')}</div>
   <div class="btn" id="btn">Follow</div><div class="handle">@PlntMultiverse</div></div>
-<div class="tap" id="tap"></div><div id="conf"></div>
+<div class="tap" id="tap"><svg viewBox="0 0 24 32"><path d="M2 2 L2 26 L8 20.5 L12.2 30 L16.4 28.2 L12.3 19 L20 19 Z" fill="#fff" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/></svg></div><div class="ring" id="ring"></div><div id="conf"></div>
 <script>
 const B = {json.dumps(beats)}; const IMG = {json.dumps(IMG)}; const END = {END_START}; const P = {json.dumps(PANEL)};
 const ease = x => 1 - Math.pow(1 - Math.min(Math.max(x, 0), 1), 3);
@@ -220,7 +222,7 @@ window.render = function (t) {{
     head.style.opacity = k; head.style.transform = `translateY(${{(1 - k) * 26}}px)`;
     const se = head.querySelector('.sub'); if (se) {{ const sk = ease((t - hs - 0.6) / 0.45); se.style.opacity = sk; se.style.transform = `translateY(${{(1 - sk) * 18}}px)`; }}
   }}
-  // end card: Follow -> tap -> Following + confetti
+  // end card: Follow -> pointer click -> Following + confetti
   const end = document.getElementById('end'), btn = document.getElementById('btn'), tap = document.getElementById('tap');
   end.style.opacity = inEnd ? endK : 0;
   const et = t - END, tapAt = 1.3;
@@ -230,13 +232,15 @@ window.render = function (t) {{
     btn.style.background = tapped ? '#0b1e2c' : '#2ee0c4'; btn.style.color = tapped ? '#fff' : '#062320';
     btn.style.transform = `translateX(-50%) scale(${{et > tapAt - 0.05 && et < tapAt + 0.12 ? 0.92 : 1}})`;
     const tk = et > 0.7 && et < tapAt + 0.5 ? Math.min(1, (et - 0.7) / 0.2) * (et > tapAt + 0.3 ? 1 - (et - tapAt - 0.3) / 0.2 : 1) : 0;
-    tap.style.opacity = tk; const tx = {W/2 + 20} + (1 - ease((et - 0.7) / 0.5)) * 160, ty = 1040 + (1 - ease((et - 0.7) / 0.5)) * 200;
-    tap.style.left = tx + 'px'; tap.style.top = ty + 'px'; tap.style.transform = `scale(${{et > tapAt - 0.05 && et < tapAt + 0.12 ? 0.8 : 1}})`;
-    const ct = et - tapAt;
+    tap.style.opacity = tk; const tx = {W/2 + 50} + (1 - ease((et - 0.7) / 0.5)) * 160, ty = 1066 + (1 - ease((et - 0.7) / 0.5)) * 200;
+    tap.style.left = (tx - 6) + 'px'; tap.style.top = (ty - 6) + 'px'; tap.style.transform = `scale(${{et > tapAt - 0.05 && et < tapAt + 0.12 ? 0.85 : 1}})`;
+    const ct = et - tapAt, ring = document.getElementById('ring'), rk = ct > 0 && ct < 0.4 ? ct / 0.4 : -1;
+    ring.style.left = tx + 'px'; ring.style.top = ty + 'px'; ring.style.opacity = rk < 0 ? 0 : 0.9 * (1 - rk);
+    ring.style.transform = `scale(${{1 + Math.max(rk, 0) * 2.2}})`;
     pieces.forEach(p => {{ if (ct < 0 || ct > 2.0) {{ p.d.style.opacity = 0; return; }}
       const x = {W/2} + Math.cos(p.a) * p.v * ct, y = 1050 + Math.sin(p.a) * p.v * ct + 900 * ct * ct;
       p.d.style.opacity = 1 - ct / 2.0; p.d.style.left = x + 'px'; p.d.style.top = y + 'px'; p.d.style.transform = `rotate(${{p.r * ct}}deg)`; }});
-  }} else {{ tap.style.opacity = 0; pieces.forEach(p => p.d.style.opacity = 0); }}
+  }} else {{ tap.style.opacity = 0; document.getElementById('ring').style.opacity = 0; pieces.forEach(p => p.d.style.opacity = 0); }}
 }};
 </script></body></html>"""
 
