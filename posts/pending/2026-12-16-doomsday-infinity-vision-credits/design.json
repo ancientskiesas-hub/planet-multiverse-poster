@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Avengers: Doomsday", "headline": "Doomsday's end-credits scene <t>won't play</t> on every screen", "img": "doom-cb.jpg", "pos": "50% 35%"},
+ "slides": [
+  {"pill": "Avengers: Doomsday", "headline": "Not every ticket gets the <t>end-credits scene</t>", "sub": "Disney says it's Infinity Vision only", "img": "doom-cb.jpg", "pos": "50% 30%"},
+  {"pill": "What happened", "headline": "Disney confirms: <t>Infinity Vision</t> screenings only", "sub": "Disney confirmed to IGN that Doomsday's post-credits scene plays only at Infinity Vision screenings. Infinity Vision is Disney's badge for existing premium large-format screens (at least 45 feet wide, with premium sound and picture), reportedly about 5,500 worldwide.", "img": "evans-gizmodo.jpg", "fit": "contain"},
+  {"pill": "Check your ticket", "headline": "Look for the <t>Infinity Vision</t> label", "sub": "It shows next to the showtime on the theater's site or app, and on your ticket or confirmation email. Not sure? Call the theater. It's not yet known if the scene will reach standard screens or Disney+ later.", "img": "yahoo-lead.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Will you <t>rebook</t> for the scene?", "sub": "Avengers: Doomsday opens Dec 18. Is your ticket Infinity Vision?", "img": "premiere-mj.jpg", "pos": "50% 30%"}
+ ]
+}
