@@ -1,0 +1,38 @@
+{
+ "x": {
+  "pill": "Avengers: Doomsday",
+  "headline": "RDJ's Doom accent came from a <t>Latvian hotel worker</t>",
+  "img": "kimmel.jpg",
+  "pos": "50% 40%"
+ },
+ "slides": [
+  {
+   "pill": "Avengers: Doomsday",
+   "headline": "Doom's accent came from a <t>Latvian hotel worker</t>",
+   "sub": "RDJ revealed it on Jimmy Kimmel Live",
+   "img": "doom-powers.jpg",
+   "pos": "38% 30%"
+  },
+  {
+   "pill": "What happened",
+   "headline": "He heard him and <t>copied his dialect</t>",
+   "sub": "About halfway through filming in England, after trying other Eastern European accents, Downey heard a Latvian employee at a resort near the shoot. He copied the man's dialect and re-recorded his earlier lines. Does the man get a credit? \"Absolutely not.\"",
+   "img": "kimmel.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Also on Kimmel",
+   "headline": "Next Avengers shoots in <t>about three weeks</t>",
+   "sub": "Downey said the next Avengers film starts shooting \"in, I think, like, three weeks.\" In his Doom voice he also warned Dune: Part Three's Timothée Chalamet: \"Mister Chalamet, your days are numbered.\"",
+   "img": "rdj-doom-tee.jpg",
+   "pos": "45% 25%"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Did you <t>catch the accent</t> in the trailers?",
+   "sub": "Avengers: Doomsday opens Friday, Dec 18.",
+   "img": "doom-teaser.jpg",
+   "pos": "55% 40%"
+  }
+ ]
+}
