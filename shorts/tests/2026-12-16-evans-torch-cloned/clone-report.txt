@@ -1,0 +1,26 @@
+Reference: shorts/approved/2026-12-17-doomsday-reviews-voiced/vo.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 46 s; narration: 533 s for 32.7 s of audio
+voice match vs his reference: clone 0.945; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-4.14 miss 8%: Chris Evans fought Dr. Doom years before he was ever Captain America.
+  line 2 4.44-10.24 miss 20%: Back in 2005, he played Johnny Storm, the human torch, in Fantastic Four.
+  line 3 10.54-12.86 miss 0%: and the villain, Victor Von Doom.
+  line 4 13.16-18.99 miss 0%: He played Johnny again in Rise of the Silver Surfer, and even popped back up in Deadpool and Wolverine.
+  line 5 19.29-25.43 miss 7%: Now he's Steve Rogers in Avengers Doomsday and this time Doom is Robert Downey Jr.
+  line 6 25.73-32.73 miss 0%: So who would you rather see take on Doom, Johnny or Steve? Tell me in the comments and follow for more Marvel News.
+compare-standard.wav: his real take, a beep, then the clone saying the same words
+total for standard: 977 s
+
+== turbo ==
+model load (incl. download): 28 s; narration: 134 s for 29.3 s of audio
+voice match vs his reference: clone 0.908; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-3.79 miss 8%: Chris Evans fought Dr. Doom years before he was ever Captain America.
+  line 2 4.09-8.68 miss 20%: Back in 2005, he played Johnny Storm, the Human Torch in Fantastic Four.
+  line 3 8.98-11.58 miss 0%: and the villain, Victor Von Doom.
+  line 4 11.88-17.16 miss 0%: He played Johnny again in Rise of the Silver Surfer and even popped back up in Deadpool and Wolverine.
+  line 5 17.46-22.31 miss 7%: Now he's Steve Rogers in Avengers Doomsday, and this time Doom is Robert Downey Jr.
+  line 6 22.61-29.33 miss 0%: So who would you rather see take on Doom, Johnny, or Steve? Tell me in the comments and follow for more Marvel News.
+compare-turbo.wav: his real take, a beep, then the clone saying the same words
+total for turbo: 278 s
+

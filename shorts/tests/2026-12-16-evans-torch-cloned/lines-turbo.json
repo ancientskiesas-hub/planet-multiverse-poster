@@ -1,0 +1,50 @@
+[
+ {
+  "line": 1,
+  "text": "Chris Evans fought Doctor Doom years before he was ever Captain America.",
+  "start": 0.0,
+  "end": 3.79,
+  "heard": "Chris Evans fought Dr. Doom years before he was ever Captain America.",
+  "word_miss": 0.08
+ },
+ {
+  "line": 2,
+  "text": "Back in two thousand five, he played Johnny Storm, the Human Torch, in Fantastic Four.",
+  "start": 4.09,
+  "end": 8.68,
+  "heard": "Back in 2005, he played Johnny Storm, the Human Torch in Fantastic Four.",
+  "word_miss": 0.2
+ },
+ {
+  "line": 3,
+  "text": "And the villain? Victor Von Doom.",
+  "start": 8.98,
+  "end": 11.58,
+  "heard": "and the villain, Victor Von Doom.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 4,
+  "text": "He played Johnny again in Rise of the Silver Surfer, and even popped back up in Deadpool and Wolverine.",
+  "start": 11.88,
+  "end": 17.16,
+  "heard": "He played Johnny again in Rise of the Silver Surfer and even popped back up in Deadpool and Wolverine.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 5,
+  "text": "Now he's Steve Rogers in Avengers Doomsday, and this time, Doom is Robert Downey Junior.",
+  "start": 17.46,
+  "end": 22.31,
+  "heard": "Now he's Steve Rogers in Avengers Doomsday, and this time Doom is Robert Downey Jr.",
+  "word_miss": 0.07
+ },
+ {
+  "line": 6,
+  "text": "So who would you rather see take on Doom, Johnny or Steve? Tell me in the comments, and follow for more Marvel news.",
+  "start": 22.61,
+  "end": 29.33,
+  "heard": "So who would you rather see take on Doom, Johnny, or Steve? Tell me in the comments and follow for more Marvel News.",
+  "word_miss": 0.0
+ }
+]
