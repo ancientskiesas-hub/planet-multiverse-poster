@@ -1,0 +1,667 @@
+[
+{
+"word": "the",
+"start": 0.46,
+"end": 2.1
+},
+{
+"word": "doctor",
+"start": 2.7,
+"end": 3.21
+},
+{
+"word": "doom",
+"start": 3.21,
+"end": 3.45
+},
+{
+"word": "finally",
+"start": 3.45,
+"end": 3.93
+},
+{
+"word": "beat",
+"start": 3.93,
+"end": 4.17
+},
+{
+"word": "the",
+"start": 4.17,
+"end": 4.29
+},
+{
+"word": "avengers",
+"start": 4.29,
+"end": 5.07
+},
+{
+"word": "on",
+"start": 5.13,
+"end": 5.37
+},
+{
+"word": "rotten",
+"start": 5.37,
+"end": 5.67
+},
+{
+"word": "tomatoes",
+"start": 5.67,
+"end": 6.48
+},
+{
+"word": "doomsday",
+"start": 6.66,
+"end": 7.26
+},
+{
+"word": "is",
+"start": 7.26,
+"end": 7.47
+},
+{
+"word": "the",
+"start": 7.47,
+"end": 7.65
+},
+{
+"word": "first",
+"start": 7.65,
+"end": 8.04
+},
+{
+"word": "avengers",
+"start": 8.04,
+"end": 8.46
+},
+{
+"word": "movie",
+"start": 8.46,
+"end": 8.88
+},
+{
+"word": "ever",
+"start": 8.88,
+"end": 9.3
+},
+{
+"word": "to",
+"start": 9.3,
+"end": 9.51
+},
+{
+"word": "go",
+"start": 9.51,
+"end": 9.81
+},
+{
+"word": "rotten",
+"start": 9.81,
+"end": 10.35
+},
+{
+"word": "it",
+"start": 10.62,
+"end": 10.83
+},
+{
+"word": "was",
+"start": 10.83,
+"end": 11.04
+},
+{
+"word": "sitting",
+"start": 11.04,
+"end": 11.46
+},
+{
+"word": "under",
+"start": 11.52,
+"end": 11.85
+},
+{
+"word": "fifty",
+"start": 11.85,
+"end": 12.18
+},
+{
+"word": "percent",
+"start": 12.18,
+"end": 12.48
+},
+{
+"word": "i",
+"start": 12.48,
+"end": 12.57
+},
+{
+"word": "think",
+"start": 12.57,
+"end": 12.78
+},
+{
+"word": "it's",
+"start": 12.78,
+"end": 12.9
+},
+{
+"word": "a",
+"start": 12.9,
+"end": 12.99
+},
+{
+"word": "fifty",
+"start": 12.99,
+"end": 13.29
+},
+{
+"word": "percent",
+"start": 13.29,
+"end": 13.59
+},
+{
+"word": "right",
+"start": 13.59,
+"end": 13.77
+},
+{
+"word": "now",
+"start": 13.77,
+"end": 14.13
+},
+{
+"word": "for",
+"start": 14.49,
+"end": 14.73
+},
+{
+"word": "comparison",
+"start": 14.73,
+"end": 15.42
+},
+{
+"word": "endgame",
+"start": 15.42,
+"end": 15.93
+},
+{
+"word": "had",
+"start": 15.93,
+"end": 16.08
+},
+{
+"word": "gotten",
+"start": 16.08,
+"end": 16.4
+},
+{
+"word": "any",
+"start": 16.41,
+"end": 16.53
+},
+{
+"word": "ninety",
+"start": 16.58,
+"end": 17.1
+},
+{
+"word": "four",
+"start": 17.1,
+"end": 17.7
+},
+{
+"word": "the",
+"start": 18.09,
+"end": 18.27
+},
+{
+"word": "good",
+"start": 18.27,
+"end": 18.48
+},
+{
+"word": "reviews",
+"start": 18.48,
+"end": 18.9
+},
+{
+"word": "love",
+"start": 18.9,
+"end": 19.14
+},
+{
+"word": "the",
+"start": 19.14,
+"end": 19.29
+},
+{
+"word": "throwback",
+"start": 19.29,
+"end": 19.74
+},
+{
+"word": "moments",
+"start": 19.74,
+"end": 20.16
+},
+{
+"word": "and",
+"start": 20.19,
+"end": 20.34
+},
+{
+"word": "they're",
+"start": 20.34,
+"end": 20.46
+},
+{
+"word": "loving",
+"start": 20.46,
+"end": 20.88
+},
+{
+"word": "the",
+"start": 20.88,
+"end": 21.15
+},
+{
+"word": "cliffhanger",
+"start": 21.33,
+"end": 22.08
+},
+{
+"word": "the",
+"start": 22.26,
+"end": 22.44
+},
+{
+"word": "bad",
+"start": 22.44,
+"end": 22.8
+},
+{
+"word": "ones",
+"start": 22.8,
+"end": 23.13
+},
+{
+"word": "say",
+"start": 23.19,
+"end": 23.46
+},
+{
+"word": "the",
+"start": 23.46,
+"end": 23.61
+},
+{
+"word": "fights",
+"start": 23.61,
+"end": 24.03
+},
+{
+"word": "are",
+"start": 24.03,
+"end": 24.15
+},
+{
+"word": "a",
+"start": 24.15,
+"end": 24.24
+},
+{
+"word": "mess",
+"start": 24.24,
+"end": 24.54
+},
+{
+"word": "one",
+"start": 24.54,
+"end": 24.81
+},
+{
+"word": "critic",
+"start": 24.81,
+"end": 25.14
+},
+{
+"word": "even",
+"start": 25.14,
+"end": 25.41
+},
+{
+"word": "called",
+"start": 25.41,
+"end": 25.71
+},
+{
+"word": "it",
+"start": 25.71,
+"end": 25.8
+},
+{
+"word": "a",
+"start": 25.8,
+"end": 25.95
+},
+{
+"word": "parody",
+"start": 25.95,
+"end": 26.4
+},
+{
+"word": "of",
+"start": 26.4,
+"end": 26.49
+},
+{
+"word": "everything",
+"start": 26.49,
+"end": 26.97
+},
+{
+"word": "wrong",
+"start": 26.97,
+"end": 27.27
+},
+{
+"word": "with",
+"start": 27.27,
+"end": 27.39
+},
+{
+"word": "the",
+"start": 27.39,
+"end": 27.54
+},
+{
+"word": "mc",
+"start": 27.54,
+"end": 27.93
+},
+{
+"word": "you",
+"start": 27.93,
+"end": 28.14
+},
+{
+"word": "but",
+"start": 28.38,
+"end": 28.56
+},
+{
+"word": "here's",
+"start": 28.56,
+"end": 28.86
+},
+{
+"word": "the",
+"start": 28.86,
+"end": 28.95
+},
+{
+"word": "thing",
+"start": 28.95,
+"end": 29.37
+},
+{
+"word": "critics",
+"start": 29.64,
+"end": 30.09
+},
+{
+"word": "do",
+"start": 30.09,
+"end": 30.24
+},
+{
+"word": "not",
+"start": 30.24,
+"end": 30.6
+},
+{
+"word": "buy",
+"start": 30.6,
+"end": 30.81
+},
+{
+"word": "the",
+"start": 30.81,
+"end": 30.93
+},
+{
+"word": "tickets",
+"start": 30.93,
+"end": 31.53
+},
+{
+"word": "you",
+"start": 31.65,
+"end": 32.01
+},
+{
+"word": "do",
+"start": 32.01,
+"end": 32.4
+},
+{
+"word": "and",
+"start": 32.73,
+"end": 32.94
+},
+{
+"word": "the",
+"start": 32.94,
+"end": 33.03
+},
+{
+"word": "previews",
+"start": 33.03,
+"end": 33.6
+},
+{
+"word": "start",
+"start": 33.66,
+"end": 33.99
+},
+{
+"word": "tonight",
+"start": 33.99,
+"end": 34.41
+},
+{
+"word": "restart",
+"start": 36.21,
+"end": 36.54
+},
+{
+"word": "the",
+"start": 36.54,
+"end": 36.66
+},
+{
+"word": "last",
+"start": 36.66,
+"end": 36.96
+},
+{
+"word": "nine",
+"start": 36.96,
+"end": 37.29
+},
+{
+"word": "but",
+"start": 39.87,
+"end": 40.08
+},
+{
+"word": "here's",
+"start": 40.08,
+"end": 40.35
+},
+{
+"word": "the",
+"start": 40.35,
+"end": 40.47
+},
+{
+"word": "thing",
+"start": 40.47,
+"end": 40.71
+},
+{
+"word": "critics",
+"start": 40.71,
+"end": 41.13
+},
+{
+"word": "don't",
+"start": 41.13,
+"end": 41.34
+},
+{
+"word": "buy",
+"start": 41.34,
+"end": 41.55
+},
+{
+"word": "the",
+"start": 41.55,
+"end": 41.7
+},
+{
+"word": "tickets",
+"start": 41.7,
+"end": 42.24
+},
+{
+"word": "you",
+"start": 42.3,
+"end": 42.69
+},
+{
+"word": "do",
+"start": 42.69,
+"end": 43.11
+},
+{
+"word": "and",
+"start": 43.23,
+"end": 43.38
+},
+{
+"word": "previews",
+"start": 43.38,
+"end": 43.98
+},
+{
+"word": "start",
+"start": 44.04,
+"end": 44.4
+},
+{
+"word": "tonight",
+"start": 44.4,
+"end": 44.73
+},
+{
+"word": "so",
+"start": 44.73,
+"end": 44.94
+},
+{
+"word": "are",
+"start": 44.94,
+"end": 45.06
+},
+{
+"word": "you",
+"start": 45.06,
+"end": 45.21
+},
+{
+"word": "still",
+"start": 45.21,
+"end": 45.66
+},
+{
+"word": "seeing",
+"start": 45.9,
+"end": 46.38
+},
+{
+"word": "it",
+"start": 46.38,
+"end": 46.53
+},
+{
+"word": "open",
+"start": 46.53,
+"end": 46.92
+},
+{
+"word": "weekend",
+"start": 46.92,
+"end": 47.52
+},
+{
+"word": "let",
+"start": 48.15,
+"end": 48.42
+},
+{
+"word": "me",
+"start": 48.42,
+"end": 48.54
+},
+{
+"word": "know",
+"start": 48.54,
+"end": 48.69
+},
+{
+"word": "in",
+"start": 48.69,
+"end": 48.78
+},
+{
+"word": "the",
+"start": 48.78,
+"end": 48.84
+},
+{
+"word": "comments",
+"start": 48.84,
+"end": 49.32
+},
+{
+"word": "and",
+"start": 49.35,
+"end": 49.5
+},
+{
+"word": "follow",
+"start": 49.5,
+"end": 49.89
+},
+{
+"word": "for",
+"start": 49.89,
+"end": 50.07
+},
+{
+"word": "more",
+"start": 50.07,
+"end": 50.34
+},
+{
+"word": "marvel",
+"start": 50.34,
+"end": 50.76
+},
+{
+"word": "news",
+"start": 50.76,
+"end": 51.3
+}
+]
