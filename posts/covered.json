@@ -2749,8 +2749,9 @@
     "slug": "2026-12-15-doomsday-bets",
     "title": "BetOnline suspends Avengers: Doomsday prop bets on plot points over possible leaks ('heavy and one-sided action', 'Sadly, leaks happen'); only opening-weekend box office O/U $875.5M left (Variety, The Independent)",
     "source_url": "https://variety.com/2026/film/news/avengers-doomsday-betting-suspended-plot-leaks-1236975682/",
-    "status": "offered",
+    "status": "approved",
     "date": "2026-12-15",
-    "offered": "2026-12-16T00:41:16Z"
+    "offered": "2026-12-16T00:41:16Z",
+    "auto_approved": "2026-12-16T01:36:18Z"
   }
 ]
