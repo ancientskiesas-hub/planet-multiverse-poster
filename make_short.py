@@ -24,8 +24,12 @@ short.json:
   ],
   "follow_text": "Follow for more Marvel news",
   "music": "assets/music/other.mp3",             # optional; default = the PM news bed (assets/music/pm_news_bed.py)
-  "music_volume": 0.4                            # optional
+  "music_volume": 0.4,                           # optional
+  "voiceover": "vo.wav",                         # optional: Matthew's recorded voice (run tools/vo_prep.py on his raw take first)
+  "vo_start": 0.25                               # optional: seconds before the voice starts (default 0.25)
 }
+Voiced Shorts: set each beat's "dur" from the line timings vo_prep.py prints, so every headline lands with its line.
+With a voiceover the music bed drops to about 0.2 (unless music_volume is set) and the pops are softer, so the voice leads.
 Per beat: "sub" (optional smaller body line(s) under the headline, like the carousel's sub text; fades in 0.6 s after it),
 "pos" (object-position for cover crops), "fit": "contain" | "cover" (default: auto by shape).
 Writes <slug>/short.mp4 and <slug>/preview-1..4.png.
@@ -60,6 +64,18 @@ for b in beats:
     b["dur"] = float(b.get("dur", 3.5))
     t0 += b["dur"]
 END_START = t0
+VO = folder / spec["voiceover"] if spec.get("voiceover") else None
+VO_START = float(spec.get("vo_start", 0.25))
+if VO:
+    import wave as _w
+    try:
+        with _w.open(str(VO)) as wf:
+            vo_len = wf.getnframes() / wf.getframerate()
+    except Exception:
+        vo_len = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(VO)],
+                                      capture_output=True, text=True, check=True).stdout)
+    if VO_START + vo_len > END_START + 0.4:
+        print(f"WARNING: voiceover ends at {VO_START + vo_len:.1f}s but the beats end at {END_START:.1f}s; lengthen the beats' dur", file=sys.stderr)
 TOTAL = t0 + END_DUR
 
 names = sorted({b[k] for b in beats for k in ("img", "left", "right") if b.get(k)})
@@ -287,6 +303,8 @@ def make_audio(path):
             bleep(b["start"] + 0.4, 700, 0.1)
     thump(END_START)
     bleep(END_START + 1.3, 950, 0.16)
+    if VO:
+        out *= 0.6  # softer pops under a voice
     out = np.clip(out, -1, 1) * env(n, 0.05, 0.8)
     with wave.open(str(path), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
@@ -308,11 +326,17 @@ with tempfile.TemporaryDirectory() as td:
     else:
         sys.path.insert(0, str(ROOT / "assets/music")); import pm_news_bed
         bed = tmp / "bed.wav"; pm_news_bed.make(TOTAL, bed)
-    vol = spec.get("music_volume", 0.4)  # ~-25 dB under the pops, matching the Deadpool & Wolverine swap Short
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", *vin, "-i", str(fx), "-i", str(bed), "-filter_complex",
-           f"[2:a]volume={vol},atrim=0:{TOTAL}[m];[1:a]aformat=channel_layouts=stereo,aresample=48000[f];"
-           f"[f][m]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[a]",
-           "-map", "0:v", "-map", "[a]"]
+    vol = spec.get("music_volume", 0.2 if VO else 0.4)  # ~-25 dB under the pops, matching the Deadpool & Wolverine swap Short
+    fc = (f"[2:a]volume={vol},atrim=0:{TOTAL}[m];[1:a]aformat=channel_layouts=stereo,aresample=48000[f];")
+    ain = ["-i", str(fx), "-i", str(bed)]
+    if VO:
+        ain += ["-i", str(VO)]
+        d = int(VO_START * 1000)
+        fc += (f"[3:a]aformat=channel_layouts=stereo,aresample=48000,volume={spec.get('vo_volume', 1.0)},adelay={d}|{d}[v];"
+               f"[f][m][v]amix=inputs=3:duration=longest:normalize=0,alimiter=limit=0.95[a]")
+    else:
+        fc += "[f][m]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[a]"
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", *vin, *ain, "-filter_complex", fc, "-map", "0:v", "-map", "[a]"]
     cmd += (["-c:v", "copy"] if audio_only else ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS)])
     cmd += ["-c:a", "aac", "-b:a", "192k", "-t", f"{TOTAL:.2f}", "-movflags", "+faststart", str(tmp / "out.mp4")]
     subprocess.run(cmd, check=True)
