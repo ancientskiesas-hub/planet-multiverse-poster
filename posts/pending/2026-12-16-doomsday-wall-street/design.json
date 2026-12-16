@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Avengers: Doomsday", "headline": "Wall Street analyst calls Doomsday a <t>misfire</t>", "img": "doom-point.png", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Avengers: Doomsday", "headline": "Wall Street weighs in: a <t>misfire</t>?", "sub": "A TD Cowen analyst warns the reviews could hurt Marvel", "img": "premiere.jpg", "pos": "30% 40%"},
+  {"pill": "What happened", "headline": "\"Should have yielded a <t>better result</t>\"", "sub": "TD Cowen media analyst Doug Creutz wrote in a research note Tuesday: \"This much money and talent should have yielded a better result.\" He warned the poor reviews could \"further diminish the Marvel brand\" and kept his \"hold\" rating on Disney stock. Doomsday sits around 50% on Rotten Tomatoes.", "img": "doom-point.png", "fit": "contain"},
+  {"pill": "The other side", "headline": "Fans may <t>override</t> the critics", "sub": "Morgan Stanley's Sean Diffley wrote: \"Pent-up fan demand likely overrides softer critic reviews\" given strong presales. Even Creutz expects the U.S. opening to \"comfortably exceed\" $300 million, per Variety.", "img": "team.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Will the reviews <t>hurt</t> the box office?", "sub": "Avengers: Doomsday opens in the U.S. on Dec 18.", "img": "throne.jpg", "pos": "50% 35%"}
+ ]
+}
