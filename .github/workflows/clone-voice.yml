@@ -1,8 +1,10 @@
-# OPTIONAL, off by default: narrates a script in Matthew's cloned voice (Chatterbox, MIT license, CPU).
-# The normal daily Shorts never use this. Start it by hand:
+# Narrates a Short's script in Matthew's cloned voice (Chatterbox, MIT license, CPU).
+# Since Dec 16, 2026 every daily Short is narrated this way (Matthew's call; see PIPELINE.md).
+# Start it with:
 #   gh api -X POST repos/ancientskiesas-hub/planet-multiverse-poster/actions/workflows/clone-voice.yml/dispatches \
-#     -f ref=main -f inputs[folder]=shorts/tests/<slug> -f inputs[engine]=standard
-# The folder needs script.txt (and optionally compare.json). See tools/clone_voice.py.
+#     -f ref=main -f inputs[folder]=shorts/pending/<slug> -f inputs[render]=yes
+# The folder needs script.txt (and optionally compare.json). With render=yes it also needs short.json
+# whose beats carry "line": N; tools/fit_beats.py times the beats to the voice, then Render Short starts.
 # Only ever clone Matthew's own voice.
 name: Clone voice
 
@@ -16,6 +18,10 @@ on:
         description: "standard (best quality), turbo (faster) or both"
         required: false
         default: "standard"
+      render:
+        description: "yes = time the beats to the voice and start Render Short afterwards"
+        required: false
+        default: "no"
 
 concurrency:
   group: clone-voice
@@ -23,6 +29,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   clone:
@@ -56,6 +63,14 @@ jobs:
           case "$FOLDER" in *..*) echo "bad folder"; exit 1;; esac
           case "$ENGINE" in standard|turbo|both) ;; *) echo "bad engine"; exit 1;; esac
           python tools/clone_voice.py "$FOLDER" --engine "$ENGINE"
+      - name: Time beats to the voice
+        if: inputs.render == 'yes'
+        env:
+          FOLDER: ${{ inputs.folder }}
+          ENGINE: ${{ inputs.engine }}
+        run: |
+          E=standard; [ "$ENGINE" = turbo ] && E=turbo
+          python tools/fit_beats.py "$FOLDER" --lines "lines-$E.json"
       - name: Commit
         env:
           FOLDER: ${{ inputs.folder }}
@@ -64,6 +79,14 @@ jobs:
           git config user.email "pm-poster@users.noreply.github.com"
           git add "$FOLDER"/vo-*.wav "$FOLDER"/lines-*.json "$FOLDER"/clone-report.txt
           git add "$FOLDER"/compare-*.wav 2>/dev/null || true
+          if [ -f "$FOLDER/short.json" ]; then git add "$FOLDER/short.json"; fi
           git diff --cached --quiet && exit 0
           git commit -m "Clone voice $(basename "$FOLDER")"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: Start Render Short
+        if: inputs.render == 'yes'
+        env:
+          FOLDER: ${{ inputs.folder }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/render-short.yml/dispatches" -f ref=main -f "inputs[folder]=$FOLDER"

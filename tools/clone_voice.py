@@ -30,7 +30,7 @@ PAUSE = 0.3
 ap = argparse.ArgumentParser()
 ap.add_argument("folder")
 ap.add_argument("--engine", default="standard", choices=["standard", "turbo", "both"])
-ap.add_argument("--ref", default="shorts/approved/2026-12-17-doomsday-reviews-voiced/vo.wav",
+ap.add_argument("--ref", default="assets/voice/matthew-ref.wav",
                 help="Matthew's own recording to clone from")
 ap.add_argument("--ref-start", type=float, default=13.35)
 ap.add_argument("--ref-end", type=float, default=31.4)

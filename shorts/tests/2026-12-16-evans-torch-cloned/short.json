@@ -1,98 +1,104 @@
 {
- "pill": "FUN FACT",
- "follow_text": "Follow for more Marvel news",
- "voiceover": "vo-standard.wav",
- "vo_start": 0.25,
- "test": "cloned-voice-2026-12-16",
- "note": "TEST ONLY in shorts/tests/: no scheduled run or upload action reads this folder. Narration is Matthew's cloned voice (tools/clone_voice.py). Needs YouTube's altered/synthetic content label if posted.",
- "beats": [
-  {
-   "type": "opener",
-   "left": "torch-still.jpg",
-   "right": "mcmahon-doom-2.jpg",
-   "left_pos": "40% 35%",
-   "right_pos": "35% 45%",
-   "badge": "VS",
-   "pill": "FUN FACT",
-   "headline": "Chris Evans fought <t>Doctor Doom</t> before he was Cap",
-   "dur": 4.69
-  },
-  {
-   "type": "text",
-   "img": "looper-intro.jpg",
-   "fit": "cover",
-   "pos": "58% 30%",
-   "pill": "FANTASTIC FOUR (2005)",
-   "headline": "He was <t>Johnny Storm</t>, the Human Torch",
-   "dur": 6.1
-  },
-  {
-   "type": "text",
-   "img": "mcmahon-doom-1.jpg",
-   "fit": "cover",
-   "pos": "40% 30%",
-   "pill": "THE VILLAIN",
-   "headline": "<t>Victor Von Doom</t>",
-   "dur": 2.62
-  },
-  {
-   "type": "text",
-   "img": "torch-still.jpg",
-   "fit": "cover",
-   "pos": "45% 40%",
-   "pill": "FLAME ON",
-   "headline": "Back for <t>Silver Surfer</t> and <t>Deadpool & Wolverine</t>",
-   "dur": 6.13
-  },
-  {
-   "type": "text",
-   "img": "steve.jpg",
-   "fit": "cover",
-   "pos": "55% 35%",
-   "pill": "AVENGERS: DOOMSDAY",
-   "headline": "Now he's <t>Steve Rogers</t>",
-   "dur": 4.31
-  },
-  {
-   "type": "text",
-   "img": "doom-powers.jpg",
-   "fit": "cover",
-   "pos": "50% 30%",
-   "pill": "AVENGERS: DOOMSDAY",
-   "headline": "And Doom is <t>Robert Downey Jr.</t>",
-   "dur": 2.13
-  },
-  {
-   "type": "poll",
-   "img": "doom-teaser.jpg",
-   "fit": "cover",
-   "pos": "50% 40%",
-   "pill": "YOUR TURN",
-   "question": "Who takes on <t>Doom?</t>",
-   "options": [
-    "🔥 Johnny Storm",
-    "🛡️ Steve Rogers"
-   ],
-   "colors": [
-    "#ff8a3c",
-    "#2ee0c4"
-   ],
-   "dur": 7.8
-  }
- ],
- "yt_title": "Chris Evans Fought Doctor Doom Before He Was Captain America",
- "yt_description": "Chris Evans fought Doctor Doom years before he ever picked up Captain America's shield. In Fox's Fantastic Four (2005), he played Johnny Storm, the Human Torch, and the team's villain was Victor Von Doom, played by Julian McMahon. Evans played Johnny again in Fantastic Four: Rise of the Silver Surfer (2007), then surprised everyone by bringing him back for a cameo in Deadpool & Wolverine (2024).\n\nNow he's back as Steve Rogers in Avengers: Doomsday, and this time Doctor Doom is Robert Downey Jr. In theaters December 18.\n\nSo who would you rather see take on Doom: Johnny or Steve? Tell me in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSources: Looper, Slashfilm, Rolling Stone, ABC7, Empire\n\n#shorts #ChrisEvans #DoctorDoom #AvengersDoomsday #FantasticFour #HumanTorch #CaptainAmerica #Marvel #MCU",
- "yt_tags": [
-  "Chris Evans",
-  "Human Torch",
-  "Johnny Storm",
-  "Doctor Doom",
-  "Fantastic Four 2005",
-  "Avengers Doomsday",
-  "Steve Rogers",
-  "Captain America",
-  "Marvel",
-  "MCU"
- ],
- "reel_caption": "Chris Evans fought Doctor Doom years before he ever picked up Captain America's shield. In Fox's Fantastic Four (2005), he played Johnny Storm, the Human Torch, and the team's villain was Victor Von Doom, played by Julian McMahon. Evans played Johnny again in Fantastic Four: Rise of the Silver Surfer (2007), then surprised everyone by bringing him back for a cameo in Deadpool & Wolverine (2024).\n\nNow he's back as Steve Rogers in Avengers: Doomsday, and this time Doctor Doom is Robert Downey Jr. In theaters December 18.\n\nSo who would you rather see take on Doom: Johnny or Steve? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSources: Looper, Slashfilm, Rolling Stone, ABC7, Empire\n\n#ChrisEvans #DoctorDoom #AvengersDoomsday #FantasticFour #HumanTorch #CaptainAmerica #Marvel #MCU #FunFact"
+  "pill": "FUN FACT",
+  "follow_text": "Follow for more Marvel news",
+  "voiceover": "vo-standard.wav",
+  "vo_start": 0.25,
+  "test": "cloned-voice-2026-12-16",
+  "note": "TEST ONLY in shorts/tests/: no scheduled run or upload action reads this folder. Narration is Matthew's cloned voice (tools/clone_voice.py). Needs YouTube's altered/synthetic content label if posted.",
+  "beats": [
+    {
+      "type": "opener",
+      "left": "torch-still.jpg",
+      "right": "mcmahon-doom-2.jpg",
+      "left_pos": "40% 35%",
+      "right_pos": "35% 45%",
+      "badge": "VS",
+      "pill": "FUN FACT",
+      "headline": "Chris Evans fought <t>Doctor Doom</t> before he was Cap",
+      "dur": 4.69,
+      "line": 1
+    },
+    {
+      "type": "text",
+      "img": "looper-intro.jpg",
+      "fit": "cover",
+      "pos": "58% 30%",
+      "pill": "FANTASTIC FOUR (2005)",
+      "headline": "He was <t>Johnny Storm</t>, the Human Torch",
+      "dur": 6.1,
+      "line": 2
+    },
+    {
+      "type": "text",
+      "img": "mcmahon-doom-1.jpg",
+      "fit": "cover",
+      "pos": "40% 30%",
+      "pill": "THE VILLAIN",
+      "headline": "<t>Victor Von Doom</t>",
+      "dur": 2.62,
+      "line": 3
+    },
+    {
+      "type": "text",
+      "img": "torch-still.jpg",
+      "fit": "cover",
+      "pos": "45% 40%",
+      "pill": "FLAME ON",
+      "headline": "Back for <t>Silver Surfer</t> and <t>Deadpool & Wolverine</t>",
+      "dur": 6.13,
+      "line": 4
+    },
+    {
+      "type": "text",
+      "img": "steve.jpg",
+      "fit": "cover",
+      "pos": "55% 35%",
+      "pill": "AVENGERS: DOOMSDAY",
+      "headline": "Now he's <t>Steve Rogers</t>",
+      "dur": 4.31,
+      "line": 5
+    },
+    {
+      "type": "text",
+      "img": "doom-powers.jpg",
+      "fit": "cover",
+      "pos": "50% 30%",
+      "pill": "AVENGERS: DOOMSDAY",
+      "headline": "And Doom is <t>Robert Downey Jr.</t>",
+      "dur": 2.13
+    },
+    {
+      "type": "poll",
+      "img": "doom-teaser.jpg",
+      "fit": "cover",
+      "pos": "50% 40%",
+      "pill": "YOUR TURN",
+      "question": "Who takes on <t>Doom?</t>",
+      "options": [
+        "🔥 Johnny Storm",
+        "🛡️ Steve Rogers"
+      ],
+      "colors": [
+        "#ff8a3c",
+        "#2ee0c4"
+      ],
+      "dur": 7.8,
+      "line": 6
+    }
+  ],
+  "yt_title": "Chris Evans Fought Doctor Doom Before He Was Captain America",
+  "yt_description": "Chris Evans fought Doctor Doom years before he ever picked up Captain America's shield. In Fox's Fantastic Four (2005), he played Johnny Storm, the Human Torch, and the team's villain was Victor Von Doom, played by Julian McMahon. Evans played Johnny again in Fantastic Four: Rise of the Silver Surfer (2007), then surprised everyone by bringing him back for a cameo in Deadpool & Wolverine (2024).\n\nNow he's back as Steve Rogers in Avengers: Doomsday, and this time Doctor Doom is Robert Downey Jr. In theaters December 18.\n\nSo who would you rather see take on Doom: Johnny or Steve? Tell me in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSources: Looper, Slashfilm, Rolling Stone, ABC7, Empire\n\n#shorts #ChrisEvans #DoctorDoom #AvengersDoomsday #FantasticFour #HumanTorch #CaptainAmerica #Marvel #MCU",
+  "yt_tags": [
+    "Chris Evans",
+    "Human Torch",
+    "Johnny Storm",
+    "Doctor Doom",
+    "Fantastic Four 2005",
+    "Avengers Doomsday",
+    "Steve Rogers",
+    "Captain America",
+    "Marvel",
+    "MCU"
+  ],
+  "reel_caption": "Chris Evans fought Doctor Doom years before he ever picked up Captain America's shield. In Fox's Fantastic Four (2005), he played Johnny Storm, the Human Torch, and the team's villain was Victor Von Doom, played by Julian McMahon. Evans played Johnny again in Fantastic Four: Rise of the Silver Surfer (2007), then surprised everyone by bringing him back for a cameo in Deadpool & Wolverine (2024).\n\nNow he's back as Steve Rogers in Avengers: Doomsday, and this time Doctor Doom is Robert Downey Jr. In theaters December 18.\n\nSo who would you rather see take on Doom: Johnny or Steve? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSources: Looper, Slashfilm, Rolling Stone, ABC7, Empire\n\n#ChrisEvans #DoctorDoom #AvengersDoomsday #FantasticFour #HumanTorch #CaptainAmerica #Marvel #MCU #FunFact"
 }
