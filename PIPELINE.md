@@ -1,5 +1,7 @@
 # Planet Multiverse hourly news run — how it works
 
+> **Rules changed Dec 16, 2026 (Matthew):** news posts and Shorts auto-post **30 minutes** after he's asked (not an hour), posts that go out together are **10 minutes** apart, and every Short from Dec 18 on is **narrated in his cloned voice** (see "Every Short is narrated in Matthew's cloned voice"). Shorts stay at **two a day** (12:00 PM and 3:30 PM Central). Where a scheduled run's own instructions still say about an hour, ~55 minutes, +5 minutes or a Short without a voiceover, follow these rules instead.
+
 Each hourly run (7:30 AM–9:30 PM Central) does this:
 
 1. **Scan** for fresh Marvel news from roughly the last few hours: MCU, Marvel Comics, Marvel games (Marvel Rivals, Marvel's Iron Man, Wolverine, etc.), leaks/rumors, and general Marvel news.
