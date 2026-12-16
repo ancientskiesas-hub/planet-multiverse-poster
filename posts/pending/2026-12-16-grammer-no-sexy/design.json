@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Avengers: Doomsday",
+  "headline": "Kelsey Grammer: <t>\"Now I got no sexy\"</t>",
+  "img": "grammer-shh.jpg",
+  "pos": "50% 35%"
+ },
+ "slides": [
+  {
+   "pill": "Avengers: Doomsday",
+   "headline": "Beast lost his <t>blue fur makeup</t>",
+   "sub": "Kelsey Grammer played him in a mo-cap suit this time",
+   "img": "grammer-shh.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "What he said",
+   "headline": "\"There was <t>nothing sexy</t> about it\"",
+   "sub": "Grammer told DiscussingFilm the motion-capture unitard is \"grim\" and he had dots all over his face. \"Previously, I remember Halle Berry once said to me he's kind of sexy. But now I got no sexy.\" He told Den of Geek he preferred the makeup, but is \"amazed at how it looks.\"",
+   "img": "beast-labcoat.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Makeup or mo-cap: <t>which Beast is better?</t>",
+   "sub": "Avengers: Doomsday opens Friday, Dec 18.",
+   "img": "beast-marvels.png",
+   "fit": "contain"
+  }
+ ]
+}
