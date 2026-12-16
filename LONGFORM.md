@@ -32,3 +32,17 @@ Nothing here posts or schedules anything. Every episode goes to Matthew to revie
   elements (`tail` seconds after the voice ends).
 - Always: PM logo badge top-right, captions centered at the bottom (one line, never cut off), progress rail.
 - Images: `pos` = focal point, `fit: contain` for small or tall pictures (never blown up more than 1.35x).
+
+## Every Friday (Matthew said yes on Dec 16, 2026)
+A scheduled Claude run builds the week's episode and sends it to Matthew to review. It never schedules or posts.
+1. Gather the week's Marvel news (Saturday to Friday): posts/covered.json and posts/approved/ are the starting
+   list; add anything bigger from the week. Skip death stories. Check every fact in two or more sources.
+2. Make `longform/<friday date>-this-week-at-marvel/`: script.txt (rules above, about 600 to 900 words),
+   episode.json (copy the sample's shape), images/ (reuse the story folders' pictures; max 2400 px wide).
+3. Check the stills: `python3 make_longform.py <folder> --stills`, look at previews/contact-sheet.jpg.
+4. Push, then start the action with voice=yes. It takes about 30 to 40 minutes.
+5. Get the video: download the "episode" artifact. If the artifact can't be downloaded, `git pull` and render it
+   from the committed vo.wav with `python3 make_longform.py <folder>` (about 3x the video's length).
+6. Check clone-report.txt (flagged lines) and a few frames, then send Matthew the video with the YouTube title,
+   description (~500 characters, sources named), hashtags, Facebook/Instagram text and hashtags, and a ChatGPT
+   thumbnail prompt in his thumbnail style. Wait for his yes before any scheduling (future slots, no Sundays).
