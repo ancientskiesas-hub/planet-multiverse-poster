@@ -1,0 +1,51 @@
+# Uploads one This Week at Marvel episode to YouTube only, scheduled with YouTube's own publish time.
+# Run it only after Matthew says yes to posting that episode.
+name: Upload This Week at Marvel
+
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "Episode folder, e.g. longform/2026-12-16-this-week-at-marvel-sample"
+        required: true
+
+concurrency:
+  group: longform-upload
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check folder
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          case "$FOLDER" in longform/*) ;; *) echo "folder must be under longform/"; exit 1;; esac
+          case "$FOLDER" in *..*) echo "bad folder"; exit 1;; esac
+          test -f "$FOLDER/episode.mp4" && test -f "$FOLDER/youtube.json"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Upload
+        env:
+          FOLDER: ${{ inputs.folder }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python tools/upload_longform.py "$FOLDER"
+      - name: Save result
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          git config user.name pm-poster
+          git config user.email pm-poster@users.noreply.github.com
+          git add "$FOLDER/uploaded.json"
+          git commit -m "Long-form uploaded: $FOLDER"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
