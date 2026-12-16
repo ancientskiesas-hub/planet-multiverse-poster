@@ -1,0 +1,38 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Doom fights <t>Hell</t> every year",
+  "img": "mignola-cover.jpg",
+  "pos": "40% 50%"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Every year, Doom <t>goes to war with Hell</t>",
+   "sub": "All to save his mother's soul.",
+   "img": "intro.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The backstory",
+   "headline": "His mother's soul <t>belongs to Mephisto</t>",
+   "sub": "Cynthia Von Doom, a witch, made a deal with Mephisto and was killed when Victor was a child. Her soul was damned to Mephisto's realm. Ever since a 1971 Astonishing Tales story, Doom battles the forces of Hell every Midsummer's Eve to free her.",
+   "img": "midsummer.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Triumph and Torment (1989)",
+   "headline": "Doctor Strange <t>finally helps</t>",
+   "sub": "In Roger Stern and Mike Mignola's 1989 graphic novel, Strange wins a contest to become Sorcerer Supreme, with Doom second, and owes Doom a favor. Doom asks for help with his mother. In Mephisto's realm, Cynthia rejects her son, and that sacrifice sends her soul to Heaven.",
+   "img": "mignola-cover.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Should the MCU <t>go there</t>?",
+   "sub": "Avengers: Doomsday hits U.S. theaters December 18. Would you want RDJ's Doom to get this story?",
+   "img": "cynthia.jpg",
+   "fit": "contain"
+  }
+ ]
+}
