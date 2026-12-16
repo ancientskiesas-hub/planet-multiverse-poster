@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Avengers: Doomsday", "headline": "Betting site pulls <t>Doomsday</t> bets over plot leaks", "img": "variety.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Avengers: Doomsday", "headline": "Betting site pulls <t>Doomsday</t> bets over leaks", "sub": "Someone may know too much", "img": "variety.jpg", "pos": "45% 30%"},
+  {"pill": "What happened", "headline": "“Sadly, <t>leaks happen</t>”", "sub": "Sportsbook BetOnline suspended four Doomsday prop bets on plot points after “heavy and one-sided action” it said pointed to “the possibility that someone knows something.” Per Variety, only the opening-weekend box office line (over/under $875.5M) stays up.", "img": "indy.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Spoilers are <t>out there</t>. How are you dodging them?", "sub": "Avengers: Doomsday opens Dec 18 (UK Dec 16). Muting keywords until you see it?", "img": "doomsday-poster.jpg", "pos": "50% 20%"}
+ ]
+}
