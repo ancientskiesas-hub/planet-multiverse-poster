@@ -1,0 +1,53 @@
+# Renders a Short (short.mp4 + preview stills) on GitHub's machines, for sessions
+# that can't run a browser. Start it with:
+#   gh api -X POST repos/ancientskiesas-hub/planet-multiverse-poster/actions/workflows/render-short.yml/dispatches -f ref=main -f inputs[folder]=shorts/pending/<slug>
+name: Render Short
+
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "Short folder, e.g. shorts/pending/2026-12-17-doomsday-reviews-voiced"
+        required: true
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-inter
+          pip install playwright numpy pillow
+          python -m playwright install --with-deps chromium
+      - name: Render
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          case "$FOLDER" in shorts/pending/*|shorts/approved/*) ;; *) echo "bad folder"; exit 1;; esac
+          case "$FOLDER" in *..*) echo "bad folder"; exit 1;; esac
+          python make_short.py "$FOLDER"
+      - name: Commit
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          git config user.name "pm-poster"
+          git config user.email "pm-poster@users.noreply.github.com"
+          git add "$FOLDER/short.mp4" "$FOLDER"/preview-*.png
+          git diff --cached --quiet && exit 0
+          git commit -m "Render $(basename "$FOLDER")"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done
