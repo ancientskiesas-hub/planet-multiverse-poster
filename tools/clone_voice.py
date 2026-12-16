@@ -80,9 +80,31 @@ def loudnorm(src, dst, sr=48000):
        "-ar", str(sr), "-ac", "1", str(dst))
 
 
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+ABBR = {"dr": "doctor", "jr": "junior", "sr": "senior", "mr": "mister", "vs": "versus"}
+
+
+def say(n):
+    """Spell a whole number the way he'd read it (2005 -> two thousand five), so Whisper's digits match the script."""
+    if n < 20:
+        return ONES[n]
+    if n < 100:
+        return TENS[n // 10] + ("" if n % 10 == 0 else " " + ONES[n % 10])
+    if n < 1000:
+        return ONES[n // 100] + " hundred" + ("" if n % 100 == 0 else " " + say(n % 100))
+    return say(n // 1000) + " thousand" + ("" if n % 1000 == 0 else " " + say(n % 1000))
+
+
 def words(s):
-    s = s.lower().replace("%", " percent").replace("-", " ")
-    return re.findall(r"[a-z0-9']+", s)
+    s = s.lower().replace("%", " percent").replace("-", " ").replace(",", "")
+    out = []
+    for w in re.findall(r"[a-z0-9']+", s):
+        if w.isdigit() and len(w) <= 6:
+            out += say(int(w)).split()
+        else:
+            out.append(ABBR.get(w, w))
+    return out
 
 
 def wer(ref, hyp):
