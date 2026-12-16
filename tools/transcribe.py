@@ -43,7 +43,9 @@ for f in files:
         if r.AcceptWaveform(d): vw += json.loads(r.Result()).get("result", [])
     vw += json.loads(r.FinalResult()).get("result", [])
     vw = [{"word": w["word"], "start": round(w["start"], 2), "end": round(w["end"], 2)} for w in vw]
-    segs, _ = wm.transcribe(wav, word_timestamps=True, condition_on_previous_text=False, vad_filter=False, language="en")
+    import numpy as np
+    w2 = wave.open(wav); pcm = np.frombuffer(w2.readframes(w2.getnframes()), np.int16).astype(np.float32) / 32768
+    segs, _ = wm.transcribe(pcm, word_timestamps=True, condition_on_previous_text=False, vad_filter=False, language="en")
     ww = [{"word": w.word.strip(), "start": round(w.start, 2), "end": round(w.end, 2)} for s in segs for w in s.words]
     for tag, words in (("vosk", vw), ("whisper", ww)):
         json.dump(words, open(os.path.join(folder, f"{name}.{tag}.json"), "w"), indent=0)

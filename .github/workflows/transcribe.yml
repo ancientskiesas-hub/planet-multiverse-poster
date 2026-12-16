@@ -27,7 +27,7 @@ jobs:
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q ffmpeg unzip
-          pip install vosk faster-whisper
+          pip install vosk faster-whisper numpy
           curl -sSL -o m.zip https://alphacephei.com/vosk/models/vosk-model-en-us-0.22-lgraph.zip
           unzip -q m.zip && mv vosk-model-en-us-0.22-lgraph vosk-model
       - name: Transcribe
