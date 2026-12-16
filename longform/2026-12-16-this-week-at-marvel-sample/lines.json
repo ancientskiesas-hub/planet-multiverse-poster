@@ -1,0 +1,242 @@
+[
+ {
+  "line": 1,
+  "text": "Avengers: Doomsday doesn't open in America until Friday, and it's already the first Avengers movie ever with a Rotten score.",
+  "start": 0.0,
+  "end": 7.32,
+  "heard": "Avengers, Doomsday doesn't open in America until Friday and it's already the first Avengers movie ever with a rotten score.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 2,
+  "text": "That's just one of the big Marvel stories this week. Welcome to This Week at Marvel, on Planet Multiverse.",
+  "start": 7.62,
+  "end": 14.04,
+  "heard": "That's just one of the big Marvel stories this week. Welcome to This Week at Marvel on Planet Multiverse.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 3,
+  "text": "Here's what we're covering. The Doomsday premiere, the reviews, a huge opening in China, a post-credits catch, the Oscars, Secret Wars, and more.",
+  "start": 14.34,
+  "end": 23.17,
+  "heard": "Here's what we're covering. The doomsday premiere, the reviews, a huge opening in China, a post-credits catch, the Oscars, Secret Wars, and more.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 4,
+  "text": "Let's start in Los Angeles. On Monday night, Avengers: Doomsday held its world premiere at the Intuit Dome in Inglewood.",
+  "start": 23.47,
+  "end": 30.57,
+  "heard": "Let's start in Los Angeles. A Monday night, Avengers, Doomsday held its world premiere at the Intuit Dome in Inglewood.",
+  "word_miss": 0.05
+ },
+ {
+  "line": 5,
+  "text": "Robert Downey Junior, Chris Evans, Chris Hemsworth, Pedro Pascal and Florence Pugh all walked the carpet, and then the guests watched the movie inside the arena.",
+  "start": 30.87,
+  "end": 39.7,
+  "heard": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal and Florence Pugh all walked the carpet and then the guests watched the movie inside the arena.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 6,
+  "text": "Then the reviews came in, and they were rough. On Rotten Tomatoes, Doomsday is sitting at fifty percent from just over a hundred reviews.",
+  "start": 40.0,
+  "end": 47.81,
+  "heard": "Then the reviews came in and they were rough. On Rotten Tomatoes, Doomsday is sitting at 50% from just over 100 reviews.",
+  "word_miss": 0.04
+ },
+ {
+  "line": 7,
+  "text": "For comparison, Endgame has ninety four percent, the first Avengers has ninety one, Infinity War has eighty five, and Age of Ultron has seventy five.",
+  "start": 48.11,
+  "end": 56.5,
+  "heard": "For comparison, Endgame has 94%, The First Avengers has 91, Infinity War has 85, and Age of Ultron has 75.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 8,
+  "text": "The Hollywood Reporter called it one messy skirmish after another, and Slant called it a parody of the MCU's very worst traits.",
+  "start": 56.8,
+  "end": 64.21,
+  "heard": "The Hollywood Reporter called it one messy skirmish after another, and Slant called it a parody of the MCU's very worst traits.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 9,
+  "text": "But not everyone hated it. USA Today had good things to say about the throwback moments and that cliffhanger ending.",
+  "start": 64.51,
+  "end": 71.18,
+  "heard": "But not everyone hated it. USA Today had good things to say about the throwback moments and that cliffhanger ending.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 10,
+  "text": "Over in China, fans didn't seem to care about the reviews. Doomsday opened there on Wednesday morning, two days before America.",
+  "start": 71.48,
+  "end": 78.99,
+  "heard": "Over in China, fans didn't seem to care about the reviews. Doomsday opened there on Wednesday morning, two days before America.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 11,
+  "text": "By early afternoon, it had already made more than two hundred million yuan, according to the ticketing platform Maoyan.",
+  "start": 79.29,
+  "end": 86.21,
+  "heard": "by early afternoon, it had already made more than 200 million yuan, according to the ticketing platform Maoyan.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 12,
+  "text": "That was almost ninety nine percent of the entire box office in China that day.",
+  "start": 86.51,
+  "end": 90.69,
+  "heard": "That was almost 99% of the entire box office in China that day.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 13,
+  "text": "Now, if you're planning to see it, there's a catch. Disney confirmed to IGN that the post-credits scene only plays in Infinity Vision showings.",
+  "start": 91.0,
+  "end": 99.23,
+  "heard": "Now if you're planning to see it, there's a catch. Disney confirmed to IGN that the post-credits scene only plays in Infinity Vision showings.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 14,
+  "text": "Infinity Vision is Disney's label for premium large format screens, the biggest ones outside of IMAX, since Dune: Part Three has the IMAX screens.",
+  "start": 99.53,
+  "end": 109.19,
+  "heard": "Infinity Vision is Disney's label for premium large format screens. The biggest ones outside of IMAX, since Dune, Part 3 has the IMAX screens.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 15,
+  "text": "So far, there's no word on whether regular showings will ever get that scene.",
+  "start": 109.49,
+  "end": 113.9,
+  "heard": "So far, there's no word on whether regular showings will ever get that scene.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 16,
+  "text": "Doomsday also had a rough week with the Oscars. It missed the visual effects shortlist, and it didn't land on any other shortlist either.",
+  "start": 114.2,
+  "end": 121.56,
+  "heard": "Doomsday also had a rough week with the Oscars. It missed the visual effects shortlist, and it didn't land on any other shortlist either.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 17,
+  "text": "Meanwhile, Spider-Man: Brand New Day made the cut for both visual effects and sound. Nominations come out on January twenty first.",
+  "start": 121.86,
+  "end": 129.44,
+  "heard": "Meanwhile, Spider-Man, Brand New Day, made the cut for both visual effects and sound. Nominations come out on January 21st.",
+  "word_miss": 0.09
+ },
+ {
+  "line": 18,
+  "text": "Next up, Secret Wars. Anthony Russo told Vanity Fair that all options are on the table for its December twenty twenty seven release date.",
+  "start": 129.74,
+  "end": 137.93,
+  "heard": "Next up, Secret Wars. Anthony Russo told Vanity Fair that all options are on the table for its December 2027 release date.",
+  "word_miss": 0.08
+ },
+ {
+  "line": 19,
+  "text": "Kevin Feige says he's confident the date will hold, and filming is reported to start on January sixth.",
+  "start": 138.23,
+  "end": 144.13,
+  "heard": "Kevin Feige says he's confident the date will hold, and filming is reported to start on January 6th.",
+  "word_miss": 0.06
+ },
+ {
+  "line": 20,
+  "text": "Feige also shut down hopes for Miles Morales in Secret Wars. He said Miles is Spider-Verse, and Miles isn't part of their story right now.",
+  "start": 144.43,
+  "end": 154.16,
+  "heard": "Feige also shut down hopes for Miles Morales in Secret Wars. He said, Miles is Spider-Verse, and Miles isn't part of their story right now.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 21,
+  "text": "So if you want more Miles, Beyond the Spider-Verse hits theaters on June eighteenth.",
+  "start": 154.45,
+  "end": 159.69,
+  "heard": "So if you want more, Miles, Beyond the Spider-Verse hits theaters on June 18th.",
+  "word_miss": 0.07
+ },
+ {
+  "line": 22,
+  "text": "Over on Disney Plus, Empire gave us our first look at Daredevil: Born Again season three, with Matt Murdock behind bars.",
+  "start": 159.99,
+  "end": 168.33,
+  "heard": "Over on Disney+, Empire gave us our first look at Daredevil Born Again season 3 with Matt Murdock behind bars.",
+  "word_miss": 0.05
+ },
+ {
+  "line": 23,
+  "text": "It's the final season, and it's expected next March. Charlie Cox says prison gives them a couple of interesting dynamics to play with.",
+  "start": 168.63,
+  "end": 176.41,
+  "heard": "It's the final season, and it's expected next March. Charlie Cox says prison gives them a couple of interesting dynamics to play with.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 24,
+  "text": "And Your Friendly Neighborhood Spider-Man dropped its season two trailer, with the symbiote, Doctor Octopus and Daredevil.",
+  "start": 176.71,
+  "end": 183.0,
+  "heard": "and your friendly neighborhood Spider-Man dropped its season two trailer with the symbiote Dr. Octopus and Daredevil.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 25,
+  "text": "All ten episodes hit Disney Plus on January thirteenth.",
+  "start": 183.31,
+  "end": 186.47,
+  "heard": "All 10 episodes hit Disney Plus on January 13th.",
+  "word_miss": 0.11
+ },
+ {
+  "line": 26,
+  "text": "A couple of quick hits before we go. Starting Thursday, Fortnite Reload gets a Doomsday island where you pick the Avengers or Doom's side.",
+  "start": 186.77,
+  "end": 194.26,
+  "heard": "A couple quick hits before we go. Starting Thursday, Fortnite Reload gets a doomsday island where you pick the Avengers or Doom's side.",
+  "word_miss": 0.04
+ },
+ {
+  "line": 27,
+  "text": "Doctor Doom and Cyclops outfits hit the Item Shop Thursday at seven Eastern.",
+  "start": 194.56,
+  "end": 199.15,
+  "heard": "Dr. Doom and Cyclops outfits hit the item shop Thursday at 7 Eastern.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 28,
+  "text": "And when Kevin Feige was asked if Marvel would want James Gunn back, he said, yeah, of course. They just haven't talked about it yet.",
+  "start": 199.45,
+  "end": 206.15,
+  "heard": "And when Kevin Feige was asked if Marvel would want James Gunn back, he said, yeah, of course, they just haven't talked about it yet.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 29,
+  "text": "So here's my question for you. After this week, are you still seeing Doomsday on opening weekend?",
+  "start": 206.45,
+  "end": 212.0,
+  "heard": "So here's my question for you. After this week, are you still seeing doomsday on opening weekend?",
+  "word_miss": 0.0
+ },
+ {
+  "line": 30,
+  "text": "Tell me in the comments, and subscribe to Planet Multiverse so you don't miss next week's This Week at Marvel.",
+  "start": 212.3,
+  "end": 219.04,
+  "heard": "Tell me in the comments, and subscribe to Planet Multiverse so you don't miss next week's This Week at Marvel.",
+  "word_miss": 0.0
+ }
+]

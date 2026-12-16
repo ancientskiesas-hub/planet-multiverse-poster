@@ -1,0 +1,90 @@
+Narration: 219.0 s, 30 lines in 8 parts
+Lines where Whisper heard something different (check by ear):
+  line 25 miss 11%: heard "All 10 episodes hit Disney Plus on January 13th."
+
+--- p1 (from line 1) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 22 s; narration: 151 s for 30.6 s of audio
+voice match vs his reference: clone 0.951; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-7.32 miss 0%: Avengers, Doomsday doesn't open in America until Friday and it's already the first Avengers movie ever with a rotten score.
+  line 2 7.62-14.04 miss 0%: That's just one of the big Marvel stories this week. Welcome to This Week at Marvel on Planet Multiverse.
+  line 3 14.34-23.17 miss 0%: Here's what we're covering. The doomsday premiere, the reviews, a huge opening in China, a post-credits catch, the Oscars, Secret Wars, and more.
+  line 4 23.47-30.57 miss 5%: Let's start in Los Angeles. A Monday night, Avengers, Doomsday held its world premiere at the Intuit Dome in Inglewood.
+total for standard: 173 s
+--- p2 (from line 5) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 21 s; narration: 156 s for 33.3 s of audio
+voice match vs his reference: clone 0.943; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-8.83 miss 0%: Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal and Florence Pugh all walked the carpet and then the guests watched the movie inside the arena.
+  line 2 9.13-16.94 miss 4%: Then the reviews came in and they were rough. On Rotten Tomatoes, Doomsday is sitting at 50% from just over 100 reviews.
+  line 3 17.24-25.63 miss 0%: For comparison, Endgame has 94%, The First Avengers has 91, Infinity War has 85, and Age of Ultron has 75.
+  line 4 25.93-33.34 miss 0%: The Hollywood Reporter called it one messy skirmish after another, and Slant called it a parody of the MCU's very worst traits.
+total for standard: 177 s
+--- p3 (from line 9) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 21 s; narration: 133 s for 26.2 s of audio
+voice match vs his reference: clone 0.945; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-6.67 miss 0%: But not everyone hated it. USA Today had good things to say about the throwback moments and that cliffhanger ending.
+  line 2 6.97-14.48 miss 0%: Over in China, fans didn't seem to care about the reviews. Doomsday opened there on Wednesday morning, two days before America.
+  line 3 14.78-21.70 miss 0%: by early afternoon, it had already made more than 200 million yuan, according to the ticketing platform Maoyan.
+  line 4 22.00-26.18 miss 0%: That was almost 99% of the entire box office in China that day.
+total for standard: 155 s
+--- p4 (from line 13) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 26 s; narration: 313 s for 30.6 s of audio
+voice match vs his reference: clone 0.942; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-8.23 miss 0%: Now if you're planning to see it, there's a catch. Disney confirmed to IGN that the post-credits scene only plays in Infinity Vision showings.
+  line 2 8.53-18.19 miss 0%: Infinity Vision is Disney's label for premium large format screens. The biggest ones outside of IMAX, since Dune, Part 3 has the IMAX screens.
+  line 3 18.49-22.90 miss 0%: So far, there's no word on whether regular showings will ever get that scene.
+  line 4 23.20-30.56 miss 0%: Doomsday also had a rough week with the Oscars. It missed the visual effects shortlist, and it didn't land on any other shortlist either.
+total for standard: 339 s
+--- p5 (from line 17) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 21 s; narration: 254 s for 32.3 s of audio
+voice match vs his reference: clone 0.940; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-7.58 miss 9%: Meanwhile, Spider-Man, Brand New Day, made the cut for both visual effects and sound. Nominations come out on January 21st.
+  line 2 7.88-16.07 miss 8%: Next up, Secret Wars. Anthony Russo told Vanity Fair that all options are on the table for its December 2027 release date.
+  line 3 16.37-22.27 miss 6%: Kevin Feige says he's confident the date will hold, and filming is reported to start on January 6th.
+  line 4 22.57-32.30 miss 0%: Feige also shut down hopes for Miles Morales in Secret Wars. He said, Miles is Spider-Verse, and Miles isn't part of their story right now.
+total for standard: 275 s
+--- p6 (from line 21) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 26 s; narration: 286 s for 28.6 s of audio
+voice match vs his reference: clone 0.939; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-5.24 miss 7%: So if you want more, Miles, Beyond the Spider-Verse hits theaters on June 18th.
+  line 2 5.54-13.88 miss 5%: Over on Disney+, Empire gave us our first look at Daredevil Born Again season 3 with Matt Murdock behind bars.
+  line 3 14.18-21.96 miss 0%: It's the final season, and it's expected next March. Charlie Cox says prison gives them a couple of interesting dynamics to play with.
+  line 4 22.26-28.55 miss 0%: and your friendly neighborhood Spider-Man dropped its season two trailer with the symbiote Dr. Octopus and Daredevil.
+total for standard: 312 s
+--- p7 (from line 25) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 28 s; narration: 204 s for 22.8 s of audio
+voice match vs his reference: clone 0.936; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-3.16 miss 11%: All 10 episodes hit Disney Plus on January 13th.
+  line 2 3.46-10.95 miss 4%: A couple quick hits before we go. Starting Thursday, Fortnite Reload gets a doomsday island where you pick the Avengers or Doom's side.
+  line 3 11.25-15.84 miss 0%: Dr. Doom and Cyclops outfits hit the item shop Thursday at 7 Eastern.
+  line 4 16.14-22.84 miss 0%: And when Kevin Feige was asked if Marvel would want James Gunn back, he said, yeah, of course, they just haven't talked about it yet.
+total for standard: 233 s
+--- p8 (from line 29) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 23 s; narration: 69 s for 12.6 s of audio
+voice match vs his reference: clone 0.933; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-5.55 miss 0%: So here's my question for you. After this week, are you still seeing doomsday on opening weekend?
+  line 2 5.85-12.59 miss 0%: Tell me in the comments, and subscribe to Planet Multiverse so you don't miss next week's This Week at Marvel.
+total for standard: 93 s
