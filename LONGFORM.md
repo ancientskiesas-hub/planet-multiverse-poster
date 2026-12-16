@@ -46,3 +46,6 @@ A scheduled Claude run builds the week's episode and sends it to Matthew to revi
 6. Check clone-report.txt (flagged lines) and a few frames, then send Matthew the video with the YouTube title,
    description (~500 characters, sources named), hashtags, Facebook/Instagram text and hashtags, and a ChatGPT
    thumbnail prompt in his thumbnail style. Wait for his yes before any scheduling (future slots, no Sundays).
+
+## Posting an episode (YouTube only)
+Only after Matthew says yes to that episode: put `episode.mp4` and `youtube.json` (publish_at in UTC, title, description with hashtags at the end, tags) in its folder, push, then run the **Upload This Week at Marvel** action (`longform-upload.yml`, input `folder`). It uploads private with YouTube's own scheduled time and writes `uploaded.json` (never uploads twice). Until Google audits the app, YouTube may keep API uploads private, so tell Matthew to check the video in YouTube Studio at the slot time and switch it to Public if needed, and that he can add his thumbnail there. First one: the Dec 16 sample, https://youtu.be/9F3H9YGZ1XI, scheduled 7 PM CT Dec 16.
