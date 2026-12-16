@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Box office",
+  "headline": "Doomsday tops <t>¥200 million</t> by early afternoon in China",
+  "img": "doom-mask.jpg",
+  "pos": "50% 35%"
+ },
+ "slides": [
+  {
+   "pill": "Box office",
+   "headline": "Doomsday passes <t>¥200 million</t> in China by early afternoon",
+   "sub": "Opening day, Dec 16 (Maoyan)",
+   "img": "doom-stairs.jpg",
+   "pos": "50% 40%"
+  },
+  {
+   "pill": "What happened",
+   "headline": "<t>98.8%</t> of China's box office",
+   "sub": "Avengers: Doomsday opened in mainland China at 9 AM Wednesday, two days before the U.S. By 1:52 PM it had passed ¥200 million (about $30M), per Maoyan Professional, taking 98.8% of the day's box office. The whole country made about ¥15 million the day before. Presales were around ¥300 million.",
+   "img": "sam.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Can China carry <t>Doomsday</t>?",
+   "sub": "Reviews are split, but the crowds came. Opens in the U.S. Friday, Dec 18. Are you seeing it opening weekend?",
+   "img": "poster.jpg",
+   "fit": "contain"
+  }
+ ]
+}
