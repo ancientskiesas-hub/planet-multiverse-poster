@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Throwback",
+  "headline": "\"New mask, <t>same task</t>\"",
+  "img": "abc-reveal.jpg",
+  "pos": "50% 25%"
+ },
+ "slides": [
+  {
+   "pill": "Throwback",
+   "headline": "The night RDJ took off the <t>Doom</t> mask",
+   "img": "abc-reveal.jpg",
+   "pos": "50% 25%"
+  },
+  {
+   "pill": "Hall H, 2024",
+   "headline": "\"New mask, <t>same task</t>\"",
+   "sub": "At San Diego Comic-Con's Hall H in July 2024, Kevin Feige revealed the title Avengers: Doomsday and the Russo brothers' return. Joe Russo then brought out \"the one person who can play Victor Von Doom\": Robert Downey Jr. walked out masked in green, flanked by hooded figures in Doom masks, and unmasked to a roaring crowd.",
+   "img": "cbc-reveal.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "2 days until he's <t>Doom</t> on the big screen",
+   "sub": "Avengers: Doomsday hits U.S. theaters Friday, December 18. Where were you when you saw the reveal?",
+   "img": "rdj-doom.jpg",
+   "pos": "50% 30%"
+  }
+ ]
+}
