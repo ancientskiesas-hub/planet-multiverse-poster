@@ -1,0 +1,3 @@
+abc-reveal.jpg https://cdn.abcotvs.com/dip/images/15111136_072824-otrc-avengerssdccthumbnail-newimg.jpg
+abc-reveal-1600.jpg https://cdn.abcotvs.com/dip/images/15111136_072824-otrc-avengerssdccthumbnail-newimg.jpg?w=1600
+cbc-reveal.jpg https://i.cbc.ca/ais/1.7278095,1722188994000/full/max/0/default.jpg
