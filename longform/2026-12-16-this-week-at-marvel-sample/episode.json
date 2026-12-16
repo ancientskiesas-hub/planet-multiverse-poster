@@ -1,0 +1,430 @@
+{
+ "show": "This Week at <t>Marvel</t>",
+ "dates": "Dec 13 to 16, 2026",
+ "tail": 7,
+ "beats": [
+  {
+   "line": 1,
+   "type": "hook",
+   "img": "doom-point.jpg",
+   "pos": "50% 35%",
+   "pill": "Avengers: Doomsday",
+   "headline": "The first <t>Rotten</t> Avengers movie"
+  },
+  {
+   "line": 2,
+   "type": "title",
+   "img": "doom-stairs.jpg",
+   "pos": "50% 45%"
+  },
+  {
+   "line": 3,
+   "type": "rundown",
+   "img": "doom-teaser.jpg",
+   "items": [
+    "The world premiere",
+    "The reviews",
+    "A huge start in China",
+    "The post-credits catch",
+    "The Oscars",
+    "Secret Wars",
+    "Daredevil and Spider-Man",
+    "Quick hits"
+   ]
+  },
+  {
+   "line": 4,
+   "type": "story",
+   "n": 1,
+   "img": "rdj-premiere.jpg",
+   "pos": "50% 30%",
+   "pill": "Avengers: Doomsday",
+   "headline": "Doomsday's <t>world premiere</t>"
+  },
+  {
+   "line": 5,
+   "type": "detail",
+   "img": "assemble.jpg",
+   "pos": "50% 40%",
+   "header": "The cast <t>assembles</t>",
+   "names": [
+    "Robert Downey Jr.",
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Pedro Pascal",
+    "Florence Pugh"
+   ],
+   "source": "Variety, ABC7"
+  },
+  {
+   "line": 6,
+   "type": "story",
+   "n": 2,
+   "img": "doom-arms.jpg",
+   "pos": "50% 35%",
+   "pill": "Reviews",
+   "headline": "Doomsday lands at <t>50%</t> on Rotten Tomatoes"
+  },
+  {
+   "line": 7,
+   "type": "detail",
+   "img": "magneto.jpg",
+   "pos": "50% 30%",
+   "header": "How it <t>compares</t>",
+   "bars": [
+    [
+     "Avengers: Endgame",
+     94
+    ],
+    [
+     "The Avengers",
+     91
+    ],
+    [
+     "Avengers: Infinity War",
+     85
+    ],
+    [
+     "Avengers: Age of Ultron",
+     75
+    ],
+    [
+     "Avengers: Doomsday",
+     50
+    ]
+   ],
+   "source": "Rotten Tomatoes, Dec 16"
+  },
+  {
+   "line": 8,
+   "type": "detail",
+   "img": "doom-hall.jpg",
+   "pos": "50% 30%",
+   "header": "What critics <t>said</t>",
+   "quotes": [
+    [
+     "One messy skirmish after another",
+     "David Rooney, The Hollywood Reporter"
+    ],
+    [
+     "An unfocused, unengaging parody of the MCU's very worst traits",
+     "Jake Cole, Slant"
+    ]
+   ]
+  },
+  {
+   "line": 9,
+   "type": "detail",
+   "img": "cyclops.jpg",
+   "pos": "50% 30%",
+   "header": "Not <t>all bad</t>",
+   "note": [
+    "The good news",
+    "USA Today praised the throwback moments and the cliffhanger ending."
+   ],
+   "source": "USA Today, via Forbes"
+  },
+  {
+   "line": 10,
+   "type": "story",
+   "n": 3,
+   "img": "doom-mask.jpg",
+   "pos": "50% 35%",
+   "pill": "Box office",
+   "headline": "Doomsday <t>takes over</t> China"
+  },
+  {
+   "line": 11,
+   "type": "detail",
+   "img": "doom-stairs.jpg",
+   "pos": "50% 40%",
+   "header": "Opening day in <t>China</t>",
+   "stat": [
+    "200M+",
+    "yuan by 1:52 PM on opening day"
+   ],
+   "source": "Maoyan Pro, Dec 16"
+  },
+  {
+   "line": 12,
+   "type": "detail",
+   "img": "sam.jpg",
+   "pos": "50% 35%",
+   "header": "Opening day in <t>China</t>",
+   "stat": [
+    "98.8%",
+    "of China's box office that day"
+   ],
+   "source": "Maoyan Pro, Dec 16"
+  },
+  {
+   "line": 13,
+   "type": "story",
+   "n": 4,
+   "img": "doom-hood.jpg",
+   "pos": "50% 35%",
+   "pill": "Avengers: Doomsday",
+   "headline": "The post-credits scene <t>won't play</t> on every screen"
+  },
+  {
+   "line": 14,
+   "type": "detail",
+   "img": "evans.jpg",
+   "pos": "50% 30%",
+   "header": "<t>Infinity Vision</t> only",
+   "note": [
+    "What that means",
+    "Disney's label for premium large format screens, the biggest ones outside of IMAX."
+   ],
+   "source": "Disney to IGN"
+  },
+  {
+   "line": 16,
+   "type": "story",
+   "n": 5,
+   "img": "doom-sentinels.jpg",
+   "pos": "50% 35%",
+   "pill": "Oscars",
+   "headline": "Doomsday <t>misses</t> the Oscars shortlist"
+  },
+  {
+   "line": 17,
+   "type": "detail",
+   "img": "holland-bnd.jpg",
+   "pos": "50% 30%",
+   "header": "Brand New Day <t>made it</t>",
+   "facts": [
+    [
+     "Visual effects",
+     "Shortlisted"
+    ],
+    [
+     "Sound",
+     "Shortlisted"
+    ],
+    [
+     "Nominations",
+     "Jan 21, 2027"
+    ]
+   ],
+   "source": "The Academy, Gold Derby"
+  },
+  {
+   "line": 18,
+   "type": "story",
+   "n": 6,
+   "img": "doom-sw.jpg",
+   "pos": "55% 30%",
+   "pill": "Secret Wars",
+   "headline": "Could Secret Wars <t>move again</t>?"
+  },
+  {
+   "line": 19,
+   "type": "detail",
+   "img": "rdj-feige.jpg",
+   "pos": "50% 30%",
+   "header": "\"All options are <t>on the table</t>\"",
+   "facts": [
+    [
+     "Release date",
+     "Dec 17, 2027"
+    ],
+    [
+     "Kevin Feige",
+     "Confident it holds"
+    ],
+    [
+     "Filming",
+     "Reported Jan 6"
+    ]
+   ],
+   "source": "Vanity Fair, Just Jared"
+  },
+  {
+   "line": 20,
+   "type": "detail",
+   "img": "miles.jpg",
+   "pos": "50% 35%",
+   "header": "No <t>Miles</t> in Secret Wars",
+   "quotes": [
+    [
+     "Miles is Spider-Verse.",
+     "Kevin Feige, The Brandon Davis Show"
+    ]
+   ]
+  },
+  {
+   "line": 21,
+   "type": "detail",
+   "img": "btsv.jpg",
+   "pos": "50% 40%",
+   "header": "Beyond the <t>Spider-Verse</t>",
+   "stat": [
+    "JUNE 18",
+    "in theaters, 2027"
+   ]
+  },
+  {
+   "line": 22,
+   "type": "story",
+   "n": 7,
+   "img": "dd-empire.jpg",
+   "fit": "contain",
+   "pill": "Daredevil: Born Again",
+   "headline": "First look: Matt Murdock <t>behind bars</t>"
+  },
+  {
+   "line": 23,
+   "type": "detail",
+   "img": "dd-matt.jpg",
+   "pos": "50% 30%",
+   "header": "The <t>final season</t>",
+   "quotes": [
+    [
+     "A couple of interesting dynamics to play with",
+     "Charlie Cox, on the prison story, to Empire"
+    ]
+   ],
+   "source": "Expected March 2027"
+  },
+  {
+   "line": 24,
+   "type": "story",
+   "n": 8,
+   "img": "fnsm-symbiote.jpg",
+   "pos": "50% 35%",
+   "pill": "Spider-Man",
+   "headline": "Season 2 brings the <t>symbiote</t>"
+  },
+  {
+   "line": 25,
+   "type": "detail",
+   "img": "fnsm-ock.jpg",
+   "pos": "50% 35%",
+   "header": "Your Friendly Neighborhood <t>Spider-Man</t>",
+   "stat": [
+    "JAN 13",
+    "all 10 episodes on Disney+"
+   ]
+  },
+  {
+   "line": 26,
+   "type": "story",
+   "img": "fortnite-doom.jpg",
+   "fit": "contain",
+   "pill": "Quick hits",
+   "headline": "Doomsday comes to <t>Fortnite Reload</t>"
+  },
+  {
+   "line": 27,
+   "type": "detail",
+   "img": "doom-teaser.jpg",
+   "pos": "50% 40%",
+   "header": "Fortnite <t>Reload</t>",
+   "facts": [
+    [
+     "Doomsday Island",
+     "From Dec 17"
+    ],
+    [
+     "Doom + Cyclops outfits",
+     "Dec 17, 7 PM ET"
+    ]
+   ],
+   "source": "Fortnite"
+  },
+  {
+   "line": 28,
+   "type": "story",
+   "img": "gunn.jpg",
+   "pos": "39% 30%",
+   "pill": "Quick hits",
+   "headline": "Gunn back at Marvel? <t>\"Of course\"</t>"
+  },
+  {
+   "line": 29,
+   "type": "outro",
+   "img": "assemble.jpg",
+   "question": "Still seeing Doomsday <t>opening weekend</t>?"
+  },
+  {
+   "line": 30,
+   "type": "end",
+   "img": "doom-teaser.jpg"
+  }
+ ],
+ "caption_fixes": [
+  [
+   "Robert Downey Junior",
+   "Robert Downey Jr."
+  ],
+  [
+   "fifty percent",
+   "50%"
+  ],
+  [
+   "ninety four percent",
+   "94%"
+  ],
+  [
+   "ninety one",
+   "91"
+  ],
+  [
+   "eighty five",
+   "85"
+  ],
+  [
+   "seventy five",
+   "75"
+  ],
+  [
+   "two hundred million",
+   "200 million"
+  ],
+  [
+   "almost ninety nine percent",
+   "almost 99%"
+  ],
+  [
+   "January twenty first",
+   "January 21"
+  ],
+  [
+   "December twenty twenty seven",
+   "December 2027"
+  ],
+  [
+   "January sixth",
+   "January 6"
+  ],
+  [
+   "June eighteenth",
+   "June 18"
+  ],
+  [
+   "season three",
+   "Season 3"
+  ],
+  [
+   "season two",
+   "Season 2"
+  ],
+  [
+   "All ten episodes",
+   "All 10 episodes"
+  ],
+  [
+   "January thirteenth",
+   "January 13"
+  ],
+  [
+   "seven Eastern",
+   "7 PM Eastern"
+  ],
+  [
+   "Disney Plus",
+   "Disney+"
+  ]
+ ]
+}

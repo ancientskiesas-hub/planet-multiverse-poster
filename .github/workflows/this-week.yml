@@ -1,0 +1,147 @@
+# Builds a "This Week at Marvel" long-form episode (see LONGFORM.md).
+# Narrates longform/<slug>/script.txt in Matthew's cloned voice (8 parts side by side, tools/clone_voice.py),
+# then renders the video with make_longform.py. The finished episode.mp4 is uploaded as the "episode" artifact
+# (too big for git). Nothing is scheduled or posted: Matthew reviews every episode first.
+# Start it with:
+#   gh api -X POST repos/ancientskiesas-hub/planet-multiverse-poster/actions/workflows/this-week.yml/dispatches \
+#     -f ref=main -f inputs[folder]=longform/<slug> -f inputs[voice]=yes
+# voice=no re-renders with the vo.wav already committed (for design changes).
+# Only ever clone Matthew's own voice.
+name: This Week at Marvel
+
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "Episode folder, e.g. longform/<slug>"
+        required: true
+      voice:
+        description: "yes = narrate script.txt again in the cloned voice; no = reuse the committed vo.wav"
+        required: false
+        default: "yes"
+
+concurrency:
+  group: this-week-${{ inputs.folder }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  voice:
+    if: inputs.voice == 'yes'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - name: Check folder
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          case "$FOLDER" in longform/*) ;; *) echo "bad folder"; exit 1;; esac
+          case "$FOLDER" in *..*) echo "bad folder"; exit 1;; esac
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Split script
+        id: split
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          out=$(python3 tools/longform_voice.py split "$FOLDER" ${{ matrix.part }} 8)
+          echo "$out"
+          [ "$out" = empty ] && echo "skip=yes" >> "$GITHUB_OUTPUT" || echo "skip=no" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.split.outputs.skip == 'no'
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        if: steps.split.outputs.skip == 'no'
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/pip
+          key: clone-voice-chatterbox-0.1.7
+      - name: Install
+        if: steps.split.outputs.skip == 'no'
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install chatterbox-tts==0.1.7 faster-whisper soundfile
+      - name: Clone voice
+        if: steps.split.outputs.skip == 'no'
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: python tools/clone_voice.py "$FOLDER/parts/p${{ matrix.part }}" --engine standard
+      - uses: actions/upload-artifact@v4
+        if: steps.split.outputs.skip == 'no'
+        with:
+          name: part-${{ matrix.part }}
+          path: |
+            ${{ inputs.folder }}/parts/p${{ matrix.part }}/script.txt
+            ${{ inputs.folder }}/parts/p${{ matrix.part }}/first-line.txt
+            ${{ inputs.folder }}/parts/p${{ matrix.part }}/vo-standard.wav
+            ${{ inputs.folder }}/parts/p${{ matrix.part }}/lines-standard.json
+            ${{ inputs.folder }}/parts/p${{ matrix.part }}/clone-report.txt
+          retention-days: 7
+
+  render:
+    needs: voice
+    if: always() && (needs.voice.result == 'success' || needs.voice.result == 'skipped')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Check folder
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          case "$FOLDER" in longform/*) ;; *) echo "bad folder"; exit 1;; esac
+          case "$FOLDER" in *..*) echo "bad folder"; exit 1;; esac
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-inter
+          pip install pillow numpy
+      - uses: actions/download-artifact@v4
+        if: inputs.voice == 'yes'
+        with:
+          pattern: part-*
+          path: ${{ inputs.folder }}/parts
+      - name: Join the voice parts
+        if: inputs.voice == 'yes'
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          for d in "$FOLDER"/parts/part-*; do mv "$d" "$FOLDER/parts/p${d##*part-}"; done
+          python3 tools/longform_voice.py merge "$FOLDER"
+      - name: Render
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          python3 make_longform.py "$FOLDER" --stills
+          python3 make_longform.py "$FOLDER"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: episode
+          path: |
+            ${{ inputs.folder }}/episode.mp4
+            ${{ inputs.folder }}/episode-info.json
+          retention-days: 14
+      - name: Commit voice, timings and previews
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          git config user.name "pm-poster"
+          git config user.email "pm-poster@users.noreply.github.com"
+          git add "$FOLDER"/previews "$FOLDER"/episode-info.json
+          if [ "${{ inputs.voice }}" = yes ]; then git add "$FOLDER"/vo.wav "$FOLDER"/lines.json "$FOLDER"/clone-report.txt; fi
+          git diff --cached --quiet && exit 0
+          git commit -m "This Week at Marvel: $(basename "$FOLDER")"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done
