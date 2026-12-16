@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Chris Evans fought <t>Doctor Doom</t> before he was Cap",
+  "img": "torch-still.jpg",
+  "pos": "45% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Chris Evans fought <t>Doctor Doom</t> before he was Cap",
+   "img": "torch-still.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Flame on",
+   "headline": "He was the <t>Human Torch</t> first",
+   "sub": "Six years before Captain America: The First Avenger (2011), Evans played Johnny Storm in Fox's Fantastic Four (2005), where the team's villain was Victor Von Doom. He played Johnny again in Rise of the Silver Surfer (2007), then brought him back for a surprise cameo in Deadpool & Wolverine (2024).",
+   "img": "looper-intro.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Now he's back as Steve in <t>Avengers: Doomsday</t>",
+   "sub": "And this time Doom is Robert Downey Jr. In theaters December 18 (out now in the UK). Johnny or Steve: who'd you rather see take on Doom?",
+   "img": "steve.jpg",
+   "pos": "60% 30%"
+  }
+ ]
+}
