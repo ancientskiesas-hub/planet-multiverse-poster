@@ -1,4 +1,0 @@
-torch-still.jpg https://www.dexerto.com/cdn-image/wp-content/uploads/2024/07/24/chris-evans-human-torch.jpg
-dexerto-og.jpg https://www.dexerto.com/cdn-image/wp-content/uploads/2024/07/24/chris-evans-cameo-deadpool-wolverine-human-torch.jpg
-looper-evans.jpg https://www.looper.com/img/gallery/what-happened-to-the-fantastic-four-2005-cast-what-do-they-look-like-now/chris-evans-1731529238.jpg
-looper-intro.jpg https://www.looper.com/img/gallery/what-happened-to-the-fantastic-four-2005-cast-what-do-they-look-like-now/l-intro-1732120084.jpg
