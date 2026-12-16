@@ -1,0 +1,49 @@
+# Word-level transcript of voiceover recordings in a Short folder, for finding repeated takes.
+#   gh api -X POST repos/ancientskiesas-hub/planet-multiverse-poster/actions/workflows/transcribe.yml/dispatches -f ref=main -f inputs[folder]=shorts/pending/<slug>/raw
+name: Transcribe voiceover
+
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "Folder with the recordings, e.g. shorts/pending/<slug>/raw"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  transcribe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg unzip
+          pip install vosk faster-whisper
+          curl -sSL -o m.zip https://alphacephei.com/vosk/models/vosk-model-en-us-0.22-lgraph.zip
+          unzip -q m.zip && mv vosk-model-en-us-0.22-lgraph vosk-model
+      - name: Transcribe
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          case "$FOLDER" in shorts/pending/*|shorts/approved/*) ;; *) echo "bad folder"; exit 1;; esac
+          case "$FOLDER" in *..*) echo "bad folder"; exit 1;; esac
+          python tools/transcribe.py "$FOLDER"
+      - name: Commit
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          git config user.name "pm-poster"
+          git config user.email "pm-poster@users.noreply.github.com"
+          git add "$FOLDER"/*.txt "$FOLDER"/*.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Transcribe $FOLDER"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done
