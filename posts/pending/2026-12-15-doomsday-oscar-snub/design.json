@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Oscars", "headline": "Doomsday <t>misses</t> the Oscars VFX shortlist", "img": "doom-sentinels.jpg", "pos": "50% 35%"},
+ "slides": [
+  {"pill": "Oscars", "headline": "Doomsday <t>snubbed</t> by the Oscars", "sub": "Left off the Visual Effects shortlist", "img": "doom-sentinels.jpg", "pos": "50% 35%"},
+  {"pill": "What happened", "headline": "Not on <t>any</t> of the 12 shortlists", "sub": "The Academy revealed its 99th Oscars shortlists on Dec 15. Avengers: Doomsday missed Visual Effects, the one category it was expected to compete in. Gold Derby had ranked it No. 6 in its VFX odds. Nominations are announced Jan 21, 2027.", "img": "jj-oscars.jpg", "fit": "contain"},
+  {"pill": "Meanwhile", "headline": "Spider-Man: Brand New Day <t>made it</t>", "sub": "Sony's Spider-Man film is on the Visual Effects and Sound shortlists, next to The Odyssey, Dune: Part Three, Project Hail Mary and The Mandalorian and Grogu.", "img": "holland.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Did Doomsday <t>deserve</t> a spot?", "sub": "Avengers: Doomsday opens Dec 18 (UK Dec 16).", "img": "thor-steve.jpg", "pos": "55% 30%"}
+ ]
+}

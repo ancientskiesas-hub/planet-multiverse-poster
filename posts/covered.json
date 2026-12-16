@@ -2753,5 +2753,27 @@
     "date": "2026-12-15",
     "offered": "2026-12-16T00:41:16Z",
     "auto_approved": "2026-12-16T01:36:18Z"
+  },
+  {
+    "slug": "2026-12-15-doomsday-oscar-snub",
+    "title": "99th Oscars shortlists (Dec 15): Avengers: Doomsday on none, missed VFX (Gold Derby had it No. 6); Spider-Man: Brand New Day on VFX + Sound; noms Jan 21, 2027 (Gold Derby via Yahoo, Laughing Place, Just Jared, Variety headline)",
+    "source_url": "https://www.goldderby.com/film/2026/avengers-doomsday-spider-man-brand-new-day-oscar-odds-shortlist-snub/",
+    "status": "offered",
+    "date": "2026-12-15",
+    "offered": "2026-12-16T01:37:09Z"
+  },
+  {
+    "slug": "2026-12-15-feige-cross-boarding",
+    "title": "Total Film: Feige says Secret Wars was partly cross-boarded with Doomsday, 'start full-on in the New Year' (not offered: Secret Wars timing already covered)",
+    "source_url": "https://www.yahoo.com/entertainment/movies/articles/kevin-feige-says-marvel-filmed-115517854.html",
+    "status": "skipped",
+    "date": "2026-12-15"
+  },
+  {
+    "slug": "2026-12-15-doomsday-rt-mcu-low",
+    "title": "ScreenRant/others: Doomsday RT 'all-time MCU record' low (not offered: RT score already posted; outlets disagree 46-51%)",
+    "source_url": "https://screenrant.com/avengers-doomsday-mcu-rotten-tomatoes-score/",
+    "status": "skipped",
+    "date": "2026-12-15"
   }
 ]
