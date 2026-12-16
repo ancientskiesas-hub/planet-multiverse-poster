@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Marvel Comics",
+  "headline": "John Walker is the <t>new Iron Patriot</t>",
+  "img": "cov-stegman.jpg",
+  "fit": "contain"
+ },
+ "slides": [
+  {
+   "pill": "Marvel Comics",
+   "headline": "John Walker is the <t>new Iron Patriot</t>",
+   "sub": "Revealed in Iron Man #13, out now",
+   "img": "cov-stegman.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "Rhodey's <t>War Machines</t> go after A.I.M.",
+   "sub": "Iron Man #13 by Joshua Williamson and Gleb Melnikov starts the \"War Machines\" arc. With Tony away, Rhodey leads Melinda May as Cavalry and John Walker, the former U.S. Agent, as Iron Patriot.",
+   "img": "cov-vecchio.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Should the MCU <t>suit up</t> Walker next?",
+   "sub": "Wyatt Russell's John Walker is in Avengers: Doomsday, out Dec 18.",
+   "img": "p2.jpg",
+   "pos": "50% 0%"
+  }
+ ]
+}
