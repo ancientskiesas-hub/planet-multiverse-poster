@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Magneto debuted in the <t>same issue</t> as the X-Men", "img": "magneto-cb.png", "pos": "50% 25%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Magneto debuted in the <t>same issue</t> as the X-Men", "sub": "He's been their enemy since page one", "img": "magneto-cb.png", "pos": "50% 25%"},
+  {"pill": "Issue #1", "headline": "He started by stealing a <t>missile base</t>", "sub": "In The X-Men #1 (September 1963) by Stan Lee and Jack Kirby, Magneto single-handedly takes over the Cape Citadel missile base in Florida. Professor X sends the brand-new X-Men on their first field mission, and Magneto takes on all five alone before they force him to retreat.", "img": "xmen1-cover.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "63 years later: <t>Magneto vs. Doom</t>", "sub": "Ian McKellen's Magneto faces Doctor Doom in Avengers: Doomsday, in theaters December 18 (UK December 16). Who wins?", "img": "magneto-doom.jpg", "fit": "contain"}
+ ]
+}
