@@ -1,0 +1,80 @@
+{
+  "pill": "AVENGERS: DOOMSDAY",
+  "follow_text": "Follow for more Marvel news",
+  "beats": [
+    {
+      "type": "opener",
+      "left": "doom-mask.jpg",
+      "right": "doom-stairs.jpg",
+      "left_pos": "50% 35%",
+      "right_pos": "50% 40%",
+      "badge": "DAY 1",
+      "pill": "BOX OFFICE",
+      "headline": "Doomsday opens <t>huge <span style=\"white-space:nowrap\">in China</span></t>",
+      "sub": "Avengers: Doomsday opened in mainland China on Wednesday, Dec 16, two days before <span style=\"white-space:nowrap\">the U.S.</span>",
+      "dur": 4.8
+    },
+    {
+      "type": "text",
+      "img": "doom-stairs.jpg",
+      "fit": "cover",
+      "pos": "50% 40%",
+      "pill": "DAY ONE",
+      "headline": "<t>¥200 million</t> by 1:52 PM",
+      "sub": "It opened at 9 AM and passed ¥200 million (about $30 million) by early afternoon, per <span style=\"white-space:nowrap\">Maoyan Professional.</span>",
+      "dur": 5.0
+    },
+    {
+      "type": "text",
+      "img": "sam.jpg",
+      "fit": "cover",
+      "pos": "60% 35%",
+      "pill": "THE SHARE",
+      "headline": "<t>98.8%</t> of China's box office",
+      "sub": "Doomsday took 98.8% of the day's box office. The whole country made about ¥15 million the <span style=\"white-space:nowrap\">day before.</span>",
+      "dur": 5.0
+    },
+    {
+      "type": "text",
+      "img": "poster.jpg",
+      "fit": "contain",
+      "pill": "WHAT'S NEXT",
+      "headline": "U.S. opening is <t>Friday</t>",
+      "sub": "China presales were around ¥300 million. Reviews are split, but Doomsday opens in the U.S. <span style=\"white-space:nowrap\">Dec 18.</span>",
+      "dur": 4.8
+    },
+    {
+      "type": "poll",
+      "img": "doom-mask.jpg",
+      "fit": "cover",
+      "pos": "50% 35%",
+      "pill": "YOUR TURN",
+      "question": "Seeing <t>Doomsday</t> opening weekend?",
+      "options": [
+        "🍿 Day one",
+        "⏳ I'll wait"
+      ],
+      "colors": [
+        "#2ee0c4",
+        "#e8a33c"
+      ],
+      "dur": 4.6
+    }
+  ],
+  "yt_title": "Avengers: Doomsday Passes ¥200M on Day One in China",
+  "yt_description": "Avengers: Doomsday just opened in mainland China, two days before the U.S., and the crowds showed up.\n\nThe movie opened at 9 AM on Wednesday, December 16, and passed ¥200 million (about $30 million) by 1:52 PM, per Maoyan Professional. It took 98.8% of China's box office for the day. For comparison, the whole country's box office made about ¥15 million the day before. Presales in China were around ¥300 million.\n\nReviews are split, but Avengers: Doomsday opens in the U.S. on Friday, December 18.\n\nAre you seeing it opening weekend? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Maoyan Professional via 3DMGame, Zhitong Finance, Sina\n\n#shorts #AvengersDoomsday #DoctorDoom #BoxOffice #Avengers #Marvel #MCU #MarvelStudios",
+  "yt_tags": [
+    "Avengers Doomsday",
+    "Avengers Doomsday box office",
+    "Avengers Doomsday China",
+    "Doomsday opening day",
+    "Doctor Doom",
+    "Robert Downey Jr",
+    "Marvel",
+    "MCU",
+    "Marvel Studios",
+    "box office"
+  ],
+  "reel_caption": "Avengers: Doomsday just opened in mainland China, two days before the U.S., and passed ¥200 million (about $30 million) by 1:52 PM on day one 🔥\n\n• Opened at 9 AM Wednesday, Dec 16\n• ¥200M+ by early afternoon, per Maoyan Professional\n• 98.8% of China's box office for the day\n• The whole country made about ¥15 million the day before\n• Presales were around ¥300 million\n\nReviews are split, but the crowds came. Doomsday opens in the U.S. Friday, Dec 18. Seeing it opening weekend? 👇\n\nSource: Maoyan Professional via 3DMGame, Zhitong Finance, Sina\n\n#AvengersDoomsday #DoctorDoom #BoxOffice #Avengers #MCU #Marvel #MarvelStudios",
+  "offered": "2026-12-16T16:40:59Z"
+}
