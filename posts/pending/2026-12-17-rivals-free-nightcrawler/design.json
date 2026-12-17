@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Marvel Rivals", "headline": "<t>Free Nightcrawler</t> Doomsday<br>costume is live now", "img": "three-free.webp", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Marvel Rivals", "headline": "<t>Nightcrawler's</t> Doomsday look is <t>free</t>", "sub": "The Doomsday event is live now", "img": "nc-pose.webp", "pos": "45% 40%"},
+  {"pill": "The details", "headline": "How to <t>unlock it</t>", "sub": "Complete the new Doomsday event missions by January 28 to earn the Nightcrawler costume for free. Gambit and Cyclops Avengers: Doomsday costumes are event rewards too, and the new Path to Doomsday mode has you fighting Doom's Sentinels until January 14.", "img": "three-free.webp", "fit": "contain"},
+  {"pill": "Also coming", "headline": "<t>Thor</t> joins the storm Dec 18", "sub": "Thor's Avengers: Doomsday costume comes as Twitch and TikTok drops from December 18 to January 8. Captain America and Winter Soldier Doomsday bundles hit the store December 18.", "img": "thor-drops.webp", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Who are you <t>grabbing first?</t>", "img": "thor-pose.webp", "pos": "40% 40%"}
+ ]
+}
