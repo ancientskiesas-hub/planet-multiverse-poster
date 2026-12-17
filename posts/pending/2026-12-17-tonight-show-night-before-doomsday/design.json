@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "The Tonight Show",
+  "headline": "RDJ reads <t>'Twas the Night Before Doomsday</t>",
+  "img": "cast-grid.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "The Tonight Show",
+   "headline": "'Twas the <t>Night Before Doomsday</t>",
+   "sub": "RDJ tried a festive reading. The Avengers kept crashing it.",
+   "img": "cast-grid.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "What happened",
+   "headline": "\"Why I'm <t>the villain now</t>, right?\"",
+   "sub": "On The Tonight Show Starring Jimmy Fallon, Robert Downey Jr. reads 'Twas the Night Before Christmas by the fire while Doomsday co-stars keep cutting in, Paul Rudd swapping the mouse for an \"Ant.\" It ends with \"Happy Doomsday to all\" and RDJ storming off.",
+   "img": "rdj-reading.png",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Who had the <t>best cameo</t>?",
+   "sub": "Avengers: Doomsday opens Friday, Dec 18.",
+   "img": "rdj-premiere.jpg",
+   "pos": "50% 30%"
+  }
+ ]
+}
