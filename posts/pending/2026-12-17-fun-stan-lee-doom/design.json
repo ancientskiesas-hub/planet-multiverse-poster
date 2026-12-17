@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Stan Lee's favorite villain? <t>Doctor Doom</t>",
+  "img": "doom-hands.jpg",
+  "pos": "50% 35%"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Stan Lee's favorite villain was <t>Doctor Doom</t>",
+   "sub": "And he didn't think Doom was a villain at all.",
+   "img": "doom-powers.jpg",
+   "pos": "70% 40%"
+  },
+  {
+   "pill": "What he said",
+   "headline": "\"I'd like to <t>clear his name</t>\"",
+   "sub": "In a 2016 interview posted on YouTube, a young fan asked 93-year-old Stan Lee to name his favorite supervillain. He picked Doom: \"It's unfair that he's considered a villain, because he just wants to rule the world.\"",
+   "img": "cbr-doom.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Villain or <t>misunderstood</t>?",
+   "sub": "Avengers: Doomsday previews start tonight in the U.S., and it opens December 18. Was Stan right about Doom?",
+   "img": "inverse-doom.jpg",
+   "fit": "contain"
+  }
+ ]
+}
