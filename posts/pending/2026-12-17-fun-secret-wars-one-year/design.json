@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Countdown", "headline": "Avengers: Secret Wars is <t>one year</t> away", "img": "sw-logo.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Countdown", "headline": "Doomsday tonight. <t>Secret Wars</t> in one year.", "img": "doom.jpg", "pos": "45% 35%"},
+  {"pill": "The date", "headline": "December 17, <t>2027</t>", "sub": "Avengers: Secret Wars hits theaters exactly one year from today. Disney reaffirmed the date in November after delay rumors, and Kevin Feige says work on it has already started.", "img": "sw-logo.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "What do you need to see <t>first</t>?", "sub": "Avengers: Doomsday previews start tonight in the U.S. What has to happen before Secret Wars?", "img": "doom-classic.jpg", "fit": "contain"}
+ ]
+}
