@@ -1,0 +1,89 @@
+{
+ "pill": "AVENGERS: DOOMSDAY",
+ "follow_text": "Follow for more Marvel news",
+ "test": "fast-opener-2026-12-17",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "doom-mask.jpg",
+   "right": "premiere.jpg",
+   "left_pos": "50% 35%",
+   "right_pos": "22% 40%",
+   "badge": "DAY 1",
+   "pill": "BOX OFFICE",
+   "headline": "Doom just broke <t><span style=\"white-space:nowrap\">India's record</span></t>",
+   "dur": 1.8
+  },
+  {
+   "type": "text",
+   "img": "cb-doom.jpg",
+   "fit": "cover",
+   "pos": "45% 30%",
+   "pill": "DAY ONE",
+   "headline": "Biggest Hollywood opening ever <t>in India</t>",
+   "sub": "₹84.77 crore by 4 PM on Dec 17, per <span style=\"white-space:nowrap\">Bollywood Hungama.</span>",
+   "dur": 3.5
+  },
+  {
+   "type": "text",
+   "img": "doom-stairs.jpg",
+   "fit": "cover",
+   "pos": "50% 40%",
+   "pill": "THE OLD RECORD",
+   "headline": "It beat <t>Brand New Day</t> and <t>Endgame</t>",
+   "sub": "Spider-Man: Brand New Day made ₹61 crore. Endgame made <span style=\"white-space:nowrap\">₹53.10 crore.</span>",
+   "dur": 3.5
+  },
+  {
+   "type": "text",
+   "img": "doomsday-poster.jpg",
+   "fit": "contain",
+   "pill": "STILL CLIMBING",
+   "headline": "And night shows <t>weren't counted yet</t>",
+   "dur": 3.0
+  },
+  {
+   "type": "text",
+   "img": "premiere.jpg",
+   "fit": "cover",
+   "pos": "22% 40%",
+   "pill": "NEXT STOP",
+   "headline": "U.S. opening is <t><span style=\"white-space:nowrap\">Friday, Dec 18</span></t>",
+   "dur": 3.0
+  },
+  {
+   "type": "poll",
+   "img": "doom-mask.jpg",
+   "fit": "cover",
+   "pos": "50% 35%",
+   "pill": "YOUR TURN",
+   "question": "Can it break <t>U.S.</t> <span style=\"white-space:nowrap\"><t>records</t> too?</span>",
+   "options": [
+    "🔥 Easily",
+    "🤔 No way"
+   ],
+   "colors": [
+    "#2ee0c4",
+    "#e8a33c"
+   ],
+   "dur": 3.5
+  }
+ ],
+ "yt_title": "Can Avengers: Doomsday Break U.S. Records After India's?",
+ "yt_description": "Avengers: Doomsday just had the biggest opening day ever for a Hollywood movie in India.\n\nThe movie opened in India on December 17 and reached ₹84.77 crore by 4 PM, per Bollywood Hungama, with night shows still to come. That tops the previous record holder, Spider-Man: Brand New Day (₹61 crore), and Avengers: Endgame (₹53.10 crore).\n\nAvengers: Doomsday opens in the U.S. on Friday, December 18. Can it break records there too? Tell us in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Bollywood Hungama\n\n#shorts #AvengersDoomsday #DoctorDoom #BoxOffice #India #Avengers #Marvel #MCU #MarvelStudios",
+ "yt_tags": [
+  "Avengers Doomsday",
+  "Avengers Doomsday box office",
+  "Avengers Doomsday India",
+  "Doomsday opening day",
+  "Doctor Doom",
+  "Robert Downey Jr",
+  "Spider-Man Brand New Day",
+  "Avengers Endgame",
+  "Marvel",
+  "MCU",
+  "box office"
+ ],
+ "reel_caption": "Avengers: Doomsday just had the biggest opening day ever for a Hollywood movie in India 🇮🇳\n\n• ₹84.77 crore by 4 PM on Dec 17, per Bollywood Hungama\n• Night shows were still to come\n• Previous record: Spider-Man: Brand New Day (₹61 crore)\n• Avengers: Endgame made ₹53.10 crore\n\nDoomsday opens in the U.S. Friday, Dec 18. Can it break records there too? 👇\n\nSource: Bollywood Hungama\n\n#AvengersDoomsday #DoctorDoom #BoxOffice #India #Avengers #MCU #Marvel #MarvelStudios",
+ "offered": "2026-12-17T16:39:55Z"
+}
