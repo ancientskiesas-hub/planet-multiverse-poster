@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Behind the scenes", "headline": "Why Cyclops died <t>so fast</t> in X-Men 3", "img": "dog-laststand.jpg", "pos": "60% 35%"},
+ "slides": [
+  {"pill": "Behind the scenes", "headline": "Why Cyclops died <t>so fast</t> in X-Men 3", "img": "dog-laststand.jpg", "pos": "38% 35%"},
+  {"pill": "The backstory", "headline": "Two superhero movies, <t>one summer</t>", "sub": "Bryan Singer left the X-Men films to direct Superman Returns and cast James Marsden in it. Then X-Men: The Last Stand moved forward too. \"It felt like it might've been an either/or,\" Marsden told Vanity Fair. He shot about a week and a half on X-Men 3, where Jean Grey, as the Phoenix, kills Cyclops early on.", "img": "wrap-cyclops.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Now he's back <t>in Doomsday</t>", "sub": "After a brief cameo in Days of Future Past (2014), Marsden plays Cyclops again in Avengers: Doomsday, in U.S. theaters December 18. Does Scott finally get his due?", "img": "inv-doomsday.jpg", "pos": "50% 40%"}
+ ]
+}
