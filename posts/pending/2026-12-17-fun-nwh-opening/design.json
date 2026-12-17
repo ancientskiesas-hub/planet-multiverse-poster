@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "On This Day", "headline": "5 years ago today, <t>No Way Home</t> hit theaters", "img": "insider.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "On This Day", "headline": "5 years ago today, <t>No Way Home</t> hit theaters", "img": "insider.jpg", "pos": "50% 30%"},
+  {"pill": "The numbers", "headline": "A <t>$260 million</t> opening weekend", "sub": "Spider-Man: No Way Home opened Dec 17, 2021 with $260M in North America, $50M of it from Thursday previews. At the time it was the second-biggest opening ever, behind only Avengers: Endgame, and the biggest December launch on record.", "img": "ending.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Doomsday previews start <t>tonight</t>. Where did you see No Way Home?", "img": "all-three.jpg", "fit": "contain"}
+ ]
+}
