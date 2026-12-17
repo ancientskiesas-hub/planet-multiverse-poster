@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Throwback", "headline": "The first Doom movie <t>was buried</t>", "img": "inv-doom.jpg", "pos": "60% 40%"},
+ "slides": [
+  {"pill": "Throwback", "headline": "The first Doctor Doom movie <t>never came out</t>", "img": "inv-doom.jpg", "pos": "62% 40%"},
+  {"pill": "The backstory", "headline": "<t>$1 million</t> to save the rights", "sub": "Producer Bernd Eichinger risked losing the Fantastic Four film rights if he didn't have a movie in production by the end of 1992. Roger Corman shot one for about $1 million over the 1992 holidays, with Joseph Culp as Doctor Doom.", "img": "inv-cast2.jpg", "fit": "contain"},
+  {"pill": "What happened", "headline": "Marvel <t>bought it and buried it</t>", "sub": "A premiere was planned at Minnesota's Mall of America in January 1994. Instead, Marvel's Avi Arad paid to take the film off the market and the prints were handed over. Bootleg VHS copies spread at conventions anyway.", "img": "inv-cast.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Ever seen <t>the lost one</t>?", "sub": "The 2015 documentary Doomed! tells the whole story. RDJ's Doom arrives in Avengers: Doomsday, in U.S. theaters December 18.", "img": "inv-header.jpg", "fit": "contain"}
+ ]
+}
