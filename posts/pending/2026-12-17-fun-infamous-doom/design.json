@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Doctor Doom was <t>Iron Man</t> before RDJ was Doom", "img": "cbr-cover.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "In the comics, Doctor Doom <t>became Iron Man</t>", "img": "cbr-cover.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "<t>\"Where Tony Stark failed, Doom will succeed\"</t>", "sub": "In Infamous Iron Man (2016) by Brian Michael Bendis and Alex Maleev, Victor von Doom took the Iron Man name while Tony Stark lay in a coma after Civil War II. Secret Wars had healed Doom's scarred face, and he set out to be a hero.", "img": "doom-mask-poster.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "RDJ has played both. <t>Iron Man or Doom?</t>", "sub": "Robert Downey Jr. is Doctor Doom in Avengers: Doomsday, in U.S. theaters Dec 18.", "img": "sr-ironman.jpg", "fit": "contain"}
+ ]
+}
