@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fan debate", "headline": "Can Doomsday beat Spider-Man's <t>$72M</t> record?", "img": "doom-stairs.jpg", "pos": "50% 50%"},
+ "slides": [
+  {"pill": "Fan debate", "headline": "Doomsday previews tonight. <t>New record?</t>", "img": "cb-doom.jpg", "pos": "62% 30%"},
+  {"pill": "The record", "headline": "The record to beat: <t>$72M</t>", "sub": "Spider-Man: Brand New Day made $72 million in U.S. previews in July 2026, Wednesday early access included (Variety). That beat Avengers: Endgame's $60 million from 2019.", "img": "spidey.jpg", "pos": "30% 30%"},
+  {"pill": "Your turn", "headline": "Over or under <t>$72M</t>?", "sub": "Avengers: Doomsday previews start tonight ahead of its December 18 release. Can Doom take the crown?", "img": "throne.jpg", "pos": "50% 40%"}
+ ]
+}
