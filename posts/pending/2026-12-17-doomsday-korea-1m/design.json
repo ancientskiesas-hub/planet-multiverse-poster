@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Box office",
+  "headline": "Doomsday hits <t>1 million</t><br>in Korea in <t>2&nbsp;days</t>",
+  "img": "doom-smoke.jpg",
+  "pos": "50% 18%"
+ },
+ "slides": [
+  {
+   "pill": "Box office",
+   "headline": "<t>1 million</t> moviegoers in just <t>2 days</t>",
+   "sub": "Avengers: Doomsday in South Korea",
+   "img": "doom-smoke.jpg",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "The details",
+   "headline": "Faster than the year's <t>two biggest hits</t>",
+   "sub": "Avengers: Doomsday reached 1,000,712 admissions in South Korea by 4:20 PM on Dec 17, its second day, per KOBIS. That beats the pace of 2026's top two films there, The Man Who Lives With the King and The Odyssey.",
+   "img": "team-poster.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Are you seeing it <t>this&nbsp;weekend?</t>",
+   "sub": "Avengers: Doomsday opens in the U.S. on Dec 18.",
+   "img": "doom-window.jpg",
+   "pos": "50% 0%"
+  }
+ ]
+}
