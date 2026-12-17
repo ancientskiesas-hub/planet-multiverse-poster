@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Avengers: Doomsday", "headline": "Joe Russo: Doomsday is <t>\"not a safe movie\"</t>", "img": "russo-fan-event.jpg", "pos": "60% 30%"},
+ "slides": [
+  {"pill": "Avengers: Doomsday", "headline": "The Russos answer the <t>critics</t>", "sub": "\"Avengers: Doomsday is not a safe movie.\"", "img": "russo-fan-event.jpg", "pos": "50% 30%"},
+  {"pill": "What he said", "headline": "\"We didn't come back for <t>safe</t>\"", "sub": "In an Instagram video before a screening, Joe Russo said: \"My brother and I didn't come back for safe,\" and \"Safe doesn't stay with you for days. Weeks. Years.\" He asked fans: \"Phones away. No spoilers. Form your own opinions.\" He added that the answer to the film's big question \"starts filming in three weeks\": Avengers: Secret Wars.", "img": "doom-still.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Critics or fans: who <t>gets it right</t>?", "sub": "Avengers: Doomsday opens in the U.S. on Dec 18.", "img": "cast-photocall.jpg", "pos": "50% 25%"}
+ ]
+}
