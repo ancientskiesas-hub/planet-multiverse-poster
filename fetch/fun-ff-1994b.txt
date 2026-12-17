@@ -1,4 +1,0 @@
-inv-doom.jpg https://imgix.bustle.com/uploads/image/2025/6/26/ba1c4fc9/fantastic-four-dr-doom.jpg
-inv-cast.jpg https://imgix.bustle.com/uploads/image/2025/6/26/5839ed53/ff-higher_res.jpg
-inv-cast2.jpg https://imgix.bustle.com/uploads/image/2025/6/26/f2920913/fantastic-four-cast.jpeg
-inv-header.jpg https://imgix.bustle.com/uploads/image/2025/6/24/00c0283b/fantasticfour_header.jpg
