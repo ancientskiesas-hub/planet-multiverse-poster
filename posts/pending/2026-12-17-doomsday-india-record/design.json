@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Box office", "headline": "Doomsday sets India's <t>biggest Hollywood opening</t> ever", "img": "cb-doom.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Box office", "headline": "A <t>record</t> opening day in India", "sub": "Biggest Hollywood opener ever in the country", "img": "doomsday-poster.jpg", "pos": "50% 30%"},
+  {"pill": "The details", "headline": "Past <t>₹84 crore</t> by 4 PM", "sub": "Avengers: Doomsday opened in India Dec 17 and hit ₹84.77 crore by 4 PM, per Bollywood Hungama, with night shows still to come. That tops Spider-Man: Brand New Day (₹61 crore) and Avengers: Endgame (₹53.10 crore).", "img": "cb-doom.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Can it <t>break records</t> in the U.S. too?", "sub": "Avengers: Doomsday opens in the U.S. on Dec 18.", "img": "premiere.jpg", "pos": "8% 35%"}
+ ]
+}
