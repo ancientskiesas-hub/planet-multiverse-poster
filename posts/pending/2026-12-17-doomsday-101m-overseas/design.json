@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Box office",
+  "headline": "Doomsday makes <t>$101.3M</t> overseas<br>in <t>one day</t>",
+  "img": "deadline.jpg",
+  "pos": "50% 25%"
+ },
+ "slides": [
+  {
+   "pill": "Box office",
+   "headline": "<t>$101.3M</t> overseas before it even hits <t>the&nbsp;U.S.</t>",
+   "img": "deadline.jpg",
+   "pos": "45% 30%"
+  },
+  {
+   "pill": "The details",
+   "headline": "Records fell <t>around the world</t>",
+   "sub": "Avengers: Doomsday opened in 28 markets on Dec 16 and made $101.3M in its first day, per Deadline. China led with $39.1M, Marvel's #3 opening day there. The UK's $15.4M is its biggest opening day ever.",
+   "img": "collider.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "How big does it open <t>in&nbsp;the&nbsp;U.S.?</t>",
+   "sub": "U.S. previews start tonight. Avengers: Doomsday opens Dec 18.",
+   "img": "doom-mask-poster.jpg",
+   "pos": "50% 30%"
+  }
+ ]
+}
