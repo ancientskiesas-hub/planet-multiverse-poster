@@ -3039,9 +3039,10 @@
   "slug": "2026-12-17-doomsday-korea-1m",
   "title": "Avengers: Doomsday passes 1M admissions in South Korea in 2 days (1,000,712 by 4:20 PM KST Dec 17, KOBIS), faster than 2026's top two (The Man Who Lives With the King, The Odyssey) (Star News, SPOTV, Ilgan Sports, TenAsia)",
   "source_url": "https://www.starnewskorea.com/en/movie/2026/12/17/2026121716434341914",
-  "status": "offered",
+  "status": "approved",
   "date": "2026-12-17",
-  "offered": "2026-12-17T16:38:29Z"
+  "offered": "2026-12-17T16:38:29Z",
+  "auto_approved": "2026-12-17T17:09:55Z"
  },
  {
   "slug": "2026-12-17-russo-get-angry",
