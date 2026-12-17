@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Behind the scenes", "headline": "Chris Evans was <t>\"Luke Cage\"</t> on the Doomsday set", "img": "cbm-evans.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Behind the scenes", "headline": "On the Doomsday set, Steve Rogers was <t>\"Luke&nbsp;Cage\"</t>", "img": "gt-evans.jpg", "pos": "45% 30%"},
+  {"pill": "The details", "headline": "<t>\"Just in case things leaked\"</t>", "sub": "Chris Evans told fans at Fan Expo Boston that his character was called Luke Cage in the script and on the call sheets. \"Even on set, they'd say, 'Luke Cage is travelling.' It was such a locked-down thing.\"", "img": "cbm-evans.jpg", "fit": "contain"},
+  {"pill": "Not the only one", "headline": "Hayley Atwell went by <t>\"Jessica\"</t>", "sub": "Atwell revealed her own Doomsday code name at a fan convention, chosen so fans or press who spotted it wouldn't know who it was (CinemaBlend, ComicBookMovie).", "img": "cbm-atwell.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "What would <t>your</t> Marvel code name be?", "sub": "Avengers: Doomsday opens in the U.S. on Dec 18.", "img": "cb-evans.jpg", "pos": "48% 30%"}
+ ]
+}
