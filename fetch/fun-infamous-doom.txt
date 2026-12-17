@@ -1,6 +1,0 @@
-cbr-cover.jpg https://static0.cbrimages.com/wordpress/wp-content/uploads/imglib/INFIM2016001-cov-107f0.jpg
-cbr-social.jpg https://static0.cbrimages.com/wordpress/wp-content/uploads/social_post/Infamous-social_1.jpg
-sf-cover.jpg https://www.slashfilm.com/img/gallery/marvel-combined-doctor-doom-iron-man-before-avengers-doomsday/once-victor-von-doom-became-the-infamous-iron-man-1792700374.jpg
-sf-intro.jpg https://www.slashfilm.com/img/gallery/marvel-combined-doctor-doom-iron-man-before-avengers-doomsday/intro-1792700369.jpg
-cb-doom.jpg https://comicbook.com/wp-content/uploads/sites/4/2026/11/Avengers-Doomsday-Doom-Teaser-Wallpaper.jpg
-cb-infamous.png https://comicbook.com/wp-content/uploads/sites/4/2024/10/eb9b8d3d-fe15-45d5-ab1e-bc17074dabe4.png
