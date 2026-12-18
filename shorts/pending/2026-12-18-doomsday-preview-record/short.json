@@ -11,7 +11,7 @@
       "right_pos": "50% 35%",
       "badge": "#1",
       "pill": "BOX OFFICE",
-      "headline": "Doomsday breaks the <t>all-time preview record</t>",
+      "headline": "Doomsday sets a <t>new preview record</t>",
       "line": 1,
       "dur": 5.39
     },
@@ -53,7 +53,7 @@
       "fit": "cover",
       "pos": "50% 30%",
       "pill": "FOR COMPARISON",
-      "headline": "Endgame made <t>$60M</t> in 2019",
+      "headline": "Endgame: <t>$60M</t> in 2019",
       "line": 5,
       "dur": 4.3
     },
@@ -92,5 +92,6 @@
     "box office"
   ],
   "reel_caption": "Avengers: Doomsday just broke the all-time U.S. preview record. 🔥\n\nThe movie made $72M+ from Thursday previews alone, according to Deadline, and sources say the final number could reach $75M. Spider-Man: Brand New Day's $72M record from July included $4M from Wednesday fan screenings. Avengers: Endgame made $60M back in 2019.\n\nNext up: Brand New Day's $360M opening weekend. Can Doom beat it? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: Deadline\n\n#AvengersDoomsday #DoctorDoom #RobertDowneyJr #Avengers #Marvel #MCU #MarvelStudios #BoxOffice",
-  "voiceover": "vo-standard.wav"
+  "voiceover": "vo-standard.wav",
+  "offered": "2026-12-18T17:00:18Z"
 }
