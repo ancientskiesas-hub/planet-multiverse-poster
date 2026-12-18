@@ -85,7 +85,7 @@
   ],
   [
    "Marvel Tokon",
-   "Marvel T\u014dkon"
+   "Marvel Tōkon"
   ],
   [
    "Iron Man number thirteen",
@@ -294,7 +294,8 @@
      "Joe Russo, on Instagram"
     ]
    ],
-   "source": "PA, MovieWeb"
+   "source": "PA, MovieWeb",
+   "fit": "contain"
   },
   {
    "line": 17,
@@ -387,14 +388,15 @@
      "Twitch/TikTok drop to Jan 8"
     ]
    ],
-   "source": "Marvel Rivals patch notes"
+   "source": "Marvel Rivals patch notes",
+   "fit": "contain"
   },
   {
    "line": 24,
    "type": "detail",
    "img": "tokon-split.jpg",
    "pos": "50% 40%",
-   "header": "Marvel <t>T\u014dkon</t>",
+   "header": "Marvel <t>Tōkon</t>",
    "facts": [
     [
      "Doctor Doom",
@@ -405,7 +407,7 @@
      "King in Black"
     ]
    ],
-   "source": "Marvel T\u014dkon, EventHubs"
+   "source": "Marvel Tōkon, EventHubs"
   },
   {
    "line": 25,

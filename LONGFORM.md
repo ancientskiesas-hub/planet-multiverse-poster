@@ -25,7 +25,9 @@ Nothing here posts or schedules anything. Every episode goes to Matthew to revie
 - `hook`: X card exactly: full photo, dark fade, topic pill, big centered Anton headline with `<t>teal</t>` words.
 - `title`: logo, "THIS WEEK AT MARVEL", date pill. `rundown`: numbered list of the episode's stories.
 - `story`: an X card for each story, with a "STORY 01" tag beside the topic pill (quick hits: no number).
-- `detail`: photo on the right with a slow zoom, Anton header top-left, source line, and one panel on the left:
+- `detail` (split layout since Dec 18, 2026: Matthew didn't want big text boxes covering the picture): the photo
+  fills the right side uncovered (or sits there whole as a card if small, or with `fit: contain`), and the Anton
+  header, source line and one panel stay in the left text column (`COL_W` = 720 px), never over the photo:
   `stat` [value, label], `quotes` [[quote, who]...], `bars` [[label, %]...], `facts` [[label, value]...],
   `names` [...], or `note` [label, text].
 - `outro`: the question + comment/subscribe pills. `end`: "See you next week" with room for YouTube end screen
@@ -43,9 +45,13 @@ A scheduled Claude run builds the week's episode and sends it to Matthew to revi
 4. Push, then start the action with voice=yes. It takes about 30 to 40 minutes.
 5. Get the video: download the "episode" artifact. If the artifact can't be downloaded, `git pull` and render it
    from the committed vo.wav with `python3 make_longform.py <folder>` (about 3x the video's length).
-6. Check clone-report.txt (flagged lines) and a few frames, then send Matthew the video with the YouTube title,
-   description (~500 characters, sources named), hashtags, Facebook/Instagram text and hashtags, and a ChatGPT
-   thumbnail prompt in his thumbnail style. Wait for his yes before any scheduling (future slots, no Sundays).
+6. Check clone-report.txt (flagged lines) and a few frames, then send Matthew the video with post-text.txt:
+   - an engaging YouTube title (true, no clickbait, under 100 characters),
+   - a YouTube description of about 500 words, sources named, with chapters (0:00 Intro first, then the story
+     cards' times from episode-info.json; every chapter at least 10 seconds, so merge short ones like quick hits),
+   - about 5 hashtags, nothing more (YouTube and Facebook/Instagram alike),
+   - Facebook/Instagram text, and a ChatGPT thumbnail prompt in his thumbnail style.
+   (Matthew's rules, Dec 18, 2026.) Wait for his yes before any scheduling (future slots, no Sundays).
 
 ## Posting an episode (YouTube only)
 Only after Matthew says yes to that episode: put `episode.mp4` and `youtube.json` (publish_at in UTC, title, description with hashtags at the end, tags) in its folder, push, then run the **Upload This Week at Marvel** action (`longform-upload.yml`, input `folder`). It uploads private with YouTube's own scheduled time and writes `uploaded.json` (never uploads twice). Until Google audits the app, YouTube may keep API uploads private, so tell Matthew to check the video in YouTube Studio at the slot time and switch it to Public if needed, and that he can add his thumbnail there. First one: the Dec 16 sample, https://youtu.be/9F3H9YGZ1XI, scheduled 7 PM CT Dec 16.

@@ -190,9 +190,42 @@ def cover(im, w, h, pos="50% 50%"):
     return im.crop((x, y, x + w, y + h))
 
 
+SPLIT = 0.43         # detail beats: text column on the left, the picture kept clear on the right
+COL_W = 720          # widest a detail panel gets, so nothing reaches into the picture
+
+
+def split_bg(im, bw, bh, pos, fit=None):
+    """Detail beats: blurred, darkened copy behind the text column; the picture itself, uncovered, on the right."""
+    bg = cover(im, bw // 4, bh // 4, pos).filter(ImageFilter.GaussianBlur(12)).resize((bw, bh), Image.BILINEAR)
+    bg = Image.blend(bg, Image.new("RGB", (bw, bh), NAVY), .6)
+    x0 = round(bw * SPLIT)
+    rw = bw - x0
+    iw, ih = im.size
+    if fit != "contain" and max(rw / iw, bh / ih) <= MAX_UP:
+        pic = cover(im, rw, bh, pos)
+        feather = round(bw * .05)
+        ramp = np.clip(np.arange(rw) / feather, 0, 1)
+        mask = Image.fromarray((np.tile(ramp, (bh, 1)) * 255).astype(np.uint8), "L")
+        bg.paste(pic, (x0, 0), mask)
+    else:
+        # too small to fill the right side sharply: show it whole as a card there
+        s = min(rw * .9 / iw, bh * .78 / ih, MAX_UP)
+        fg = im.resize((round(iw * s), round(ih * s)), Image.LANCZOS)
+        m = Image.new("L", fg.size, 0)
+        ImageDraw.Draw(m).rounded_rectangle((0, 0, fg.width - 1, fg.height - 1), radius=22, fill=255)
+        x, y = x0 + (rw - fg.width) // 2, (bh - fg.height) // 2
+        sh = Image.new("L", (bw, bh), 0)
+        ImageDraw.Draw(sh).rounded_rectangle((x, y + 14, x + fg.width, y + fg.height + 14), radius=22, fill=170)
+        bg.paste(Image.new("RGB", (bw, bh), (0, 0, 0)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
+        bg.paste(fg, (x, y), m)
+    return bg
+
+
 def make_bg(folder, beat, blur=False):
     bw, bh = round(W * F), round(H * F)
     im = load_img(folder, beat["img"])
+    if beat["type"] == "detail" and not blur:
+        return split_bg(im, bw, bh, beat.get("pos"), beat.get("fit"))
     if blur:
         bg = cover(im, bw // 4, bh // 4, beat.get("pos")).filter(ImageFilter.GaussianBlur(10)).resize((bw, bh), Image.BILINEAR)
         return Image.blend(bg, Image.new("RGB", (bw, bh), NAVY), .45)
@@ -229,7 +262,8 @@ def gradient(stops, horizontal=False):
 
 SHADE_CARD = gradient([(0, 110), (.16, 0), (.4, 0), (.62, 170), (.8, 235), (1, 255)])
 SHADE_TOP = gradient([(0, 120), (.18, 0), (.7, 0), (.86, 150), (1, 220)])
-SHADE_LEFT = gradient([(0, 235), (.38, 200), (.62, 40), (.8, 0), (1, 0)], horizontal=True)
+SHADE_LEFT = gradient([(0, 150), (.36, 110), (.43, 0), (1, 0)], horizontal=True)
+SHADE_BOTTOM = gradient([(0, 0), (.84, 0), (1, 200)])
 SHADE_FLAT = Image.new("RGBA", (W, H), NAVY + (120,))
 
 
@@ -259,11 +293,13 @@ def topic_pill(layer, text, tag=None):
 
 
 def detail_header(layer, beat):
-    f, lines = fit_rich(beat["header"], "anton", 78, 1080, 1, 50)
-    draw_rich(layer, lines, f, 64, 46, align="left")
+    f, lines = fit_rich(beat["header"], "anton", 78, COL_W, 2, 50)
+    bottom = draw_rich(layer, lines, f, 64, 46, align="left")
     if beat.get("source"):
-        ImageDraw.Draw(layer).text((66, 46 + f.size + 22), "SOURCE: " + beat["source"].upper(),
-                                   font=font("sb", 24), fill=(255, 255, 255, 190))
+        fs = font("sb", 24)
+        y = bottom + 14
+        for ln in plain_wrap("SOURCE: " + beat["source"].upper(), fs, COL_W):
+            ImageDraw.Draw(layer).text((66, y), ln, font=fs, fill=(255, 255, 255, 190)); y += 30
 
 
 def text_layer(beat, ctx):
@@ -321,15 +357,19 @@ def text_layer(beat, ctx):
 
 
 def content(L, beat):
+    """Detail panels, all inside the left column (x 64 to 64 + COL_W) so the picture on the right stays clear."""
     d = ImageDraw.Draw(L)
-    x0, cy = 64, 560
+    x0, cy, cw = 64, 590, COL_W
     if "stat" in beat:
         val, label = beat["stat"]
-        f = font("anton", 260 if len(val) <= 6 else 200)
-        fl = font("xb", 46)
-        lab = plain_wrap(label, fl, 760)
+        size = 230
+        f = font("anton", size)
+        while f.getlength(val) > cw and size > 110:
+            size -= 10; f = font("anton", size)
+        fl = font("xb", 44)
+        lab = plain_wrap(label, fl, cw)
         a, de = f.getmetrics()
-        h = a + de + 18 + len(lab) * 58
+        h = a + de + 18 + len(lab) * 56
         top = cy - h / 2
         sh = Image.new("RGBA", L.size, (0, 0, 0, 0))
         ImageDraw.Draw(sh).text((x0, top + 6), val, font=f, fill=(0, 0, 0, 200))
@@ -337,74 +377,87 @@ def content(L, beat):
         d.text((x0, top), val, font=f, fill=TEAL)
         y = top + a + de + 8
         for ln in lab:
-            d.text((x0 + 6, y), ln, font=fl, fill=(255, 255, 255)); y += 58
+            d.text((x0 + 6, y), ln, font=fl, fill=(255, 255, 255)); y += 56
     elif "quotes" in beat:
-        fq, fa = font("b", 48), font("sb", 28)
+        fq, fa = font("b", 42), font("sb", 26)
         cards = []
         for q, who in beat["quotes"]:
-            ql = plain_wrap("“" + q + "”", fq, 820)
-            cards.append((ql, who, 44 + len(ql) * 60 + 14 + 36 + 36))
-        total = sum(c[2] for c in cards) + 28 * (len(cards) - 1)
+            ql = plain_wrap("\u201c" + q + "\u201d", fq, cw - 80)
+            wl = plain_wrap(who.upper(), fa, cw - 80)
+            cards.append((ql, wl, 36 + len(ql) * 54 + 12 + len(wl) * 32 + 30))
+        total = sum(c[2] for c in cards) + 24 * (len(cards) - 1)
         y = cy - total / 2
-        for ql, who, h in cards:
-            panel(L, (x0, y, x0 + 900, y + h), 205)
-            d.rectangle((x0, y + 22, x0 + 8, y + h - 22), fill=TEAL)
-            yy = y + 40
+        for ql, wl, h in cards:
+            panel(L, (x0, y, x0 + cw, y + h), 205)
+            d.rectangle((x0, y + 20, x0 + 8, y + h - 20), fill=TEAL)
+            yy = y + 34
             for ln in ql:
-                d.text((x0 + 44, yy), ln, font=fq, fill=(255, 255, 255)); yy += 60
-            d.text((x0 + 44, yy + 16), who.upper(), font=fa, fill=TEAL)
-            y += h + 28
+                d.text((x0 + 40, yy), ln, font=fq, fill=(255, 255, 255)); yy += 54
+            yy += 12
+            for ln in wl:
+                d.text((x0 + 40, yy), ln, font=fa, fill=TEAL); yy += 32
+            y += h + 24
     elif "bars" in beat:
-        fl, fv = font("b", 34), font("anton", 50)
-        rows = beat["bars"]
-        rh = 92
-        h = 50 + rh * len(rows)
-        top = cy - h / 2 + 30
-        panel(L, (x0, top, x0 + 1000, top + h), 205)
-        for i, (lab, v) in enumerate(rows):
-            y = top + 30 + i * rh
+        fl, fv = font("b", 28), font("anton", 50)
+        rows = []
+        for lab, v in beat["bars"]:
+            rows.append((plain_wrap(lab.upper(), fl, cw - 80), v))
+        hs = [len(ll) * 36 + 50 for ll, _ in rows]
+        h = 40 + sum(hs) + 20 * (len(rows) - 1)
+        top = cy - h / 2
+        panel(L, (x0, top, x0 + cw, top + h), 205)
+        y = top + 26
+        for i, ((ll, v), rh) in enumerate(zip(rows, hs)):
             last = i == len(rows) - 1
-            d.text((x0 + 36, y), lab.upper(), font=fl, fill=(255, 255, 255))
-            bx, by, bw = x0 + 36, y + 46, 780
+            for ln in ll:
+                d.text((x0 + 36, y), ln, font=fl, fill=(255, 255, 255)); y += 36
+            bx, by, bw = x0 + 36, y + 14, cw - 210
             d.rounded_rectangle((bx, by, bx + bw, by + 16), radius=8, fill=(255, 255, 255, 40))
             d.rounded_rectangle((bx, by, bx + bw * v / 100, by + 16), radius=8, fill=RED if last else TEAL)
-            d.text((x0 + 850, y + 6), f"{v}%", font=fv, fill=RED if last else TEAL)
+            d.text((bx + bw + 26, by - 26), f"{v}%", font=fv, fill=RED if last else TEAL)
+            y += 50 + 20
     elif "facts" in beat:
-        fk, fv = font("xb", 26), font("b", 50)
-        rows = beat["facts"]
-        rh = 116
-        h = 40 + rh * len(rows)
-        top = cy - h / 2 + 30
-        panel(L, (x0, top, x0 + 880, top + h), 205)
-        for i, (k, v) in enumerate(rows):
-            y = top + 30 + i * rh
+        fk, fv = font("xb", 24), font("b", 44)
+        rows = [(k, plain_wrap(v, fv, cw - 80)) for k, v in beat["facts"]]
+        hs = [34 + len(vl) * 54 + 26 for _, vl in rows]
+        h = 30 + sum(hs)
+        top = cy - h / 2
+        panel(L, (x0, top, x0 + cw, top + h), 205)
+        y = top + 26
+        for i, ((k, vl), rh) in enumerate(zip(rows, hs)):
             d.text((x0 + 40, y), k.upper(), font=fk, fill=TEAL)
-            d.text((x0 + 40, y + 36), v, font=fv, fill=(255, 255, 255))
+            yy = y + 32
+            for ln in vl:
+                d.text((x0 + 40, yy), ln, font=fv, fill=(255, 255, 255)); yy += 54
             if i < len(rows) - 1:
-                d.line((x0 + 40, y + rh - 8, x0 + 840, y + rh - 8), fill=(255, 255, 255, 40), width=2)
+                d.line((x0 + 40, y + rh - 12, x0 + cw - 40, y + rh - 12), fill=(255, 255, 255, 40), width=2)
+            y += rh
     elif "names" in beat:
-        fn = font("xb", 52)
+        fn = font("xb", 46)
         rows = beat["names"]
-        rh = 78
-        h = 50 + rh * len(rows)
-        top = cy - h / 2 + 30
-        panel(L, (x0, top, x0 + 760, top + h), 205)
+        rh = 68
+        h = 44 + rh * len(rows)
+        top = cy - h / 2
+        panel(L, (x0, top, x0 + cw, top + h), 205)
         for i, nm in enumerate(rows):
-            y = top + 28 + i * rh
-            d.ellipse((x0 + 40, y + 24, x0 + 58, y + 42), fill=TEAL)
-            d.text((x0 + 82, y), nm.upper(), font=fn, fill=(255, 255, 255))
+            y = top + 24 + i * rh
+            d.ellipse((x0 + 40, y + 22, x0 + 56, y + 38), fill=TEAL)
+            d.text((x0 + 78, y), nm.upper(), font=fn, fill=(255, 255, 255))
     elif "note" in beat:
         label, text = beat["note"]
-        fk, fv = font("xb", 28), font("b", 52)
-        ls = plain_wrap(text, fv, 800)
-        h = 40 + 40 + len(ls) * 66 + 30
-        top = cy - h / 2 + 30
-        panel(L, (x0, top, x0 + 900, top + h), 205)
-        d.rectangle((x0, top + 22, x0 + 8, top + h - 22), fill=TEAL)
-        d.text((x0 + 44, top + 36), label.upper(), font=fk, fill=TEAL)
-        y = top + 84
+        fk, fv = font("xb", 26), font("b", 44)
+        kl = plain_wrap(label.upper(), fk, cw - 80)
+        ls = plain_wrap(text, fv, cw - 80)
+        h = 36 + len(kl) * 34 + 14 + len(ls) * 56 + 26
+        top = cy - h / 2
+        panel(L, (x0, top, x0 + cw, top + h), 205)
+        d.rectangle((x0, top + 20, x0 + 8, top + h - 20), fill=TEAL)
+        y = top + 32
+        for ln in kl:
+            d.text((x0 + 40, y), ln, font=fk, fill=TEAL); y += 34
+        y += 14
         for ln in ls:
-            d.text((x0 + 44, y), ln, font=fv, fill=(255, 255, 255)); y += 66
+            d.text((x0 + 40, y), ln, font=fv, fill=(255, 255, 255)); y += 56
 
 
 def rundown_items(beat):
@@ -514,7 +567,7 @@ class Beat:
         shade = {"story": SHADE_CARD, "hook": SHADE_CARD, "detail": None}.get(t, SHADE_FLAT)
         base = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         if t == "detail":
-            base.alpha_composite(SHADE_LEFT); base.alpha_composite(SHADE_TOP)
+            base.alpha_composite(SHADE_LEFT); base.alpha_composite(SHADE_BOTTOM)
         else:
             base.alpha_composite(shade)
             if blur: base.alpha_composite(SHADE_TOP)
