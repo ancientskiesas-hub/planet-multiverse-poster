@@ -1,0 +1,37 @@
+{
+ "x": {
+  "pill": "Fun fact",
+  "headline": "Doctor Doom named the <t>Fantastic Four's</t> daughter",
+  "img": "cb-sorcerer.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun fact",
+   "headline": "Doom named Reed and Sue's <t>daughter</t>",
+   "img": "cb-sorcerer.jpg",
+   "pos": "45% 25%"
+  },
+  {
+   "pill": "The details",
+   "headline": "He delivered her, then <t>named her</t>",
+   "sub": "With Reed away, the Human Torch turned to Doom to save Sue's second baby in Fantastic Four #54 (2002). Doom helped deliver her, became her godfather and asked for the right to name her.",
+   "img": "cb-grill.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Why Valeria",
+   "headline": "Named after Doom's <t>first love</t>",
+   "sub": "He called her Valeria, after the girl he grew up with and loved in Latveria. Since then, Doom has played her protective uncle in the comics.",
+   "img": "cb-hug.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Is Doom secretly a <t>good godfather?</t>",
+   "sub": "Robert Downey Jr. is Doom in Avengers: Doomsday, in theaters now.",
+   "img": "doomsday-throne.jpg",
+   "pos": "50% 35%"
+  }
+ ]
+}
