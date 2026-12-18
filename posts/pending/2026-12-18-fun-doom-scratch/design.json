@@ -1,0 +1,37 @@
+{
+ "x": {
+  "pill": "Fun fact",
+  "headline": "Jack Kirby said Doom's scar was <t>just a scratch</t>",
+  "img": "looper-face.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun fact",
+   "headline": "Kirby said Doom's scar was <t>just a scratch</t>",
+   "img": "bc-scar.jpg",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "The details",
+   "headline": "\"The perfectionist suddenly finds himself <t>imperfect</t>\"",
+   "sub": "Co-creator Jack Kirby said the lab blast left Doom with only a small mark: \"He's got a scratch on his chin.\" Too vain to live with even that, Doom hid behind the mask.",
+   "img": "looper-face.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Other versions",
+   "headline": "Not everyone saw it <t>Kirby's way</t>",
+   "sub": "Stan Lee didn't share Kirby's take. John Byrne's Fantastic Four #278 showed a bigger scar, and Doom ordering his mask put on while it was still hot.",
+   "img": "sf-unmasked.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Scratch or monster? <t>What's under the mask?</t>",
+   "sub": "Avengers: Doomsday is in theaters now.",
+   "img": "doom-mask-poster.jpg",
+   "fit": "contain"
+  }
+ ]
+}
