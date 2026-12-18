@@ -1,0 +1,37 @@
+{
+ "x": {
+  "pill": "Fun fact",
+  "headline": "Nightcrawler was first pitched to <t>DC</t>",
+  "img": "sr-lead.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun fact",
+   "headline": "Nightcrawler was first made for <t>DC</t>",
+   "img": "gsx-panel.jpg",
+   "pos": "50% 35%"
+  },
+  {
+   "pill": "The details",
+   "headline": "DC said he was <t>\"too weird looking\"</t>",
+   "sub": "Artist Dave Cockrum first drew Nightcrawler for The Outsiders, a team he pitched for DC's Legion of Super-Heroes. Cockrum said Legion editor Murray Boltinoff turned him down as \"too weird looking.\"",
+   "img": "sr-dc-concept.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Marvel said yes",
+   "headline": "Marvel debut in <t>1975</t>",
+   "sub": "Created by Len Wein and Dave Cockrum, Nightcrawler debuted in Giant-Size X-Men #1 (May 1975), alongside Storm, Colossus and Thunderbird.",
+   "img": "sr-lead.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Best X-Men design <t>ever?</t>",
+   "sub": "Alan Cumming is back as Nightcrawler in Avengers: Doomsday, in theaters now.",
+   "img": "sc-nightcrawler.jpg",
+   "pos": "70% 40%"
+  }
+ ]
+}
