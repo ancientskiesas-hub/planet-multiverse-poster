@@ -1,0 +1,37 @@
+{
+ "x": {
+  "pill": "Fun fact",
+  "headline": "Doom's Latveria first sat in <t>the Bavarian Alps</t>",
+  "img": "sf-intro.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun fact",
+   "headline": "Doctor Doom's kingdom <t>started out in the Alps</t>",
+   "img": "doom-classic.jpg",
+   "pos": "30% 40%"
+  },
+  {
+   "pill": "The details",
+   "headline": "His country showed up <t>2 years later</t>",
+   "sub": "Doom debuted in Fantastic Four #5 (1962), but Latveria didn't show up until Fantastic Four Annual #2 (1964) by Stan Lee and Jack Kirby. That issue said it nestles \"virtually unnoticed, in the heart of the Bavarian Alps.\"",
+   "img": "latveria-panel.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Then it moved",
+   "headline": "Later comics put it in <t>Eastern Europe</t>",
+   "sub": "Later stories place Latveria in the Carpathian Mountains of Eastern Europe, ruled from its capital, Doomstadt. Doom's word is law there.",
+   "img": "doomstadt.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Doomsday is out today. <t>Would you visit Latveria?</t>",
+   "sub": "Avengers: Doomsday is in U.S. theaters now.",
+   "img": "doom-throne.jpg",
+   "fit": "contain"
+  }
+ ]
+}
