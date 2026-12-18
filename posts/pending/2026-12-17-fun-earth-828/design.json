@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "The secret behind <t>Earth-828</t>",
+  "img": "team-car.jpg",
+  "pos": "50% 40%"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Why the Fantastic Four live on <t>Earth-828</t>",
+   "img": "team-shot.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "A birthday for <t>Jack Kirby</t>",
+   "sub": "Kirby co-created the Fantastic Four with Stan Lee in 1961. He was born on August 28, 1917, so the First Steps universe is 8/28. The end credits close on a Kirby quote: \"If you look at my characters, you will find me.\"",
+   "img": "thing-car.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Now they're in <t>Doomsday</t>",
+   "sub": "Did you catch the 828 tribute the first time? Which Kirby creation do you most want to see in the MCU next?",
+   "img": "herbie.jpg",
+   "fit": "contain"
+  }
+ ]
+}
