@@ -1,0 +1,37 @@
+{
+ "x": {
+  "pill": "Fun fact",
+  "headline": "Thanos first looked like <t>a different New God</t>",
+  "img": "face.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun fact",
+   "headline": "Thanos wasn't first <t>based on Darkseid</t>",
+   "img": "vs.jpg",
+   "pos": "40% 30%"
+  },
+  {
+   "pill": "The details",
+   "headline": "His first look was <t>closer to Metron</t>",
+   "sub": "Creator Jim Starlin's early Thanos drawings were a thinner, Metron-like figure on a throne. Starlin later said Jack Kirby's Metron \"is clearly the more dominant influence in this character's look. Not Darkseid.\"",
+   "img": "sketch.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Then the editor",
+   "headline": "Roy Thomas said: <t>\"Beef him up!\"</t>",
+   "sub": "Starlin recalled Marvel editor Roy Thomas telling him: \"If you're going to steal one of the New Gods, at least rip off Darkseid, the really good one!\" Thanos debuted in Iron Man #55 (1973).",
+   "img": "im55.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Doom is the new big bad. <t>Can he top Thanos?</t>",
+   "sub": "Avengers: Doomsday is in theaters now.",
+   "img": "face.jpg",
+   "fit": "contain"
+  }
+ ]
+}
