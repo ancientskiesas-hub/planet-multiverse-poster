@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "<t>Loki</t> is the reason the Avengers exist", "img": "av1.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "<t>Loki</t> is the reason the Avengers exist", "img": "av1.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "His trick <t>backfired</t>", "sub": "In The Avengers #1 (on sale July 2, 1963, by Stan Lee and Jack Kirby), Loki tricked the Hulk into a rampage to lure his brother Thor into a fight. A radio call for help from Rick Jones brought Iron Man, Ant-Man and the Wasp too, and the heroes teamed up to beat him.", "img": "loki-mcu.png", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Best Avengers villain: <t>Loki or Doom?</t>", "sub": "The Hulk quit in issue #2. Captain America was found frozen in ice and joined in #4. Avengers: Doomsday is in theaters now.", "img": "ultron-cap.jpg", "pos": "50% 30%"}
+ ]
+}
