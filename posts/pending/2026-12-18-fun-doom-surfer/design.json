@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Doctor Doom once stole the <t>Silver Surfer's</t> power", "img": "kc57.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "Doom stole the <t>Silver Surfer's</t> power", "img": "kc57.jpg", "pos": "50% 62%"},
+  {"pill": "The details", "headline": "He drained him, then <t>took the board</t>", "sub": "In Fantastic Four #57 (1966, Lee and Kirby), Doom invited the Surfer to his castle and drained his Power Cosmic with a machine. He crushed the FF until FF #60, when Reed lured him into the barrier Galactus put around Earth and the power was gone.", "img": "ff60.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Doom with the Power Cosmic: <t>scariest version?</t>", "sub": "Robert Downey Jr. is Doom in Avengers: Doomsday, in theaters now.", "img": "doomsday-throne.jpg", "pos": "50% 35%"}
+ ]
+}
