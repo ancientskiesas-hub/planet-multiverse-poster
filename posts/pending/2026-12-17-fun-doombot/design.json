@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Beat Doctor Doom? <t>It might be a Doombot</t>", "img": "doombots.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "The Doom you beat <t>might be a robot</t>", "img": "doombots.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "The twist goes back to <t>his first comic</t>", "sub": "In Fantastic Four #5 (1962) by Stan Lee and Jack Kirby, the Doom the team finally takes down turns out to be a robot, and the real Doom escapes. Doom's robot doubles, the Doombots, became one of his signature tricks.", "img": "ff5-cv.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "RDJ's Doom arrives tonight. <t>Real Doom or Doombot?</t>", "sub": "Avengers: Doomsday previews start tonight. U.S. release Dec 18.", "img": "doom-mask-poster.jpg", "fit": "contain"}
+ ]
+}
