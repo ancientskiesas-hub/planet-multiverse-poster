@@ -1,0 +1,463 @@
+{
+ "show": "This Week at <t>Marvel</t>",
+ "dates": "Dec 12 to 18, 2026",
+ "tail": 7,
+ "caption_fixes": [
+  [
+   "Robert Downey Junior",
+   "Robert Downey Jr."
+  ],
+  [
+   "more than seventy two million dollars",
+   "more than $72 million"
+  ],
+  [
+   "seventy five million",
+   "$75 million"
+  ],
+  [
+   "sixty million",
+   "$60 million"
+  ],
+  [
+   "twenty nineteen",
+   "2019"
+  ],
+  [
+   "seventy two million",
+   "$72 million"
+  ],
+  [
+   "four million",
+   "$4 million"
+  ],
+  [
+   "twenty eight markets",
+   "28 markets"
+  ],
+  [
+   "one hundred one million dollars",
+   "$101 million"
+  ],
+  [
+   "thirty nine million dollars",
+   "$39 million"
+  ],
+  [
+   "fifteen million",
+   "$15 million"
+  ],
+  [
+   "one million moviegoers",
+   "1 million moviegoers"
+  ],
+  [
+   "forty two percent",
+   "42%"
+  ],
+  [
+   "thirty nine MCU movies",
+   "39 MCU movies"
+  ],
+  [
+   "eighty five percent",
+   "85%"
+  ],
+  [
+   "T D Cowen",
+   "TD Cowen"
+  ],
+  [
+   "pent up",
+   "pent-up"
+  ],
+  [
+   "Twas",
+   "'Twas"
+  ],
+  [
+   "January twenty eighth",
+   "January 28"
+  ],
+  [
+   "January eighth",
+   "January 8"
+  ],
+  [
+   "Marvel Tokon",
+   "Marvel T\u014dkon"
+  ],
+  [
+   "Iron Man number thirteen",
+   "Iron Man #13"
+  ]
+ ],
+ "beats": [
+  {
+   "line": 1,
+   "type": "hook",
+   "img": "throne.jpg",
+   "pos": "50% 35%",
+   "pill": "Avengers: Doomsday",
+   "headline": "A <t>record</t> opening night, and a <t>record low</t> score"
+  },
+  {
+   "line": 2,
+   "type": "title",
+   "img": "doom-stairs.jpg",
+   "pos": "50% 45%"
+  },
+  {
+   "line": 3,
+   "type": "rundown",
+   "img": "doom-teaser.jpg",
+   "items": [
+    "The preview record",
+    "A huge start overseas",
+    "Critics vs fans",
+    "The Russos answer back",
+    "Doom on late night TV",
+    "Magneto vs Doom",
+    "Games and comics",
+    "Quick hits"
+   ]
+  },
+  {
+   "line": 4,
+   "type": "story",
+   "n": 1,
+   "img": "team.jpg",
+   "pos": "50% 35%",
+   "pill": "Box office",
+   "headline": "<t>$72M+</t> in Thursday previews"
+  },
+  {
+   "line": 5,
+   "type": "detail",
+   "img": "doom-powers.jpg",
+   "pos": "50% 35%",
+   "header": "The preview <t>record</t>",
+   "facts": [
+    [
+     "Avengers: Doomsday",
+     "$72M+ (Thu only)"
+    ],
+    [
+     "Could reach",
+     "$75M"
+    ],
+    [
+     "Spider-Man: Brand New Day",
+     "$72M (incl. $4M Wed)"
+    ],
+    [
+     "Avengers: Endgame",
+     "$60M"
+    ]
+   ],
+   "source": "Deadline, Dec 18"
+  },
+  {
+   "line": 6,
+   "type": "detail",
+   "img": "holland-bnd.jpg",
+   "pos": "50% 30%",
+   "header": "Why it <t>counts</t>",
+   "note": [
+    "Pure Thursday",
+    "Brand New Day's $72M included about $4M from Wednesday fan screenings. Doomsday's is Thursday alone."
+   ],
+   "source": "Deadline, CrowdLevels"
+  },
+  {
+   "line": 7,
+   "type": "story",
+   "n": 2,
+   "img": "doom-mask.jpg",
+   "pos": "50% 35%",
+   "pill": "Box office",
+   "headline": "<t>$101.3M</t> overseas on day one"
+  },
+  {
+   "line": 8,
+   "type": "detail",
+   "img": "sam.jpg",
+   "pos": "50% 35%",
+   "header": "Where it <t>opened big</t>",
+   "facts": [
+    [
+     "Markets",
+     "28"
+    ],
+    [
+     "China",
+     "$39.1M"
+    ],
+    [
+     "UK",
+     "$15.4M, all-time record"
+    ],
+    [
+     "Opened",
+     "Wed, Dec 16"
+    ]
+   ],
+   "source": "Deadline, Screen Daily"
+  },
+  {
+   "line": 9,
+   "type": "detail",
+   "img": "cb-doom.jpg",
+   "pos": "50% 35%",
+   "header": "A record in <t>India</t>",
+   "note": [
+    "Biggest Hollywood opening day ever",
+    "Ahead of Spider-Man: Brand New Day and Avengers: Endgame."
+   ],
+   "source": "Bollywood Hungama, Filmibeat"
+  },
+  {
+   "line": 10,
+   "type": "detail",
+   "img": "doom-smoke.jpg",
+   "pos": "50% 35%",
+   "header": "Fast in <t>Korea</t>",
+   "stat": [
+    "1M+",
+    "moviegoers in two days"
+   ],
+   "source": "KOBIS, via Star News"
+  },
+  {
+   "line": 11,
+   "type": "story",
+   "n": 3,
+   "img": "doom-arms.jpg",
+   "pos": "50% 35%",
+   "pill": "Reviews",
+   "headline": "Critics: <t>42%</t>. Lowest in the MCU"
+  },
+  {
+   "line": 12,
+   "type": "detail",
+   "img": "mckellen.jpg",
+   "pos": "50% 30%",
+   "header": "Critics vs <t>fans</t>",
+   "bars": [
+    [
+     "Critics (Tomatometer)",
+     42
+    ],
+    [
+     "Verified audience (Popcornmeter)",
+     85
+    ]
+   ],
+   "source": "Rotten Tomatoes, Dec 18"
+  },
+  {
+   "line": 13,
+   "type": "detail",
+   "img": "premiere.jpg",
+   "pos": "50% 35%",
+   "header": "Wall Street <t>weighs in</t>",
+   "quotes": [
+    [
+     "This much money and talent should have yielded a better result.",
+     "Doug Creutz, TD Cowen"
+    ],
+    [
+     "Pent-up fan demand likely overrides softer critic reviews.",
+     "Sean Diffley, Morgan Stanley"
+    ]
+   ],
+   "source": "Variety"
+  },
+  {
+   "line": 15,
+   "type": "story",
+   "n": 4,
+   "img": "russo-fan-event.jpg",
+   "pos": "50% 35%",
+   "pill": "The Russos",
+   "headline": "\"Not a <t>safe</t> movie\""
+  },
+  {
+   "line": 16,
+   "type": "detail",
+   "img": "sw-logo.jpg",
+   "pos": "50% 50%",
+   "header": "Joe Russo's <t>message</t>",
+   "quotes": [
+    [
+     "Phones away. No spoilers. Form your own opinions.",
+     "Joe Russo, on Instagram"
+    ]
+   ],
+   "source": "PA, MovieWeb"
+  },
+  {
+   "line": 17,
+   "type": "story",
+   "n": 5,
+   "img": "kimmel.jpg",
+   "pos": "50% 35%",
+   "pill": "Late night",
+   "headline": "Doom's accent came from a <t>hotel worker</t>"
+  },
+  {
+   "line": 18,
+   "type": "detail",
+   "img": "rdj-doom-tee.jpg",
+   "pos": "50% 30%",
+   "header": "Does he get a <t>credit</t>?",
+   "quotes": [
+    [
+     "Absolutely not.",
+     "Robert Downey Jr., on Jimmy Kimmel Live"
+    ]
+   ],
+   "source": "Parade"
+  },
+  {
+   "line": 19,
+   "type": "detail",
+   "img": "rdj-reading.png",
+   "pos": "50% 40%",
+   "header": "'Twas the Night Before <t>Doomsday</t>",
+   "names": [
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Paul Rudd",
+    "Pedro Pascal",
+    "Anthony Mackie",
+    "Simu Liu"
+   ],
+   "source": "The Tonight Show, via TheWrap"
+  },
+  {
+   "line": 20,
+   "type": "story",
+   "n": 6,
+   "img": "magneto.jpg",
+   "pos": "50% 30%",
+   "pill": "New clip",
+   "headline": "<t>Magneto</t> vs Doctor Doom"
+  },
+  {
+   "line": 21,
+   "type": "detail",
+   "img": "magneto-cb.png",
+   "pos": "50% 35%",
+   "header": "What they <t>said</t>",
+   "quotes": [
+    [
+     "I am not a man. I'm a mutant. And I will be your end.",
+     "Magneto"
+    ],
+    [
+     "Are you satiated, mutant?",
+     "Doctor Doom"
+    ]
+   ],
+   "source": "Marvel Studios, via ComicBook.com"
+  },
+  {
+   "line": 22,
+   "type": "story",
+   "n": 7,
+   "img": "nc-pose.jpg",
+   "pos": "50% 35%",
+   "pill": "Marvel Rivals",
+   "headline": "Nightcrawler's Doomsday skin is <t>free</t>"
+  },
+  {
+   "line": 23,
+   "type": "detail",
+   "img": "thor-drops.jpg",
+   "pos": "50% 40%",
+   "header": "What you can <t>get</t>",
+   "facts": [
+    [
+     "Nightcrawler costume",
+     "Free, missions by Jan 28"
+    ],
+    [
+     "Thor costume",
+     "Twitch/TikTok drop to Jan 8"
+    ]
+   ],
+   "source": "Marvel Rivals patch notes"
+  },
+  {
+   "line": 24,
+   "type": "detail",
+   "img": "tokon-split.jpg",
+   "pos": "50% 40%",
+   "header": "Marvel <t>T\u014dkon</t>",
+   "facts": [
+    [
+     "Doctor Doom",
+     "Classic & Legacy"
+    ],
+    [
+     "Carnage",
+     "King in Black"
+    ]
+   ],
+   "source": "Marvel T\u014dkon, EventHubs"
+  },
+  {
+   "line": 25,
+   "type": "story",
+   "n": 8,
+   "img": "cov-stegman.jpg",
+   "fit": "contain",
+   "pill": "Comics",
+   "headline": "John Walker is the new <t>Iron Patriot</t>"
+  },
+  {
+   "line": 26,
+   "type": "story",
+   "img": "tatum-gambit.jpg",
+   "pos": "50% 30%",
+   "pill": "Quick hits",
+   "headline": "Gambit's red eyes: <t>\"not relatable\"</t>"
+  },
+  {
+   "line": 27,
+   "type": "story",
+   "img": "cb-nwh.jpg",
+   "pos": "50% 35%",
+   "pill": "Quick hits",
+   "headline": "Garfield: <t>\"I'm not in this movie\"</t>"
+  },
+  {
+   "line": 28,
+   "type": "story",
+   "img": "cb-romijn.jpg",
+   "pos": "50% 30%",
+   "pill": "Quick hits",
+   "headline": "Romijn on the fake quote: <t>\"NOT TRUE\"</t>"
+  },
+  {
+   "line": 29,
+   "type": "story",
+   "img": "variety-bets.jpg",
+   "pos": "50% 35%",
+   "pill": "Quick hits",
+   "headline": "Doomsday plot bets <t>pulled</t>"
+  },
+  {
+   "line": 30,
+   "type": "outro",
+   "img": "assemble.jpg",
+   "question": "Critics or fans: who got <t>Doomsday</t> right?"
+  },
+  {
+   "line": 31,
+   "type": "end",
+   "img": "doom-teaser.jpg"
+  }
+ ]
+}
