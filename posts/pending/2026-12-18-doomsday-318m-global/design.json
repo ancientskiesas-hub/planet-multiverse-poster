@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Box office", "headline": "Doomsday hits <t>$318M worldwide</t> already", "img": "doom-stairs.jpg", "pos": "50% 40%"},
+ "slides": [
+  {"pill": "Box office", "headline": "<t>$318M</t> worldwide.<br>And it's only Friday.", "img": "doom-stairs.jpg", "pos": "50% 40%"},
+  {"pill": "The details", "headline": "<t>$243M</t> overseas + <t>$75M</t> previews", "sub": "Avengers: Doomsday has made $318.4M worldwide as of Friday morning, per Deadline: $243.4M overseas plus a record $75M in U.S. Thursday previews. China leads overseas with $53.4M (Boxoffice Pro).", "img": "wrap-rdj.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "A <t>$370M–$400M</t> record opening?", "sub": "Boxoffice Pro forecasts $370M–$400M for the U.S. weekend. The record: Brand New Day's $360M.", "img": "cast-photocall.jpg", "pos": "50% 25%"}
+ ]
+}
