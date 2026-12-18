@@ -1,0 +1,50 @@
+[
+ {
+  "line": 1,
+  "text": "Critics and fans can't agree on Avengers Doomsday.",
+  "start": 0.0,
+  "end": 3.17,
+  "heard": "Critics and fans can't agree on Avengers Doomsday.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 2,
+  "text": "On Rotten Tomatoes, the critics' score is forty-two percent. That's the lowest of all thirty-nine MCU movies.",
+  "start": 3.47,
+  "end": 10.54,
+  "heard": "on Rotten Tomatoes, the critics score is 42%. That's the lowest of all 39 MCU movies.",
+  "word_miss": 0.05
+ },
+ {
+  "line": 3,
+  "text": "But verified audiences gave it eighty-four percent on the Popcornmeter.",
+  "start": 10.84,
+  "end": 15.32,
+  "heard": "But verified audiences gave it 84% on the popcorn meter.",
+  "word_miss": 0.18
+ },
+ {
+  "line": 4,
+  "text": "That's a forty-two point gap, and Forbes and SlashFilm both called it out this week.",
+  "start": 15.62,
+  "end": 20.06,
+  "heard": "That's a 42 point gap, and Forbes and SlashFilm both called it out this week.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 5,
+  "text": "Before release, Joe Russo told fans this one was made for you.",
+  "start": 20.36,
+  "end": 24.38,
+  "heard": "Before release, Joe Russo told fans this one was made for you.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 6,
+  "text": "So who got it right, the critics or the fans? Tell me in the comments, and follow for more Marvel news.",
+  "start": 24.68,
+  "end": 30.7,
+  "heard": "So who got it right, the critics or the fans? Tell me in the comments and follow for more Marvel news.",
+  "word_miss": 0.0
+ }
+]
