@@ -1,5 +1,0 @@
-marvel1.html https://www.marvel.com/articles/comics/what-happened-when-doctor-doom-stole-the-silver-surfer-s-board
-marvel2.html https://www.marvel.com/comics/issue/13263
-marvel3.html https://www.marvel.com/comics/issue/13264
-wiki.html https://en.wikipedia.org/wiki/Silver_Surfer
-cbr.html https://www.cbr.com/search/?q=doom+silver+surfer+power+cosmic
