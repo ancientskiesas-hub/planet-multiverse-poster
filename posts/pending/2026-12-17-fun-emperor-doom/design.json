@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Doctor Doom once <t>ruled the world</t>",
+  "img": "throne.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Doom once <t>conquered the world</t>",
+   "img": "throne.jpg",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "Comics history",
+   "headline": "<t>Emperor Doom</t> (1987)",
+   "sub": "In Marvel's 1987 graphic novel by David Michelinie and Bob Hall, Doom amplifies the Purple Man's mind-control powers and bends the whole planet to his will. Only Wonder Man stays free.",
+   "img": "emperor-doom-1987.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Then he got <t>bored</t>",
+   "sub": "Peace and order everywhere, and Doom found total victory boring. Would a world run by Doom be better or worse?",
+   "img": "doom-classic.jpg",
+   "pos": "30% 30%"
+  }
+ ]
+}
