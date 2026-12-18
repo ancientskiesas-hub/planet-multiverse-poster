@@ -1,0 +1,91 @@
+Narration: 247.8 s, 31 lines in 8 parts
+Lines where Whisper heard something different (check by ear):
+  line 13 miss 17%: heard "Wall Street noticed the reviews. TV Cowan analyst Doug Croitz wrote that this much money and talent should have yielded a better result."
+
+--- p1 (from line 1) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 30 s; narration: 334 s for 34.4 s of audio
+voice match vs his reference: clone 0.946; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-9.29 miss 0%: Avengers Doomsday just set the all-time record for Thursday previews and critics gave it the lowest Rotten Tomatoes score of any MCU movie.
+  line 2 9.59-15.26 miss 0%: Both of those things happened in the same week. Welcome to This Week at Marvel, on Planet Multiverse.
+  line 3 15.56-26.22 miss 0%: Here's what we're covering. The preview record, a huge start around the world, critics vs fans, The Russos' answer, doom on late night TV, and more.
+  line 4 26.52-34.36 miss 4%: Let's start with the record. On Thursday night, Doomsday made more than $72 million in previews in the US, according to Deadline.
+total for standard: 364 s
+--- p2 (from line 5) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 30 s; narration: 318 s for 34.0 s of audio
+voice match vs his reference: clone 0.943; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-8.78 miss 9%: Deadline says the final number could reach 75 million. For comparison, Avengers Endgame made 60 million in previews back in 2019.
+  line 2 9.08-19.45 miss 0%: Spider-Man, brand new day, also made $72 million this summer, but $4 million of that came from Wednesday fan screenings. Doomsday's number is Thursday alone.
+  line 3 19.75-26.27 miss 5%: Overseas, Doomsday opened in 28 markets on Wednesday and made $101 million on day one.
+  line 4 26.57-34.02 miss 5%: China led with $39 million and the UK made $15 million, the biggest opening day the UK has ever had.
+total for standard: 349 s
+--- p3 (from line 9) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 22 s; narration: 261 s for 32.6 s of audio
+voice match vs his reference: clone 0.953; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-8.06 miss 0%: In India, it had the biggest opening day ever for a Hollywood movie, beating both Spider-Man, Brand New Day, and Avengers Endgame.
+  line 2 8.36-16.41 miss 0%: And in South Korea, Doomsday passed one million moviegoers in just two days, according to the country's official box office tracker.
+  line 3 16.71-25.32 miss 0%: Now for the strange part. On Rotten Tomatoes, critics have doomsday at 42%, the lowest of all 39 MCU movies.
+  line 4 25.62-32.65 miss 5%: but fans see it very differently. The verified audience score on Rotten Tovetos is sitting at around 85%.
+total for standard: 283 s
+--- p4 (from line 13) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 26 s; narration: 553 s for 33.3 s of audio
+voice match vs his reference: clone 0.944; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-7.82 miss 17%: Wall Street noticed the reviews. TV Cowan analyst Doug Croitz wrote that this much money and talent should have yielded a better result.
+  line 2 8.12-15.44 miss 6%: But Morgan Stanley's analysts disagreed, writing that pent-up fan demand likely overrides softer critic reviews.
+  line 3 15.74-24.44 miss 0%: The Russos answered back, too. In an Instagram video before a screening, Joe Russo said, Avengers, Doomsday is not a safe movie.
+  line 4 24.74-33.30 miss 0%: He asked fans to put their phones away, avoid spoilers, and form their own opinions. And he said, Secret Wars starts filming in three weeks.
+total for standard: 580 s
+--- p5 (from line 17) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 21 s; narration: 141 s for 29.2 s of audio
+voice match vs his reference: clone 0.942; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-8.41 miss 0%: Robert Downey Jr. hit late night TV. On Jimmy Kimmel Live, he said Doom's accent came from a Latvian hotel worker near the England shoot.
+  line 2 8.71-12.97 miss 0%: Kimmel asked if the man gets a credit, Downey's answer was simple, absolutely not.
+  line 3 13.27-20.67 miss 5%: Then on the Tonight Show, he tried to read, "'Twas the night before Christmas," and his doomsday co-stars kept crashing it.
+  line 4 20.97-29.20 miss 0%: Marvel also dropped a new clip of Magneto vs. Doom. When Doom calls him Old Man, Magneto says he's not a man, he's a mutant.
+total for standard: 162 s
+--- p6 (from line 21) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 28 s; narration: 200 s for 34.2 s of audio
+voice match vs his reference: clone 0.956; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-8.51 miss 0%: Magneto launches a giant metal projectile at him, Doom blocks it with a green magic shield, and then asks, are you satiated, mutant?
+  line 2 8.81-17.45 miss 8%: Gamers got some love too. In Marvel Rivals, Nightcrawler's doomsday costume is free if you finish the new event missions by January 28th.
+  line 3 17.75-25.08 miss 6%: and starting today, Thor's doomsday costume is a twitch and tiktok drop in Marvel Rivals until January 8th.
+  line 4 25.38-34.18 miss 4%: Over in Marvel Tocon, Fighting Souls, new costumes were announced for Doctor Doom and Carnage, a classic Doom look and a King in Black Carnage.
+total for standard: 229 s
+--- p7 (from line 25) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 27 s; narration: 305 s for 29.6 s of audio
+voice match vs his reference: clone 0.938; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-7.40 miss 0%: In the comics, Iron Man number 13 came out Wednesday and John Walker is the new Iron Patriot on Rhodey's new armored team.
+  line 2 7.70-15.95 miss 0%: a few quick hits before we go. Channing Tatum says Gambit's red comic book eyes were cut from Doomsday because they were called Not Relatable.
+  line 3 16.25-22.74 miss 0%: Andrew Garfield says he is not in doomsday. Then again, he denied being in no way home for months, too.
+  line 4 23.04-29.60 miss 5%: Rebecca Ramein shut down a fake quote about her mystique makeup and said her new costume is more comic book accurate.
+total for standard: 332 s
+--- p8 (from line 29) ---
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 26 s; narration: 195 s for 18.4 s of audio
+voice match vs his reference: clone 0.940; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-7.89 miss 0%: and a betting site pulled its doomsday plot bets because of possible leaks, leaving only the opening weekend box office bet.
+  line 2 8.19-12.02 miss 0%: So here's my question for you, critics or fans who got doomsday right?
+  line 3 12.32-18.41 miss 0%: Tell me in the comments, and subscribe to Planet Multiverse so you don't miss next week's This Week at Marvel.
+total for standard: 222 s

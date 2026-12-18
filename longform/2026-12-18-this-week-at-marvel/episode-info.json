@@ -1,0 +1,235 @@
+{
+ "seconds": 255.4,
+ "beats": [
+  {
+   "line": 1,
+   "type": "hook",
+   "t0": 0.0,
+   "t1": 10.04
+  },
+  {
+   "line": 2,
+   "type": "title",
+   "t0": 10.04,
+   "t1": 16.01
+  },
+  {
+   "line": 3,
+   "type": "rundown",
+   "t0": 16.01,
+   "t1": 26.970000000000002
+  },
+  {
+   "line": 4,
+   "type": "story",
+   "t0": 26.970000000000002,
+   "t1": 35.11
+  },
+  {
+   "line": 5,
+   "type": "detail",
+   "t0": 35.11,
+   "t1": 44.190000000000005
+  },
+  {
+   "line": 6,
+   "type": "detail",
+   "t0": 44.190000000000005,
+   "t1": 54.86
+  },
+  {
+   "line": 7,
+   "type": "story",
+   "t0": 54.86,
+   "t1": 61.68
+  },
+  {
+   "line": 8,
+   "type": "detail",
+   "t0": 61.68,
+   "t1": 69.43999999999998
+  },
+  {
+   "line": 9,
+   "type": "detail",
+   "t0": 69.43999999999998,
+   "t1": 77.79999999999998
+  },
+  {
+   "line": 10,
+   "type": "detail",
+   "t0": 77.79999999999998,
+   "t1": 86.14999999999999
+  },
+  {
+   "line": 11,
+   "type": "story",
+   "t0": 86.14999999999999,
+   "t1": 95.05999999999999
+  },
+  {
+   "line": 12,
+   "type": "detail",
+   "t0": 95.05999999999999,
+   "t1": 102.38
+  },
+  {
+   "line": 13,
+   "type": "detail",
+   "t0": 102.38,
+   "t1": 118.11999999999999
+  },
+  {
+   "line": 15,
+   "type": "story",
+   "t0": 118.11999999999999,
+   "t1": 127.11999999999999
+  },
+  {
+   "line": 16,
+   "type": "detail",
+   "t0": 127.11999999999999,
+   "t1": 135.98
+  },
+  {
+   "line": 17,
+   "type": "story",
+   "t0": 135.98,
+   "t1": 144.69
+  },
+  {
+   "line": 18,
+   "type": "detail",
+   "t0": 144.69,
+   "t1": 149.25
+  },
+  {
+   "line": 19,
+   "type": "detail",
+   "t0": 149.25,
+   "t1": 156.95
+  },
+  {
+   "line": 20,
+   "type": "story",
+   "t0": 156.95,
+   "t1": 165.48
+  },
+  {
+   "line": 21,
+   "type": "detail",
+   "t0": 165.48,
+   "t1": 174.29
+  },
+  {
+   "line": 22,
+   "type": "story",
+   "t0": 174.29,
+   "t1": 183.23
+  },
+  {
+   "line": 23,
+   "type": "detail",
+   "t0": 183.23,
+   "t1": 190.85999999999999
+  },
+  {
+   "line": 24,
+   "type": "detail",
+   "t0": 190.85999999999999,
+   "t1": 199.95999999999998
+  },
+  {
+   "line": 25,
+   "type": "story",
+   "t0": 199.95999999999998,
+   "t1": 207.66
+  },
+  {
+   "line": 26,
+   "type": "story",
+   "t0": 207.66,
+   "t1": 216.20999999999998
+  },
+  {
+   "line": 27,
+   "type": "story",
+   "t0": 216.20999999999998,
+   "t1": 223.0
+  },
+  {
+   "line": 28,
+   "type": "story",
+   "t0": 223.0,
+   "t1": 229.85
+  },
+  {
+   "line": 29,
+   "type": "story",
+   "t0": 229.85,
+   "t1": 238.04
+  },
+  {
+   "line": 30,
+   "type": "outro",
+   "t0": 238.04,
+   "t1": 242.17
+  },
+  {
+   "line": 31,
+   "type": "end",
+   "t0": 242.17,
+   "t1": 255.41
+  }
+ ],
+ "chapters": [
+  [
+   27,
+   "$72M+ in Thursday previews"
+  ],
+  [
+   55,
+   "$101.3M overseas on day one"
+  ],
+  [
+   86,
+   "Critics: 42%. Lowest in the MCU"
+  ],
+  [
+   118,
+   "\"Not a safe movie\""
+  ],
+  [
+   136,
+   "Doom's accent came from a hotel worker"
+  ],
+  [
+   157,
+   "Magneto vs Doctor Doom"
+  ],
+  [
+   174,
+   "Nightcrawler's Doomsday skin is free"
+  ],
+  [
+   200,
+   "John Walker is the new Iron Patriot"
+  ],
+  [
+   208,
+   "Gambit's red eyes: \"not relatable\""
+  ],
+  [
+   216,
+   "Garfield: \"I'm not in this movie\""
+  ],
+  [
+   223,
+   "Romijn on the fake quote: \"NOT TRUE\""
+  ],
+  [
+   230,
+   "Doomsday plot bets pulled"
+  ]
+ ]
+}

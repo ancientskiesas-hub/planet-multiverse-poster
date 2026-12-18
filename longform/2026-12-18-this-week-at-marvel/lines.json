@@ -1,0 +1,250 @@
+[
+ {
+  "line": 1,
+  "text": "Avengers: Doomsday just set the all time record for Thursday previews, and critics gave it the lowest Rotten Tomatoes score of any MCU movie.",
+  "start": 0.0,
+  "end": 9.29,
+  "heard": "Avengers Doomsday just set the all-time record for Thursday previews and critics gave it the lowest Rotten Tomatoes score of any MCU movie.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 2,
+  "text": "Both of those things happened in the same week. Welcome to This Week at Marvel, on Planet Multiverse.",
+  "start": 9.59,
+  "end": 15.26,
+  "heard": "Both of those things happened in the same week. Welcome to This Week at Marvel, on Planet Multiverse.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 3,
+  "text": "Here's what we're covering. The preview record, a huge start around the world, critics versus fans, the Russos' answer, Doom on late night TV, and more.",
+  "start": 15.56,
+  "end": 26.22,
+  "heard": "Here's what we're covering. The preview record, a huge start around the world, critics vs fans, The Russos' answer, doom on late night TV, and more.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 4,
+  "text": "Let's start with the record. On Thursday night, Doomsday made more than seventy two million dollars in previews in the US, according to Deadline.",
+  "start": 26.52,
+  "end": 34.36,
+  "heard": "Let's start with the record. On Thursday night, Doomsday made more than $72 million in previews in the US, according to Deadline.",
+  "word_miss": 0.04
+ },
+ {
+  "line": 5,
+  "text": "Deadline says the final number could reach seventy five million. For comparison, Avengers: Endgame made sixty million in previews back in twenty nineteen.",
+  "start": 34.66,
+  "end": 43.44,
+  "heard": "Deadline says the final number could reach 75 million. For comparison, Avengers Endgame made 60 million in previews back in 2019.",
+  "word_miss": 0.09
+ },
+ {
+  "line": 6,
+  "text": "Spider-Man: Brand New Day also made seventy two million this summer, but four million of that came from Wednesday fan screenings. Doomsday's number is Thursday alone.",
+  "start": 43.74,
+  "end": 54.11,
+  "heard": "Spider-Man, brand new day, also made $72 million this summer, but $4 million of that came from Wednesday fan screenings. Doomsday's number is Thursday alone.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 7,
+  "text": "Overseas, Doomsday opened in twenty eight markets on Wednesday and made one hundred one million dollars on day one.",
+  "start": 54.41,
+  "end": 60.93,
+  "heard": "Overseas, Doomsday opened in 28 markets on Wednesday and made $101 million on day one.",
+  "word_miss": 0.05
+ },
+ {
+  "line": 8,
+  "text": "China led with thirty nine million dollars, and the UK made fifteen million, the biggest opening day the UK has ever had.",
+  "start": 61.23,
+  "end": 68.68,
+  "heard": "China led with $39 million and the UK made $15 million, the biggest opening day the UK has ever had.",
+  "word_miss": 0.05
+ },
+ {
+  "line": 9,
+  "text": "In India, it had the biggest opening day ever for a Hollywood movie, beating both Spider-Man: Brand New Day and Avengers: Endgame.",
+  "start": 68.99,
+  "end": 77.05,
+  "heard": "In India, it had the biggest opening day ever for a Hollywood movie, beating both Spider-Man, Brand New Day, and Avengers Endgame.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 10,
+  "text": "And in South Korea, Doomsday passed one million moviegoers in just two days, according to the country's official box office tracker.",
+  "start": 77.35,
+  "end": 85.4,
+  "heard": "And in South Korea, Doomsday passed one million moviegoers in just two days, according to the country's official box office tracker.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 11,
+  "text": "Now for the strange part. On Rotten Tomatoes, critics have Doomsday at forty two percent, the lowest of all thirty nine MCU movies.",
+  "start": 85.7,
+  "end": 94.31,
+  "heard": "Now for the strange part. On Rotten Tomatoes, critics have doomsday at 42%, the lowest of all 39 MCU movies.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 12,
+  "text": "But fans see it very differently. The verified audience score on Rotten Tomatoes is sitting at around eighty five percent.",
+  "start": 94.61,
+  "end": 101.64,
+  "heard": "but fans see it very differently. The verified audience score on Rotten Tovetos is sitting at around 85%.",
+  "word_miss": 0.05
+ },
+ {
+  "line": 13,
+  "text": "Wall Street noticed the reviews. T D Cowen analyst Doug Creutz wrote that this much money and talent should have yielded a better result.",
+  "start": 101.93,
+  "end": 109.75,
+  "heard": "Wall Street noticed the reviews. TV Cowan analyst Doug Croitz wrote that this much money and talent should have yielded a better result.",
+  "word_miss": 0.17
+ },
+ {
+  "line": 14,
+  "text": "But Morgan Stanley's analyst disagreed, writing that pent up fan demand likely overrides softer critic reviews.",
+  "start": 110.05,
+  "end": 117.37,
+  "heard": "But Morgan Stanley's analysts disagreed, writing that pent-up fan demand likely overrides softer critic reviews.",
+  "word_miss": 0.06
+ },
+ {
+  "line": 15,
+  "text": "The Russos answered back too. In an Instagram video before a screening, Joe Russo said Avengers: Doomsday is not a safe movie.",
+  "start": 117.67,
+  "end": 126.37,
+  "heard": "The Russos answered back, too. In an Instagram video before a screening, Joe Russo said, Avengers, Doomsday is not a safe movie.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 16,
+  "text": "He asked fans to put their phones away, avoid spoilers, and form their own opinions. And he said Secret Wars starts filming in three weeks.",
+  "start": 126.67,
+  "end": 135.23,
+  "heard": "He asked fans to put their phones away, avoid spoilers, and form their own opinions. And he said, Secret Wars starts filming in three weeks.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 17,
+  "text": "Robert Downey Junior hit late night TV. On Jimmy Kimmel Live, he said Doom's accent came from a Latvian hotel worker near the England shoot.",
+  "start": 135.53,
+  "end": 143.94,
+  "heard": "Robert Downey Jr. hit late night TV. On Jimmy Kimmel Live, he said Doom's accent came from a Latvian hotel worker near the England shoot.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 18,
+  "text": "Kimmel asked if the man gets a credit. Downey's answer was simple. Absolutely not.",
+  "start": 144.24,
+  "end": 148.5,
+  "heard": "Kimmel asked if the man gets a credit, Downey's answer was simple, absolutely not.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 19,
+  "text": "Then on The Tonight Show, he tried to read Twas the Night Before Christmas, and his Doomsday co-stars kept crashing it.",
+  "start": 148.8,
+  "end": 156.2,
+  "heard": "Then on the Tonight Show, he tried to read, \"'Twas the night before Christmas,\" and his doomsday co-stars kept crashing it.",
+  "word_miss": 0.05
+ },
+ {
+  "line": 20,
+  "text": "Marvel also dropped a new clip of Magneto versus Doom. When Doom calls him old man, Magneto says he's not a man, he's a mutant.",
+  "start": 156.5,
+  "end": 164.73,
+  "heard": "Marvel also dropped a new clip of Magneto vs. Doom. When Doom calls him Old Man, Magneto says he's not a man, he's a mutant.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 21,
+  "text": "Magneto launches a giant metal projectile at him, Doom blocks it with a green magic shield, and then asks, are you satiated, mutant?",
+  "start": 165.03,
+  "end": 173.54,
+  "heard": "Magneto launches a giant metal projectile at him, Doom blocks it with a green magic shield, and then asks, are you satiated, mutant?",
+  "word_miss": 0.0
+ },
+ {
+  "line": 22,
+  "text": "Gamers got some love too. In Marvel Rivals, Nightcrawler's Doomsday costume is free if you finish the new event missions by January twenty eighth.",
+  "start": 173.84,
+  "end": 182.48,
+  "heard": "Gamers got some love too. In Marvel Rivals, Nightcrawler's doomsday costume is free if you finish the new event missions by January 28th.",
+  "word_miss": 0.08
+ },
+ {
+  "line": 23,
+  "text": "And starting today, Thor's Doomsday costume is a Twitch and TikTok drop in Marvel Rivals, until January eighth.",
+  "start": 182.78,
+  "end": 190.11,
+  "heard": "and starting today, Thor's doomsday costume is a twitch and tiktok drop in Marvel Rivals until January 8th.",
+  "word_miss": 0.06
+ },
+ {
+  "line": 24,
+  "text": "Over in Marvel Tokon: Fighting Souls, new costumes were announced for Doctor Doom and Carnage, a classic Doom look and a King in Black Carnage.",
+  "start": 190.41,
+  "end": 199.21,
+  "heard": "Over in Marvel Tocon, Fighting Souls, new costumes were announced for Doctor Doom and Carnage, a classic Doom look and a King in Black Carnage.",
+  "word_miss": 0.04
+ },
+ {
+  "line": 25,
+  "text": "In the comics, Iron Man number thirteen came out Wednesday, and John Walker is the new Iron Patriot on Rhodey's new armored team.",
+  "start": 199.51,
+  "end": 206.91,
+  "heard": "In the comics, Iron Man number 13 came out Wednesday and John Walker is the new Iron Patriot on Rhodey's new armored team.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 26,
+  "text": "A few quick hits before we go. Channing Tatum says Gambit's red comic book eyes were cut from Doomsday, because they were called not relatable.",
+  "start": 207.21,
+  "end": 215.46,
+  "heard": "a few quick hits before we go. Channing Tatum says Gambit's red comic book eyes were cut from Doomsday because they were called Not Relatable.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 27,
+  "text": "Andrew Garfield says he is not in Doomsday. Then again, he denied being in No Way Home for months too.",
+  "start": 215.76,
+  "end": 222.25,
+  "heard": "Andrew Garfield says he is not in doomsday. Then again, he denied being in no way home for months, too.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 28,
+  "text": "Rebecca Romijn shut down a fake quote about her Mystique makeup, and said her new costume is more comic book accurate.",
+  "start": 222.55,
+  "end": 229.11,
+  "heard": "Rebecca Ramein shut down a fake quote about her mystique makeup and said her new costume is more comic book accurate.",
+  "word_miss": 0.05
+ },
+ {
+  "line": 29,
+  "text": "And a betting site pulled its Doomsday plot bets because of possible leaks, leaving only the opening weekend box office bet.",
+  "start": 229.4,
+  "end": 237.29,
+  "heard": "and a betting site pulled its doomsday plot bets because of possible leaks, leaving only the opening weekend box office bet.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 30,
+  "text": "So here's my question for you. Critics or fans, who got Doomsday right?",
+  "start": 237.59,
+  "end": 241.42,
+  "heard": "So here's my question for you, critics or fans who got doomsday right?",
+  "word_miss": 0.0
+ },
+ {
+  "line": 31,
+  "text": "Tell me in the comments, and subscribe to Planet Multiverse so you don't miss next week's This Week at Marvel.",
+  "start": 241.72,
+  "end": 247.81,
+  "heard": "Tell me in the comments, and subscribe to Planet Multiverse so you don't miss next week's This Week at Marvel.",
+  "word_miss": 0.0
+ }
+]
