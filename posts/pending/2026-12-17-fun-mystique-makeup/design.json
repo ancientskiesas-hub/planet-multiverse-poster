@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Mystique took <t>nine hours</t> in the makeup chair",
+  "img": "x2-mystique.jpg",
+  "pos": "50% 35%"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Becoming Mystique took <t>nine hours</t> a day",
+   "img": "x2-mystique.jpg",
+   "pos": "52% 40%"
+  },
+  {
+   "pill": "Behind the scenes",
+   "headline": "\"Nine hours <t>every day</t>\"",
+   "sub": "Rebecca Romijn says her Mystique look on the original X-Men films took nine hours a day: full-body blue paint plus prosthetics. She told GamesRadar it put her \"in the perfect headspace to play somebody like Mystique.\"",
+   "img": "doomsday-mystique.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Back in <t>Doomsday</t>, and faster",
+   "sub": "This time the process was quicker. \"They were no longer interested in waiting for actors to be processed, so it was much faster,\" she told EW. Could you sit through nine hours?",
+   "img": "doomsday-poster.jpg",
+   "fit": "contain"
+  }
+ ]
+}
