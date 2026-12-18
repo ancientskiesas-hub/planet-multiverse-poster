@@ -1,0 +1,13 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 23 s; narration: 264 s for 36.8 s of audio
+voice match vs his reference: clone 0.947; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-4.84 miss 0%: Avengers Doomsday just broke the all-time record for previews in the U.S.
+  line 2 5.14-11.10 miss 7%: It made more than $72 million from Thursday previews alone, according to Deadline.
+  line 3 11.40-14.88 miss 0%: and sources say the final number could reach 75 million.
+  line 4 15.19-23.33 miss 0%: The old record was Spider-Man Brand New Day at $72 million, but that number included $4 million from Wednesday fan screenings.
+  line 5 23.63-27.63 miss 22%: Avengers Endgame made 60 million back in 2019.
+  line 6 27.93-36.81 miss 0%: Next up is brand new day's $360 million dollar opening weekend. Can Doom beat it? Tell me in the comments and follow for more Marvel News.
+total for standard: 288 s
+

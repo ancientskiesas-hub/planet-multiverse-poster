@@ -1,0 +1,50 @@
+[
+ {
+  "line": 1,
+  "text": "Avengers Doomsday just broke the all-time record for previews in the U.S.",
+  "start": 0.0,
+  "end": 4.84,
+  "heard": "Avengers Doomsday just broke the all-time record for previews in the U.S.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 2,
+  "text": "It made more than seventy-two million dollars from Thursday previews alone, according to Deadline.",
+  "start": 5.14,
+  "end": 11.1,
+  "heard": "It made more than $72 million from Thursday previews alone, according to Deadline.",
+  "word_miss": 0.07
+ },
+ {
+  "line": 3,
+  "text": "And sources say the final number could reach seventy-five million.",
+  "start": 11.4,
+  "end": 14.88,
+  "heard": "and sources say the final number could reach 75 million.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 4,
+  "text": "The old record was Spider-Man Brand New Day, at seventy-two million. But that number included four million from Wednesday fan screenings.",
+  "start": 15.19,
+  "end": 23.33,
+  "heard": "The old record was Spider-Man Brand New Day at $72 million, but that number included $4 million from Wednesday fan screenings.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 5,
+  "text": "Avengers Endgame made sixty million back in twenty nineteen.",
+  "start": 23.63,
+  "end": 27.63,
+  "heard": "Avengers Endgame made 60 million back in 2019.",
+  "word_miss": 0.22
+ },
+ {
+  "line": 6,
+  "text": "Next up is Brand New Day's three hundred sixty million dollar opening weekend. Can Doom beat it? Tell me in the comments, and follow for more Marvel news.",
+  "start": 27.93,
+  "end": 36.81,
+  "heard": "Next up is brand new day's $360 million dollar opening weekend. Can Doom beat it? Tell me in the comments and follow for more Marvel News.",
+  "word_miss": 0.0
+ }
+]
