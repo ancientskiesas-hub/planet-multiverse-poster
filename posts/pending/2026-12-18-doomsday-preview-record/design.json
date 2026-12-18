@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Box office", "headline": "Doomsday takes the <t>all-time preview record</t>", "img": "doom-teaser.jpg", "pos": "50% 35%"},
+ "slides": [
+  {"pill": "Box office", "headline": "<t>$72M+</t> in previews.<br><t>A new record.</t>", "img": "doomsday-poster.jpg", "pos": "50% 30%"},
+  {"pill": "The details", "headline": "From <t>Thursday alone</t>", "sub": "Avengers: Doomsday made $72M+ in U.S. Thursday previews, per Deadline, with sources saying it could reach $75M. Spider-Man: Brand New Day's $72M record included $4M from Wednesday fan screenings. Endgame made $60M.", "img": "team.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Can it beat Brand New Day's <t>$360M opening?</t>", "sub": "Avengers: Doomsday opens everywhere today, December 18.", "img": "throne.jpg", "pos": "50% 40%"}
+ ]
+}
