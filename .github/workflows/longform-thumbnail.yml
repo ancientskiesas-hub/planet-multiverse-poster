@@ -1,0 +1,47 @@
+# Sets the custom thumbnail (thumbnail.jpg) on an uploaded This Week at Marvel episode.
+# Run it only after Matthew says yes to that thumbnail.
+name: Set This Week at Marvel thumbnail
+
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "Episode folder, e.g. longform/2026-12-18-this-week-at-marvel"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  thumbnail:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check folder
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          case "$FOLDER" in longform/*) ;; *) echo "folder must be under longform/"; exit 1;; esac
+          case "$FOLDER" in *..*) echo "bad folder"; exit 1;; esac
+          test -f "$FOLDER/uploaded.json" && test -f "$FOLDER/thumbnail.jpg"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Set thumbnail
+        env:
+          FOLDER: ${{ inputs.folder }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python tools/set_thumbnail.py "$FOLDER"
+      - name: Save result
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          git config user.name pm-poster
+          git config user.email pm-poster@users.noreply.github.com
+          git add "$FOLDER/thumbnail-set.json"
+          git commit -m "Thumbnail set: $FOLDER"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done

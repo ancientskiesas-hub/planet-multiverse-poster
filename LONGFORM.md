@@ -55,3 +55,5 @@ A scheduled Claude run builds the week's episode and sends it to Matthew to revi
 
 ## Posting an episode (YouTube only)
 Only after Matthew says yes to that episode: put `episode.mp4` and `youtube.json` (publish_at in UTC, title, description with hashtags at the end, tags) in its folder, push, then run the **Upload This Week at Marvel** action (`longform-upload.yml`, input `folder`). It uploads private with YouTube's own scheduled time and writes `uploaded.json` (never uploads twice). Until Google audits the app, YouTube may keep API uploads private, so tell Matthew to check the video in YouTube Studio at the slot time and switch it to Public if needed, and that he can add his thumbnail there. First one: the Dec 16 sample, https://youtu.be/9F3H9YGZ1XI, scheduled 7 PM CT Dec 16.
+
+Thumbnail: Matthew makes a background in Gemini (no characters or logos) from a prompt we give him; we add a Marvel cutout and the words, show him, and only after his yes put it in the folder as `thumbnail.jpg` (16:9, under 2 MB) and run the **Set This Week at Marvel thumbnail** action (`longform-thumbnail.yml`, input `folder`). First one: Dec 18.
