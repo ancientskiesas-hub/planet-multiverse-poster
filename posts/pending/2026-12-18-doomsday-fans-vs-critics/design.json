@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Reactions", "headline": "Critics: <t>42%</t>. Fans: <t>84%</t>.", "img": "forbes.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Reactions", "headline": "Critics say <t>42%</t>.<br>Fans say <t>84%</t>.", "img": "forbes.jpg", "pos": "50% 25%"},
+  {"pill": "The details", "headline": "A <t>42-point</t> gap", "sub": "Avengers: Doomsday has an 84% verified audience score on Rotten Tomatoes' Popcornmeter, while its critics' score sits at 42%, the lowest of all 39 MCU movies. Forbes, SlashFilm and TheGamer all flagged the split.", "img": "team.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Who got it <t>right?</t>", "sub": "Seen Doomsday yet? Critics or fans?", "img": "throne.jpg", "pos": "50% 40%"}
+ ]
+}

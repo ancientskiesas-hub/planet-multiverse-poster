@@ -3228,5 +3228,34 @@
     "date": "2026-12-18",
     "offered": "2026-12-18T13:34:28Z",
     "auto_approved": "2026-12-18T14:05:56Z"
+  },
+  {
+    "slug": "2026-12-18-doomsday-fans-vs-critics",
+    "title": "Doomsday critics vs fans: Rotten Tomatoes critics 42% (lowest of 39 MCU films) vs 84% verified audience Popcornmeter, 42-point gap (Forbes, SlashFilm, TheGamer, Fiction Horizon)",
+    "source_url": "https://www.forbes.com/sites/timlammers/2026/12/17/avengers-doomsday-rotten-tomatoes-audience-score-comes-in-much-higher-than-critics-score/",
+    "status": "offered",
+    "date": "2026-12-18",
+    "offered": "2026-12-18T14:37:55Z"
+  },
+  {
+    "slug": "2026-12-18-doomsday-stewart-credits-tribute",
+    "title": "Doomsday credits dedication to Patrick Stewart (not offered: death story, per Matthew's rule)",
+    "source_url": "https://www.soapcentral.com/entertainment/avengers-doomsday-credits-slips-patrick-stewart-tribute-major-secret-wars-clue",
+    "status": "skipped",
+    "date": "2026-12-18"
+  },
+  {
+    "slug": "2026-12-18-russos-rewatch-secret-wars",
+    "title": "GamesRadar: Russos discover something for Secret Wars every time they rewatch Doomsday (not offered: recycled Variety quote, weak)",
+    "source_url": "https://www.gamesradar.com/entertainment/marvel-movies/the-russos-discover-something-to-help-with-secret-wars-every-time-they-rewatch-avengers-doomsday/",
+    "status": "skipped",
+    "date": "2026-12-18"
+  },
+  {
+    "slug": "2026-12-18-doomsday-philippines-opening",
+    "title": "GMA: Doomsday biggest 2026 opening day in Philippines, 2nd all-time after Endgame (not offered: minor market)",
+    "source_url": "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/1013033/avengers-doomsday-scores-biggest-opening-day-of-2026-in-philippine-cinemas/story/",
+    "status": "skipped",
+    "date": "2026-12-18"
   }
 ]
