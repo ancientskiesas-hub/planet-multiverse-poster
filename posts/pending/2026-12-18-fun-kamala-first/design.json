@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Fun fact",
+  "headline": "Kamala Khan <t>made Marvel history</t>",
+  "img": "kamala-series.jpg",
+  "pos": "55% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun fact",
+   "headline": "Marvel's first Muslim hero to <t>headline her own series</t>",
+   "img": "ms-marvel-1.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "A Jersey City teen who <t>took Carol's name</t>",
+   "sub": "Kamala Khan, a 16-year-old Pakistani-American from Jersey City, cameoed in Captain Marvel #14 (2013), then got her own Ms. Marvel series in February 2014. She was created by Sana Amanat, Stephen Wacker, G. Willow Wilson, Adrian Alphona and Jamie McKelvie.",
+   "img": "kamala-series.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Now she's in <t>Avengers: Doomsday</t>",
+   "sub": "Marvel confirmed Iman Vellani's return on Dec 10. Doomsday is in theaters now. Hyped to see her?",
+   "img": "vellani-chair.jpg",
+   "fit": "contain"
+  }
+ ]
+}
