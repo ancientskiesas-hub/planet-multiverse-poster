@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Marvel's boss said <t>people hate spiders</t>", "img": "covers.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "Spider-Man was almost <t>never born</t>", "img": "covers.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "He debuted in a <t>dying comic</t>", "sub": "Publisher Martin Goodman's objections, as Stan Lee recalled them: people hate spiders, teenagers can only be sidekicks, and a hero shouldn't have so many problems. With Amazing Fantasy already being cancelled, Lee and Steve Ditko got to put Spider-Man in its last issue, #15 (August 1962).", "img": "uncle-ben.jpg", "fit": "contain"},
+  {"pill": "The payoff", "headline": "It became one of Marvel's <t>best sellers</t>", "sub": "Sales were so strong that The Amazing Spider-Man #1 followed seven months later. In 2021, a CGC 9.6 copy of Amazing Fantasy #15 sold for $3.6 million at Heritage Auctions.", "img": "shy.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Best <t>Spider-Man</t> of all time?", "sub": "Tobey, Andrew or Tom? Tell us below.", "img": "holland.jpg"}
+ ]
+}
