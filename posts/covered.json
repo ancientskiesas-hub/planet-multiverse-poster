@@ -3498,8 +3498,24 @@
   "slug": "2026-12-19-fun-beast-gray",
   "title": "FUN FACT: Beast debuted furless in X-Men #1 (1963); went furry with gray fur in Amazing Adventures #11 (1972, Conway/Sutton) after testing a serum on himself; later recolored blue; Grammer in Last Stand + Doomsday (GamesRadar, Bleeding Cool, iFanboy)",
   "source_url": "https://uk.news.yahoo.com/comic-book-history-hank-mccoy-141930965.html",
-  "status": "approved", "auto_approved": "2026-12-19T17:15:46Z",
+  "status": "approved",
+  "auto_approved": "2026-12-19T17:15:46Z",
   "date": "2026-12-19",
   "offered": "2026-12-19T16:43:49Z"
+ },
+ {
+  "slug": "2026-12-19-fun-ff1-justice-league",
+  "title": "FUN FACT: Fantastic Four #1 was Marvel's answer to DC's Justice League; Goodman told Lee to make a team; Lee ready to quit, Joan encouraged him; Lee/Kirby, on sale Aug 8, 1961 (Marvel.com, History, Nerdist, Wikipedia)",
+  "source_url": "https://www.history.com/articles/fantastic-four-marvel-stan-lee-space-race",
+  "status": "offered",
+  "date": "2026-12-19",
+  "offered": "2026-12-19T17:43:53Z"
+ },
+ {
+  "slug": "2026-12-19-vulture-doomsday-messy-production",
+  "title": "Vulture/LADbible: anonymous insiders say Doomsday shot without finished script, stars 'twiddling their thumbs' (not offered: unfinished-script angle months old, Vulture original unreadable, anonymous)",
+  "source_url": "https://www.ladbible.com/entertainment/film/marvel-avengers-doomsday-script-chaos-messy-543475-20261219",
+  "status": "skipped",
+  "date": "2026-12-19"
  }
 ]

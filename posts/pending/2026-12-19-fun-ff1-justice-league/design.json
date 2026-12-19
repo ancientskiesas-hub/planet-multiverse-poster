@@ -1,0 +1,37 @@
+{
+ "x": {
+  "pill": "Fun fact",
+  "headline": "Marvel made the FF <t>to answer DC</t>",
+  "img": "ff1-cover.jpg",
+  "pos": "center"
+ },
+ "slides": [
+  {
+   "pill": "Fun fact",
+   "headline": "The Fantastic Four exist because of <t>DC's Justice League</t>",
+   "img": "ff1-cover.jpg",
+   "pos": "center"
+  },
+  {
+   "pill": "The details",
+   "headline": "Publisher Martin Goodman <t>wanted a team</t>",
+   "sub": "Goodman noticed DC's Justice League of America was selling well and told editor Stan Lee to create a superhero team. Lee and Jack Kirby's Fantastic Four #1 went on sale August 8, 1961.",
+   "img": "ff-header.jpg",
+   "pos": "center"
+  },
+  {
+   "pill": "The twist",
+   "headline": "Stan Lee was <t>ready to quit</t> comics",
+   "sub": "With his wife Joan's encouragement, he wrote the kind of story he wanted to write. The book was a hit, and Lee stayed in comics.",
+   "img": "ff4.jpg",
+   "pos": "center"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Who's the <t>best</t> of the four?",
+   "sub": "65 years later, the Fantastic Four are in Avengers: Doomsday, in theaters now.",
+   "img": "doomsday-poster.jpg",
+   "fit": "contain"
+  }
+ ]
+}
