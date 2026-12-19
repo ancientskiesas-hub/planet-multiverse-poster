@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Black Panther was almost the <t>Coal Tiger</t>", "img": "ff52.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "Black Panther was almost the <t>Coal Tiger</t>", "img": "ff52.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "Kirby's first design had <t>yellow stripes</t>", "sub": "Jack Kirby's original watercolor design, called the Coal Tiger, had a yellow striped costume, a cape and no mask. The character debuted instead as the Black Panther in Fantastic Four #52 (July 1966), by Stan Lee and Jack Kirby.", "img": "coal.jpg", "fit": "contain"},
+  {"pill": "The twist", "headline": "The comic name <t>came first</t>", "sub": "He was Marvel's first Black superhero. The Black Panther Party was founded in October 1966, a few months after his debut. In the early '70s Marvel briefly renamed him the Black Leopard, but it didn't stick.", "img": "panther.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Coal Tiger or <t>Black Panther</t>?", "sub": "Would the original name have worked? Tell us below.", "img": "earlycover.jpg", "fit": "contain"}
+ ]
+}
