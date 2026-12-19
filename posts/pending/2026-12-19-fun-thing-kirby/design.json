@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Fun fact",
+  "headline": "Kirby said <t>the Thing</t> was really him",
+  "img": "thing-header.jpg",
+  "pos": "50% 40%"
+ },
+ "slides": [
+  {
+   "pill": "Fun fact",
+   "headline": "Jack Kirby said <t>the Thing</t> was really him",
+   "img": "thing-cbr.jpg",
+   "pos": "60% 70%"
+  },
+  {
+   "pill": "The details",
+   "headline": "“The Thing is <t>really Jack Kirby</t>”",
+   "sub": "Kirby co-created Ben Grimm with Stan Lee in Fantastic Four #1 (1961). Ben's tough Yancy Street echoes Delancey Street on New York's Lower East Side, where Kirby grew up. That corner is now co-named Jack Kirby Way.",
+   "img": "kirby-1973.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Is Ben Grimm the <t>heart</t> of the Fantastic Four?",
+   "sub": "Ebon Moss-Bachrach plays him in the MCU, and he's back in Avengers: Doomsday, in theaters now.",
+   "img": "thing-header.jpg",
+   "pos": "50% 50%"
+  }
+ ]
+}
