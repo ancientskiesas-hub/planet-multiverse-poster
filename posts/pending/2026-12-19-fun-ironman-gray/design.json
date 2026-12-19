@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Fun fact",
+  "headline": "Iron Man's first armor was <t>gray</t>",
+  "img": "cbr-history.jpg",
+  "pos": "center 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun fact",
+   "headline": "Iron Man's first armor was <t>gray</t>",
+   "img": "cbr-history.jpg",
+   "pos": "center 20%"
+  },
+  {
+   "pill": "The details",
+   "headline": "Too scary, so he <t>painted it gold</t>",
+   "sub": "Iron Man debuted in Tales of Suspense #39 (1963) in a bulky gray suit. One issue later, in #40, people found the armor frightening, so Tony Stark covered it in gold paint.",
+   "img": "cbr-gold.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Gray, gold or <t>red and gold</t>?",
+   "sub": "Tales of Suspense #48 (1963) traded the heavy shell for a lighter red-and-gold suit, drawn by Steve Ditko.",
+   "img": "cbr-tos85.jpg",
+   "pos": "30% center"
+  }
+ ]
+}
