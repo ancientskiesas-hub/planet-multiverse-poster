@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Box office", "headline": "Doomsday sets the <t>biggest opening day ever</t>", "img": "thor.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Box office", "headline": "<t>$175M+</t> in one day.<br>A new all-time record.", "img": "thor.jpg", "pos": "45% 30%"},
+  {"pill": "The details", "headline": "<t>$100M</t> Friday + <t>$75M</t> previews", "sub": "Avengers: Doomsday made about $100M on Friday plus a record $75M from Thursday previews, per Deadline. That's at least $175M for its first day, ahead of Spider-Man: Brand New Day's $169.8M all-time opening-day record. Sources expect $180M–$190M once final numbers are in.", "img": "throne-room.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Will Doom take the <t>$360M</t> weekend record?", "sub": "Deadline projects a $360M–$380M U.S. opening at 4,020 theaters. Brand New Day holds the record at $360M.", "img": "doom-hood.jpg", "pos": "50% 25%"}
+ ]
+}
