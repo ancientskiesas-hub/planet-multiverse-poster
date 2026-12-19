@@ -1,0 +1,6 @@
+cover-m.jpg https://www.goethe.de/resources/files/jpg932/hulk-1-cover-formatkey-jpg-default-m.jpg
+cover-l.jpg https://www.goethe.de/resources/files/jpg932/hulk-1-cover-formatkey-jpg-default.jpg
+panel-m.jpg https://www.goethe.de/resources/files/jpg931/tih1-001-panel-sample-5-formatkey-jpg-default-m.jpg
+panel-l.jpg https://www.goethe.de/resources/files/jpg931/tih1-001-panel-sample-5-formatkey-jpg-default.jpg
+german.jpg https://www.goethe.de/resources/files/jpg931/41639323731_dc38677c99_k-formatkey-jpg-w983m.jpg
+og376.png https://www.goethe.de/resources/files/png78/hulk-formatkey-png-default.png
