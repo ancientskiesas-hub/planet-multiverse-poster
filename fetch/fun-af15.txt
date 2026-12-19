@@ -1,0 +1,5 @@
+covers.jpg https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/12/covers-1.jpg
+og.png https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/12/amazing-fantasy-trivia-facts-spiderman-first-comic.png
+uncle-ben.jpg https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/12/uncle-ben.jpg
+asm1.jpg https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/12/standalone.jpg
+shy.jpg https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/12/6b02d33ebc8cb25faaf2f916bc53f889.-SX1600-QL80-TTD-.jpg
