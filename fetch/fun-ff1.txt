@@ -1,0 +1,5 @@
+ff1-cover.jpg https://comicbook.com/wp-content/uploads/sites/4/2026/07/Fantastic-Four-1.jpg
+ff-header.jpg https://comicbook.com/wp-content/uploads/sites/4/2026/04/The-Fantastic-Four.jpg
+ff4.jpg https://comicbook.com/wp-content/uploads/sites/4/2026/07/Fantastic-Four-4.jpg
+ff49.jpg https://comicbook.com/wp-content/uploads/sites/4/2026/07/Fantastic-Four-49.jpg
+fs-poster.jpg https://upload.wikimedia.org/wikipedia/en/1/13/The_Fantastic_Four_First_Steps_poster.jpg
