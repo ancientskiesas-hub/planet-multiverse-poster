@@ -12,7 +12,8 @@
       "badge": "#1",
       "pill": "BOX OFFICE",
       "headline": "The <t>biggest opening day</t> ever",
-      "line": 1
+      "line": 1,
+      "dur": 5.64
     },
     {
       "type": "text",
@@ -22,7 +23,8 @@
       "pill": "FRIDAY",
       "headline": "About <t>$100M</t> on Friday",
       "sub": "Per Deadline.",
-      "line": 2
+      "line": 2,
+      "dur": 4.36
     },
     {
       "type": "text",
@@ -32,7 +34,8 @@
       "pill": "DAY ONE",
       "headline": "+ a record <t>$75M</t> in previews",
       "sub": "That's at least $175M for its first day.",
-      "line": 3
+      "line": 3,
+      "dur": 6.97
     },
     {
       "type": "text",
@@ -41,7 +44,8 @@
       "pill": "THE OLD RECORD",
       "headline": "Brand New Day: <t>$169.8M</t>",
       "sub": "Spider-Man's all-time opening-day record.",
-      "line": 4
+      "line": 4,
+      "dur": 5.69
     },
     {
       "type": "text",
@@ -51,7 +55,8 @@
       "pill": "THE FINAL NUMBER",
       "headline": "Could land at <t>$180M–$190M</t>",
       "sub": "What sources expect, per Deadline.",
-      "line": 5
+      "line": 5,
+      "dur": 5.61
     },
     {
       "type": "poll",
@@ -68,7 +73,8 @@
         "#2ee0c4",
         "#ff4d5a"
       ],
-      "line": 6
+      "line": 6,
+      "dur": 12.74
     }
   ],
   "yt_title": "Avengers: Doomsday Just Had the Biggest Opening Day Ever",
@@ -85,5 +91,6 @@
     "Marvel",
     "MCU"
   ],
-  "reel_caption": "Avengers: Doomsday just had the BIGGEST opening day in U.S. box office history. 🔥\n\nPer Deadline, it made about $100M on Friday. Add the record $75M from Thursday previews and that's at least $175M for day one, ahead of Spider-Man: Brand New Day's $169.8M record. Sources expect the final number to land between $180M and $190M.\n\nNext: a projected $360M–$380M weekend vs. Brand New Day's $360M record.\n\nWill Doom take it? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: Deadline\n\n#AvengersDoomsday #DoctorDoom #RobertDowneyJr #Avengers #Marvel #MCU #MarvelStudios #BoxOffice"
+  "reel_caption": "Avengers: Doomsday just had the BIGGEST opening day in U.S. box office history. 🔥\n\nPer Deadline, it made about $100M on Friday. Add the record $75M from Thursday previews and that's at least $175M for day one, ahead of Spider-Man: Brand New Day's $169.8M record. Sources expect the final number to land between $180M and $190M.\n\nNext: a projected $360M–$380M weekend vs. Brand New Day's $360M record.\n\nWill Doom take it? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: Deadline\n\n#AvengersDoomsday #DoctorDoom #RobertDowneyJr #Avengers #Marvel #MCU #MarvelStudios #BoxOffice",
+  "voiceover": "vo-standard.wav"
 }

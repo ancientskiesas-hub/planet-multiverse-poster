@@ -1,0 +1,50 @@
+[
+ {
+  "line": 1,
+  "text": "Avengers Doomsday just had the biggest opening day in U.S. box office history.",
+  "start": 0.0,
+  "end": 5.09,
+  "heard": "Avengers Doomsday just had the biggest opening day in US box office history.",
+  "word_miss": 0.14
+ },
+ {
+  "line": 2,
+  "text": "According to Deadline, it made about one hundred million dollars on Friday.",
+  "start": 5.39,
+  "end": 9.45,
+  "heard": "According to Deadline, it made about $100 million on Friday.",
+  "word_miss": 0.08
+ },
+ {
+  "line": 3,
+  "text": "Add a record seventy-five million from Thursday previews, and that's at least one hundred seventy-five million for day one.",
+  "start": 9.75,
+  "end": 16.42,
+  "heard": "at a record $75 million from Thursday previews, and that's at least $175 million for day one.",
+  "word_miss": 0.05
+ },
+ {
+  "line": 4,
+  "text": "The old record was Spider-Man Brand New Day, at one hundred sixty-nine point eight million.",
+  "start": 16.72,
+  "end": 22.11,
+  "heard": "The old record was Spider-Man Brand New Day at $169.8 million.",
+  "word_miss": 0.06
+ },
+ {
+  "line": 5,
+  "text": "And sources expect the final number to land between one hundred eighty and one hundred ninety million.",
+  "start": 22.41,
+  "end": 27.72,
+  "heard": "and sources expect the final number to land between 180 and 190 million.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 6,
+  "text": "Next, Deadline projects a three hundred sixty to three hundred eighty million dollar weekend. Brand New Day's record is three hundred sixty. Will Doom take it? Tell me in the comments, and follow for more Marvel news.",
+  "start": 28.02,
+  "end": 39.96,
+  "heard": "Next, Deadline projects a $360-$380 million weekend. Brand new day's record is $360. Will Doom take it? Tell me in the comments and follow for more Marvel News.",
+  "word_miss": 0.05
+ }
+]

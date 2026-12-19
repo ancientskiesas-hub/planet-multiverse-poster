@@ -1,0 +1,13 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 22 s; narration: 443 s for 40.0 s of audio
+voice match vs his reference: clone 0.944; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-5.09 miss 14%: Avengers Doomsday just had the biggest opening day in US box office history.
+  line 2 5.39-9.45 miss 8%: According to Deadline, it made about $100 million on Friday.
+  line 3 9.75-16.42 miss 5%: at a record $75 million from Thursday previews, and that's at least $175 million for day one.
+  line 4 16.72-22.11 miss 6%: The old record was Spider-Man Brand New Day at $169.8 million.
+  line 5 22.41-27.72 miss 0%: and sources expect the final number to land between 180 and 190 million.
+  line 6 28.02-39.96 miss 5%: Next, Deadline projects a $360-$380 million weekend. Brand new day's record is $360. Will Doom take it? Tell me in the comments and follow for more Marvel News.
+total for standard: 465 s
+
