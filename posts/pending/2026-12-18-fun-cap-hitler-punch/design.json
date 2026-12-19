@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Captain America punched <t>Hitler</t> a year before <t>Pearl Harbor</t>", "img": "cover.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "Cap punched <t>Hitler</t> a year before <t>Pearl Harbor</t>", "img": "cover.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "The mayor sent <t>police protection</t>", "sub": "Captain America Comics #1 by Joe Simon and Jack Kirby went on sale December 20, 1940, with the U.S. not yet in the war. It sold nearly a million copies, but threats poured into Timely Comics, the company that became Marvel. Mayor Fiorello La Guardia called: \"The City of New York will see that no harm will come to you.\"", "img": "cover-punch.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Most iconic <t>Cap moment</t> ever?", "sub": "Captain America: The First Avenger (2011) paid it off on stage: Steve knocks out a Hitler actor in his USO show. Avengers: Doomsday is in theaters now.", "img": "uso-chorus.jpg", "fit": "contain"}
+ ]
+}
