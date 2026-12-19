@@ -1,4 +1,0 @@
-kirby-1973.jpg https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/31/35/3135ae55-51b1-4639-b62b-d7b569f66de4/kirby_3.jpg
-kirby-1973-thumb.jpg https://th-thumbnailer.cdn-si-edu.com/ZD-dWVoKXeLkA4zyT5pzLUpjRaE=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/31/35/3135ae55-51b1-4639-b62b-d7b569f66de4/kirby_3.jpg
-thing-header.jpg https://static0.cbrimages.com/wordpress/wp-content/uploads/2019/06/immortal-hulk-fantastic-four-thing-header.jpg
-thing-cbr.jpg https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/03/b97dafd9fd3f8ac654c5c37f7ecd30.jpg
