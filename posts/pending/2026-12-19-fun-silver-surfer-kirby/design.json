@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Fun fact",
+  "headline": "Stan Lee never asked for the <t>Silver Surfer</t>",
+  "img": "ca-space.png",
+  "fit": "contain"
+ },
+ "slides": [
+  {
+   "pill": "Fun fact",
+   "headline": "Stan Lee never asked for the <t>Silver Surfer</t>",
+   "img": "ca-space.png",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "\"A nut on some sort of <t>flying surfboard</t>\"",
+   "sub": "Lee and Kirby planned Galactus for Fantastic Four #48 (1966), but never discussed a herald. Kirby drew one in anyway. Lee later recalled finding \"a nut on some sort of flying surfboard\" in the pages, then fell for the character.",
+   "img": "sr-comics.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Kirby's best <t>surprise ever</t>?",
+   "sub": "The next issue was literally called \"If This Be Doomsday!\"",
+   "img": "tb-header.jpg",
+   "fit": "contain"
+  }
+ ]
+}
