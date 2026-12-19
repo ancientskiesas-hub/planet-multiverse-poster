@@ -1,7 +1,0 @@
-ff.json https://en.wikipedia.org/api/rest_v1/page/summary/Fantastic_Four_(comic_book)
-jla.json https://en.wikipedia.org/api/rest_v1/page/summary/Justice_League_of_America_(comic_book)
-bb28.json https://en.wikipedia.org/api/rest_v1/page/summary/Justice_League
-lee.json https://en.wikipedia.org/api/rest_v1/page/summary/Stan_Lee
-kirby.json https://en.wikipedia.org/api/rest_v1/page/summary/Jack_Kirby
-fs.json https://en.wikipedia.org/api/rest_v1/page/summary/The_Fantastic_Four:_First_Steps
-ffmedia.json https://en.wikipedia.org/api/rest_v1/page/media-list/Fantastic_Four_(comic_book)
