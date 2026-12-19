@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Fun fact", "headline": "The Hulk was originally <t>gray</t>", "img": "cover.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "The Hulk was originally <t>gray</t>", "img": "cover.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "A printing problem made him <t>green</t>", "sub": "In The Incredible Hulk #1 (1962), Stan Lee wanted a scary gray Hulk. But the gray wouldn't print evenly: some pages came out silvery, others charcoal. So colorist Stan Goldberg made him green from issue #2 on.", "img": "panel.jpg", "fit": "contain"},
+  {"pill": "The payoff", "headline": "Gray Hulk <t>came back</t>", "sub": "Most later reprints of issue #1 were touched up to green. And in 1986 the gray Hulk returned as Joe Fixit, a Las Vegas bouncer.", "img": "german.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Gray Hulk or <t>green Hulk</t>?", "sub": "Which look is the real Hulk? Tell us below.", "img": "ragnarok.jpg", "fit": "contain"}
+ ]
+}
