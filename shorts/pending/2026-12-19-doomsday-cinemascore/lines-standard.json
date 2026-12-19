@@ -1,0 +1,50 @@
+[
+ {
+  "line": 1,
+  "text": "Avengers Doomsday is breaking box office records, but audiences gave it a B.",
+  "start": 0.0,
+  "end": 5.1,
+  "heard": "Avengers doomsday is breaking box office records, but audiences gave it a B.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 2,
+  "text": "That's its Cinema Score, the grade from people who saw it on opening night.",
+  "start": 5.4,
+  "end": 9.72,
+  "heard": "That's its cinema score, the grade from people who saw it on opening night.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 3,
+  "text": "Every Avengers movie before it got an A or an A plus. The Avengers and Endgame got an A plus, Age of Ultron and Infinity War got an A.",
+  "start": 10.02,
+  "end": 18.88,
+  "heard": "Every Avengers movie before it got an A or an A+. The Avengers and Endgame got an A+, Age of Ultron and Infinity War got an A.",
+  "word_miss": 0.07
+ },
+ {
+  "line": 4,
+  "text": "A B ties Doomsday with Eternals, The Marvels and Quantumania.",
+  "start": 19.18,
+  "end": 23.46,
+  "heard": "A-B ties doomsday with Eternals, the Marbles, and Quantimania.",
+  "word_miss": 0.2
+ },
+ {
+  "line": 5,
+  "text": "In the whole MCU, only Captain America Brave New World graded lower, with a B minus.",
+  "start": 23.76,
+  "end": 29.97,
+  "heard": "In the whole MCU, only Captain America Brave New World graded lower with a B-.",
+  "word_miss": 0.06
+ },
+ {
+  "line": 6,
+  "text": "Seen it yet? Is a B fair, or too harsh? Tell me in the comments, and follow for more Marvel news.",
+  "start": 30.27,
+  "end": 36.4,
+  "heard": "Seen it yet? Is it be fair? Or too harsh? Tell me in the comments and follow for more Marvel news.",
+  "word_miss": 0.1
+ }
+]
