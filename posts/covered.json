@@ -3475,9 +3475,10 @@
   "slug": "2026-12-19-doomsday-cinemascore",
   "title": "Avengers: Doomsday gets a B CinemaScore, first Avengers film below an A; ties Eternals/Marvels/Quantumania, only BNW (B-) lower (ComicBook.com, TwistedVoxel)",
   "source_url": "https://comicbook.com/movies/news/avengers-doomsday-debuts-with-second-lowest-cinemascore-in-the-mcu/",
-  "status": "offered",
+  "status": "approved",
   "date": "2026-12-19",
-  "offered": "2026-12-19T15:36:56Z"
+  "offered": "2026-12-19T15:36:56Z",
+  "auto_approved": "2026-12-19T16:08:50Z"
  },
  {
   "slug": "2026-12-19-feige-godzilla-minus-zero",
