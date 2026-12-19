@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Box office", "headline": "Doomsday gets a <t>B</t> CinemaScore", "img": "cb-thor.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Box office", "headline": "Audiences give Doomsday a <t>B</t>", "img": "doom-sentinels.jpg", "pos": "50% 25%"},
+  {"pill": "The details", "headline": "The first <t>Avengers</t> film below an A", "sub": "Opening-night audiences gave Avengers: Doomsday a B CinemaScore. The first four Avengers films all got an A or A+. It ties Eternals, The Marvels and Quantumania; only Brave New World (B-) scored lower in the MCU.", "img": "cb-thor.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Is a <t>B</t> <t>fair?</t>", "sub": "Seen Doomsday yet? What would you grade it?", "img": "cast-photocall.jpg", "pos": "50% 30%"}
+ ]
+}
