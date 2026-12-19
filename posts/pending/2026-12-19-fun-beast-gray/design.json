@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Beast was <t>gray</t> before he was <t>blue</t>", "img": "aa11.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "Beast was <t>gray</t> before he was blue", "img": "aa11.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "He started out <t>with no fur</t>", "sub": "Stan Lee and Jack Kirby introduced Hank McCoy in X-Men #1 (1963) as a big guy with oversized hands and feet. In Amazing Adventures #11 (1972), by Gerry Conway and Tom Sutton, he tested a serum on himself and grew thick gray fur and fangs.", "img": "xmen1.jpg", "fit": "contain"},
+  {"pill": "Then", "headline": "Marvel soon made him <t>blue</t>", "sub": "The gray fur was later changed to the blue fans know today, and it stuck.", "img": "beast-blue-comic.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Gray Beast or <t>blue Beast</t>?", "sub": "Kelsey Grammer first played him in X-Men: The Last Stand (2006), and his Beast is back in Avengers: Doomsday, in theaters now.", "img": "beast-labcoat.jpg", "fit": "contain"}
+ ]
+}
