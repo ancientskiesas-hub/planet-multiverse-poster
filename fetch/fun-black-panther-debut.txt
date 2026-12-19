@@ -1,0 +1,5 @@
+ff52.jpg https://res.cloudinary.com/aenetworks/image/upload/v1/fantastic-four-52-where-black
+ff52b.jpg https://res.cloudinary.com/aenetworks/image/upload/c_fill,ar_0.6681514476614699,w_3840,h_5746,g_auto/dpr_auto/f_auto/q_auto:eco/v1/fantastic-four-52-where-black?_a=BAVMn6Gg0
+hist.jpg https://res.cloudinary.com/aenetworks/image/upload/v1/the-real-history-behind-the-black-panthers-featured-photo
+intro.jpg https://www.looper.com/img/gallery/things-you-didnt-know-about-black-panther/intro-1517420658.jpg
+coal.jpg https://www.looper.com/img/gallery/things-you-didnt-know-about-black-panther/introducing-the-coal-tiger-1517420658.jpg
