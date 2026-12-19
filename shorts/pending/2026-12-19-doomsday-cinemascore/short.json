@@ -13,7 +13,7 @@
       "pill": "CINEMASCORE",
       "headline": "Records, but audiences gave it a <t>B</t>",
       "line": 1,
-      "dur": 5.65
+      "dur": 4.94
     },
     {
       "type": "text",
@@ -24,7 +24,7 @@
       "headline": "Opening night: a <t>B</t> CinemaScore",
       "sub": "The grade comes from audiences polled on opening night.",
       "line": 2,
-      "dur": 4.62
+      "dur": 4.96
     },
     {
       "type": "text",
@@ -35,7 +35,7 @@
       "headline": "Every Avengers film before: <t>A or A+</t>",
       "sub": "The Avengers and Endgame: A+. Age of Ultron and Infinity War: A.",
       "line": 3,
-      "dur": 9.16
+      "dur": 9.23
     },
     {
       "type": "text",
@@ -45,7 +45,7 @@
       "pill": "SAME GRADE",
       "headline": "Tied with <t>Eternals</t>, The Marvels, Quantumania",
       "line": 4,
-      "dur": 4.58
+      "dur": 6.01
     },
     {
       "type": "text",
@@ -56,7 +56,7 @@
       "headline": "Brave New World: <t>B-</t>",
       "sub": "The only MCU movie with a lower CinemaScore.",
       "line": 5,
-      "dur": 6.51
+      "dur": 6.54
     },
     {
       "type": "poll",
@@ -74,7 +74,7 @@
         "#ff4d5a"
       ],
       "line": 6,
-      "dur": 6.93
+      "dur": 7.44
     }
   ],
   "yt_title": "Avengers: Doomsday Got a B CinemaScore. Is That Fair?",

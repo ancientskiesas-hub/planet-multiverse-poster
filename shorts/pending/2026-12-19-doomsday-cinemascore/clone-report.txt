@@ -1,13 +1,13 @@
 Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
 
 == standard ==
-model load (incl. download): 22 s; narration: 294 s for 36.4 s of audio
-voice match vs his reference: clone 0.947; his own other lines 0.965 (1.0 = same)
-  line 1 0.00-5.10 miss 0%: Avengers doomsday is breaking box office records, but audiences gave it a B.
-  line 2 5.40-9.72 miss 0%: That's its cinema score, the grade from people who saw it on opening night.
-  line 3 10.02-18.88 miss 7%: Every Avengers movie before it got an A or an A+. The Avengers and Endgame got an A+, Age of Ultron and Infinity War got an A.
-  line 4 19.18-23.46 miss 20%: A-B ties doomsday with Eternals, the Marbles, and Quantimania.
-  line 5 23.76-29.97 miss 6%: In the whole MCU, only Captain America Brave New World graded lower with a B-.
-  line 6 30.27-36.40 miss 10%: Seen it yet? Is it be fair? Or too harsh? Tell me in the comments and follow for more Marvel news.
-total for standard: 316 s
+model load (incl. download): 21 s; narration: 274 s for 38.1 s of audio
+voice match vs his reference: clone 0.944; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-4.39 miss 0%: Avengers doomsday is breaking box office records, but audiences gave it a B.
+  line 2 4.69-9.35 miss 0%: That's its cinema score, the grade from people who saw it on opening night.
+  line 3 9.65-18.58 miss 10%: Every Avengers movie before it got an A or an A+. The Avengers in Endgame got an A+, Age of Ultron and Infinity War got an A.
+  line 4 18.88-24.59 miss 0%: Doomsday's B is the same grade as Eternals, Ant-Man Quantumania, and the Marvels.
+  line 5 24.89-31.13 miss 0%: in the whole MCU only Captain America Brave New World graded lower with a B-minus.
+  line 6 31.43-38.07 miss 0%: Seen it yet? Is that grade fair or too harsh? Tell me in the comments and follow for more Marvel News.
+total for standard: 296 s
 
