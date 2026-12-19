@@ -1,0 +1,29 @@
+{
+ "x": {
+  "pill": "Fun fact",
+  "headline": "Rogue started out as an <t>Avengers villain</t>",
+  "img": "carol-rogue.jpg"
+ },
+ "slides": [
+  {
+   "pill": "Fun fact",
+   "headline": "Rogue started out as an <t>Avengers villain</t>",
+   "img": "rogue-90s.jpg",
+   "pos": "center 20%"
+  },
+  {
+   "pill": "The details",
+   "headline": "She stole <t>Ms. Marvel's</t> powers for good",
+   "sub": "Chris Claremont and Michael Golden introduced Rogue in Avengers Annual #10 (1981) as a new member of Mystique's Brotherhood of Evil Mutants. She had permanently absorbed Carol Danvers' powers and memories, and used them against the Avengers.",
+   "img": "rogue-vs-cap.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Villain Rogue or <t>X-Men Rogue</t>?",
+   "sub": "She switched sides and joined the X-Men in Uncanny X-Men #171 (1983). The attack on Carol wasn't shown until Marvel Super-Heroes #11 in 1992.",
+   "img": "rogue-carol.jpg",
+   "pos": "center 30%"
+  }
+ ]
+}
