@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Wolverine's claws were first <t>part of his gloves</t>", "img": "hulk340.jpg"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "Wolverine's claws were first <t>part of his gloves</t>", "img": "hulk340.jpg"},
+  {"pill": "The details", "headline": "A <t>sketch</t> changed everything", "sub": "Wolverine debuted in The Incredible Hulk #181 (1974), with a teaser on the last page of #180. Writer Len Wein had the claws as part of his gloves. Around X-Men #98, Chris Claremont says, artist Dave Cockrum came in with a sketch of three claws coming out of Logan's fist.", "img": "inverse.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Glove claws or <t>body claws</t>?", "sub": "Claremont: putting the claws through his hand \"made him more human.\" Agree?", "img": "logan2.jpg", "fit": "contain"}
+ ]
+}
