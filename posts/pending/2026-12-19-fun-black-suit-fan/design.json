@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Fun fact",
+  "headline": "A fan dreamed up Spidey's <t>black suit</t>",
+  "img": "ss-secret-wars.jpg",
+  "fit": "contain"
+ },
+ "slides": [
+  {
+   "pill": "Fun fact",
+   "headline": "A fan dreamed up Spidey's <t>black suit</t>",
+   "img": "ss-secret-wars.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "Marvel bought the idea for <t>$220</t>",
+   "sub": "In 1982, reader Randy Schueller pitched a sleek new black costume. Editor-in-chief Jim Shooter bought the idea for $220, and Marvel's artists reworked it. Spidey got it on Battleworld in Secret Wars, and it hit The Amazing Spider-Man #252 in 1984.",
+   "img": "ss-schueller.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Black suit or <t>classic red and blue</t>?",
+   "sub": "The suit later turned out to be alive. It became Venom.",
+   "img": "sw8-p25.jpg",
+   "fit": "contain"
+  }
+ ]
+}
