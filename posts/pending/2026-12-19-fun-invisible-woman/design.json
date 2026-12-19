@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Sue was <t>Invisible Girl</t> until 1985", "img": "sue-mpa.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "Sue Storm was called <t>Invisible Girl</t> until 1985", "img": "sue-comic.jpg", "pos": "50% 20%"},
+  {"pill": "The details", "headline": "She <t>outgrew</t> the name", "sub": "Sue debuted as the Invisible Girl in Fantastic Four #1 (1961, Stan Lee and Jack Kirby). In 1985, in John Byrne's run, after the Psycho-Man turned her into the villain Malice, she became the Invisible Woman.", "img": "sue-mpa.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Is Sue the <t>strongest</t> of the four?", "sub": "Vanessa Kirby plays her in The Fantastic Four: First Steps and Avengers: Doomsday, in theaters now.", "img": "team-mpa.jpg", "fit": "contain"}
+ ]
+}
