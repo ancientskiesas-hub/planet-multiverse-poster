@@ -1,0 +1,5 @@
+dragoncon.jpg https://upload.wikimedia.org/wikipedia/commons/3/3b/Dragon_Con_2013_-_Human_Torch_%289694709273%29.jpg
+nycc.jpg https://upload.wikimedia.org/wikipedia/commons/7/7d/NYCC_2016_-_Fantastic_Four_%2830109524962%29.jpg
+hammond.png https://upload.wikimedia.org/wikipedia/en/2/26/Human_Torch_%28Jim_Hammond%29.png
+marvels.jpg https://upload.wikimedia.org/wikipedia/en/d/dc/Human_Torch_%28Marvels_1_1994%29.jpg
+johnny.png https://upload.wikimedia.org/wikipedia/en/c/c7/Human_Torch_%28Johnny_Storm%29.png
