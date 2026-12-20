@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Deadpool's real name <t>is a Deathstroke joke</t>", "img": "cbm-banner.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "Deadpool's real name <t>is a Deathstroke joke</t>", "img": "cbm-banner.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "Wade Wilson vs. <t>Slade Wilson</t>", "sub": "Co-creator Fabian Nicieza said he saw Rob Liefeld's layouts for New Mutants #98 (1991) and told him the new merc was DC's Deathstroke. He named him Wade Wilson as an in-joke, calling him a \"third cousin\" to Slade Wilson. Liefeld has denied Deathstroke was an influence.", "img": "sr-hero.png", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Wade or Slade: <t>who wins?</t>", "sub": "Marvel's Merc with a Mouth or DC's Terminator. Tell us below.", "img": "looper.jpg", "fit": "contain"}
+ ]
+}
