@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Ant-Man started as a <t>one-off monster story</t>", "img": "tta27.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "Ant-Man started as a <t>one-off monster story</t>", "img": "tta27.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "He <t>quit</t>, then came back", "sub": "In \"The Man in the Ant Hill\" (Tales to Astonish #27, 1962, Lee and Kirby), scientist Henry Pym shrinks himself, gets trapped in an ant hill, escapes, and pours his serum down the drain. A few months later he returned in costume as Ant-Man in issue #35.", "img": "tta39.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Most underrated <t>founding Avenger</t>?", "sub": "Ant-Man and the Wasp went on to help form the original Avengers.", "img": "av1.jpg", "fit": "contain"}
+ ]
+}
