@@ -49,7 +49,7 @@ jobs:
           # One tiny request; prints only the API's error type and message, never the key.
           code=$(curl -sS -o /tmp/api.json -w '%{http_code}' https://api.anthropic.com/v1/messages \
             -H "x-api-key: $ANTHROPIC_API_KEY" -H "anthropic-version: 2023-06-01" -H "content-type: application/json" \
-            -d "{\"model\":\"$PM_MODEL\",\"max_tokens\":5,\"messages\":[{\"role\":\"user\",\"content\":\"hi\"}]}")
+            -d "{\"model\":\"$PM_MODEL\",\"max_tokens\":32000,\"messages\":[{\"role\":\"user\",\"content\":\"hi\"}]}")
           echo "API check: HTTP $code (key length ${#ANTHROPIC_API_KEY})"
           if [ "$code" != "200" ]; then
             msg=$(python -c "import json;d=json.load(open('/tmp/api.json'));e=d.get('error',{});print(e.get('type',''),'-',e.get('message',''))" 2>/dev/null || echo "no error body")
