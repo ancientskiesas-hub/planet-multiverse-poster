@@ -1,6 +1,0 @@
-inverse-jim83.jpeg https://imgix.bustle.com/uploads/image/2022/8/19/612dbde4-288e-4645-85ea-f106793c875e-clean.jpeg
-inverse-jim112.webp https://imgix.bustle.com/uploads/image/2022/8/19/25718abd-13c9-4248-a1cd-4daa589aa8c3-journey_into_mystery_vol_1_112.webp
-inverse-gorr83.png https://imgix.bustle.com/uploads/image/2022/8/19/1e480497-3c1c-46eb-8c87-c77b4694f39b-screen-shot-2022-08-15-at-14954-am.png
-jc-thor4.webp https://api.thejc.atexcloud.io/image-service/alias/contentid/1727ct4jv3zrnq8d43o/0/1727ct4jv3zrnq8d43o.webp?f=4%3A3&w=3840&q=0.9
-jc-kirby.jpg https://api.thejc.atexcloud.io/image-service/alias/contentid/17270itmeaugmglurwp/image.jpg?f=3x2&w=2400&q=0.9
-jc-thor3.jpg https://api.thejc.atexcloud.io/image-service/alias/contentid/1727i29it30uo76t6px/image.jpg?f=3x2&w=2400&q=0.9
