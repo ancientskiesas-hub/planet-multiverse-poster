@@ -58,6 +58,7 @@ jobs:
             exit 1
           fi
       - uses: anthropics/claude-code-action@v1
+        id: claude
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -73,6 +74,19 @@ jobs:
             --model ${{ vars.PM_MODEL || 'claude-sonnet-5-5' }}
             --max-turns 150
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+      - name: Show why Claude stopped
+        if: failure() && steps.claude.outputs.execution_file != ''
+        env:
+          EXEC_FILE: ${{ steps.claude.outputs.execution_file }}
+        run: |
+          python - <<'PY'
+          import json, os
+          d = json.load(open(os.environ["EXEC_FILE"]))
+          items = d if isinstance(d, list) else [d]
+          for it in items:
+              if it.get("type") == "result":
+                  print("Claude result:", str(it.get("result", ""))[:500])
+          PY
       - name: Report a failed run
         if: failure()
         env:
