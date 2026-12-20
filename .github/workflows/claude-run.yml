@@ -1,0 +1,64 @@
+# Hourly Planet Multiverse news run (7:30 AM - 9:30 PM Central), done by Claude Code
+# on GitHub's machines with an Anthropic API key. The 10:30 AM and 1:30 PM runs also
+# build that day's Shorts. See AUTOMATION.md. Off until the repo variable PM_AUTOMATION = on.
+name: Claude news run
+
+on:
+  schedule:
+    - cron: "30 13-23 * * *"   # 7:30 AM - 5:30 PM Central (CST = UTC-6)
+    - cron: "30 0-3 * * *"     # 6:30 PM - 9:30 PM Central
+  workflow_dispatch:
+
+concurrency:
+  group: claude-run
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+  id-token: write
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    if: ${{ vars.PM_AUTOMATION == 'on' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 50
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q fonts-inter
+          pip install playwright pillow numpy requests
+          python -m playwright install --with-deps chromium
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
+      - uses: anthropics/claude-code-action@v1
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GH_TOKEN: ${{ github.token }}
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ github.token }}
+          prompt: |
+            You are running the Planet Multiverse hourly Marvel news run for Matthew on GitHub Actions.
+            Read AUTOMATION.md and follow its section "When you are Claude running inside the Claude news run workflow",
+            then PIPELINE.md, exactly. Current time: run `TZ=America/Chicago date` first.
+          claude_args: >-
+            --model ${{ vars.PM_MODEL || 'claude-sonnet-5-5' }}
+            --max-turns 150
+            --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+      - name: Report a failed run
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python tools/telegram.py notify "⚠️ The Planet Multiverse news run failed. $RUN_URL"

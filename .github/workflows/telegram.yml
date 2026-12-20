@@ -1,0 +1,53 @@
+# Telegram approvals: every ~5 minutes, handle Matthew's Post / Skip taps,
+# auto-post stories and Shorts he hasn't answered within 30 minutes,
+# and send him Shorts as soon as their render lands.
+name: Telegram approvals
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  push:
+    branches: [main]
+    paths: ["shorts/pending/**/short.mp4"]
+  workflow_dispatch:
+
+concurrency:
+  group: poster
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    if: ${{ vars.PM_AUTOMATION == 'on' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Poll
+        id: poll
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python tools/telegram.py poll | tee poll.out
+      - name: Save
+        run: |
+          git config user.name "pm-poster"
+          git config user.email "pm-poster@users.noreply.github.com"
+          git add -A posts shorts docs/shorts
+          git diff --cached --quiet && exit 0
+          git commit -m "Telegram approvals"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push && break; sleep 5; done
+      - name: Start uploaders
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -q DISPATCH_POST poll.out; then gh api -X POST "repos/${{ github.repository }}/actions/workflows/post.yml/dispatches" -f ref=main; fi
+          if grep -q DISPATCH_SHORT poll.out; then gh api -X POST "repos/${{ github.repository }}/actions/workflows/short.yml/dispatches" -f ref=main; fi

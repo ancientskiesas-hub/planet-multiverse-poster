@@ -1,0 +1,28 @@
+# One-time setup: after adding TELEGRAM_BOT_TOKEN and sending your bot /start,
+# run this. It saves your chat id as the TELEGRAM_CHAT_ID secret (never printed)
+# and sends you a "connected" message.
+name: Connect Telegram
+
+on:
+  workflow_dispatch:
+
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Save chat id
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          CHAT=$(curl -s "https://api.telegram.org/bot$TOKEN/getUpdates" | python3 -c "
+          import json,sys
+          r=json.load(sys.stdin).get('result',[])
+          ids=[u['message']['chat']['id'] for u in r if u.get('message',{}).get('chat',{}).get('type')=='private']
+          print(ids[-1] if ids else '')")
+          if [ -z "$CHAT" ]; then echo "No message found. Open your bot in Telegram, send /start, then run this again."; exit 1; fi
+          echo "::add-mask::$CHAT"
+          printf '%s' "$CHAT" | gh secret set TELEGRAM_CHAT_ID --repo "${{ github.repository }}"
+          curl -s -o /dev/null "https://api.telegram.org/bot$TOKEN/sendMessage" --data-urlencode "chat_id=$CHAT" \
+            --data-urlencode "text=✅ Planet Multiverse is connected. Stories and Shorts will come here with Post / Skip buttons."
+          echo "Connected."
