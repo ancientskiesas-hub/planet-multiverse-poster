@@ -1,0 +1,8 @@
+inverse-asm129.jpeg https://imgix.bustle.com/uploads/image/2026/4/28/fc14d114/punshier-1.jpeg
+inverse-netflix.jpg https://imgix.bustle.com/uploads/image/2026/4/28/b15ca9a5/the-punisher-netflix.jpg
+cb-disney.jpg https://comicbook.com/wp-content/uploads/sites/4/2026/01/Punisher-on-Disney.jpg
+cb-shadows.jpg https://comicbook.com/wp-content/uploads/sites/4/2025/10/Jon-Bernthal-as-the-Punisher-in-the-shadows-in-the-MCU.jpg
+direct-empire.jpg https://images.thedirect.com/media/photos/spider-man_punisher_empire.jpg
+direct-p3.jpg https://images.thedirect.com/media/photos/punisher3.jpg
+direct-unmasked.jpg https://images.thedirect.com/media/article_full/spider-man-punisher.jpg
+direct-og.jpg https://images.thedirect.com/media/article_full/marvel-studios-reveals-first-look-at-spider-man-punishers-mcu-team-up-photo_.jpg
