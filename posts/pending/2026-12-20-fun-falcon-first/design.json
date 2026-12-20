@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "The Falcon made <t>comics history</t>", "img": "sc-falcon.jpg", "pos": "50% 25%"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "The Falcon made <t>comics history</t>", "img": "cap117.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "The first <t>African-American</t> superhero", "sub": "Sam Wilson debuted in Captain America #117 (Sept. 1969) by Stan Lee and Gene Colan, with his trained falcon Redwing. He's called the first African-American superhero in mainstream comics. Black Panther (1966) came first, but T'Challa isn't American. Colan said he pitched the idea and Lee \"took to it right away.\"", "img": "nerdist-early.webp", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Wings or <t>the shield?</t>", "sub": "Sam Wilson went from Cap's partner to Captain America himself. Which Sam do you like best?", "img": "sc-falcon.jpg", "pos": "50% 25%"}
+ ]
+}
