@@ -1,0 +1,3 @@
+nycc.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/NYCC_2016_-_Fantastic_Four_%2830109524962%29.jpg/2560px-NYCC_2016_-_Fantastic_Four_%2830109524962%29.jpg
+api5.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize&generator=images&gimlimit=50&titles=The_Fantastic_Four:_First_Steps
+api6.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch=Human%20Torch%20cosplay
