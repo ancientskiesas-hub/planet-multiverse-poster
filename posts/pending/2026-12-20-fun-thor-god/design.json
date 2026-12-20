@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Thor was made a god to <t>top the Hulk</t>", "img": "inverse-jim83.jpeg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "Thor was made a god to <t>top the Hulk</t>", "img": "inverse-jim83.jpeg", "fit": "contain"},
+  {"pill": "The details", "headline": "\"Make him <t>a god</t>\"", "sub": "After the Hulk, Stan Lee asked himself how you make someone stronger than the strongest person. His answer: \"Don't make him human, make him a god.\" Thor debuted in Journey into Mystery #83 (Aug. 1962), plotted by Lee, scripted by Larry Lieber and drawn by Jack Kirby.", "img": "inverse-jim112.webp", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Thor or Hulk: <t>who's stronger?</t>", "sub": "Lee picked the Norse gods because people knew them less than the Greek and Roman ones. Now settle it.", "img": "jc-thor4.webp", "pos": "70% 30%"}
+ ]
+}
