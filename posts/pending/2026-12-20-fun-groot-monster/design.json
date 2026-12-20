@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Groot started out as <t>a monster</t>", "img": "groot-1960.png", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "Groot started out as <t>a monster</t>", "img": "groot-1960.png", "fit": "contain"},
+  {"pill": "The details", "headline": "\"I am Groot, <t>monarch of Planet X!</t>\"", "sub": "Groot debuted in Tales to Astonish #13 (Nov. 1960) from Stan Lee, Larry Lieber and Jack Kirby: a tree monster who came to take a whole village back to his planet to study. He spoke in full sentences, and he was beaten by termites.", "img": "groot-then-now.png", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Monster Groot or <t>MCU Groot?</t>", "sub": "Decades later he came back as a hero and joined the Guardians of the Galaxy. Which version wins?", "img": "groot-rocket.jpg", "fit": "contain"}
+ ]
+}
