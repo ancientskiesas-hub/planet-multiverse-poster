@@ -15,7 +15,21 @@ jobs:
           TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
-          CHAT=$(curl -s "https://api.telegram.org/bot$TOKEN/getUpdates" | python3 -c "
+          if [ -z "$TOKEN" ]; then echo "The TELEGRAM_BOT_TOKEN secret is empty or missing."; exit 1; fi
+          ME=$(curl -s "https://api.telegram.org/bot$TOKEN/getMe")
+          echo "$ME" | python3 -c "
+          import json,sys
+          j=json.load(sys.stdin)
+          if not j.get('ok'): print('Telegram rejected the bot token:', j.get('description')); sys.exit(1)
+          print('Bot found: @' + j['result']['username'] + '. Send /start to exactly this bot.')"
+          curl -s "https://api.telegram.org/bot$TOKEN/deleteWebhook" > /dev/null
+          UPD=$(curl -s "https://api.telegram.org/bot$TOKEN/getUpdates")
+          echo "$UPD" | python3 -c "
+          import json,sys
+          j=json.load(sys.stdin)
+          r=j.get('result',[])
+          print('Telegram ok:', j.get('ok'), j.get('description',''), '| messages waiting:', len(r), '| kinds:', sorted({u.get('message',{}).get('chat',{}).get('type','other') for u in r}))"
+          CHAT=$(echo "$UPD" | python3 -c "
           import json,sys
           r=json.load(sys.stdin).get('result',[])
           ids=[u['message']['chat']['id'] for u in r if u.get('message',{}).get('chat',{}).get('type')=='private']
