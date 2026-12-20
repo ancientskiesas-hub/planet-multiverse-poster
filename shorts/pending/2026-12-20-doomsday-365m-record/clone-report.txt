@@ -1,0 +1,13 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 25 s; narration: 482 s for 35.3 s of audio
+voice match vs his reference: clone 0.947; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-5.27 miss 12%: Avengers Doomsday just broke the record for the biggest opening weekend in US box office history.
+  line 2 5.57-12.23 miss 6%: It made an estimated $365 million in North America from 4,020 theaters.
+  line 3 12.53-16.98 miss 0%: The old record belonged to Spider-Man brand New Day at 360 million.
+  line 4 17.28-23.53 miss 0%: Overseas added 610 million, so doomsday is at 975 million worldwide.
+  line 5 23.83-29.62 miss 7%: That's the second biggest global launch ever, behind Avengers Endgame at 1.2 billion.
+  line 6 29.92-35.31 miss 0%: Can Doomsday catch Endgame? Tell me in the comments and follow for more Marvel news.
+total for standard: 507 s
+
