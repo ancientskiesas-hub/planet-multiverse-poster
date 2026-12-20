@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "The Punisher was almost <t>The Assassin</t>", "img": "inverse-asm129.jpeg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "The Punisher was almost <t>The Assassin</t>", "img": "inverse-asm129.jpeg", "pos": "40% 40%"},
+  {"pill": "The details", "headline": "He debuted as a <t>hired gun</t>", "sub": "Frank Castle first appeared in The Amazing Spider-Man #129 (1974), written by Gerry Conway, as a hitman the Jackal hired to take down Spider-Man. Conway wanted to call him \"the Assassin,\" but Stan Lee felt it didn't fit a guy who wasn't necessarily a bad guy. He became the Punisher.", "img": "cb-shadows.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Hero, villain <t>or neither?</t>", "sub": "Conway thought Frank would be a one-shot throwaway character. Fifty-two years later, where do you put the Punisher?", "img": "inverse-netflix.jpg", "pos": "50% 30%"}
+ ]
+}
