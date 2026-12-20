@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Box office",
+  "headline": "Doomsday scores the <t>biggest U.S. opening ever</t>",
+  "img": "doom-teaser.jpg",
+  "pos": "50% 35%"
+ },
+ "slides": [
+  {
+   "pill": "Box office",
+   "headline": "<t>$365M.</t><br>The biggest U.S. opening of all time.",
+   "img": "doom-teaser.jpg",
+   "pos": "50% 35%"
+  },
+  {
+   "pill": "The details",
+   "headline": "<t>$975M</t> worldwide",
+   "sub": "Avengers: Doomsday opened to an estimated $365M in North America (4,020 theaters), beating Spider-Man: Brand New Day's $360M record, per Variety and The Hollywood Reporter. With $610M overseas, its $975M global debut is second only to Endgame's $1.2B.",
+   "img": "heroes-ship.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Can Doomsday catch <t>Endgame</t>?",
+   "sub": "With Dune: Part Three ($78M), it was the biggest weekend in box office history: about $465M, per Rentrak.",
+   "img": "team-shield.jpg",
+   "fit": "contain"
+  }
+ ]
+}
