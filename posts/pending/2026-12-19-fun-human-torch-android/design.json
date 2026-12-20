@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "The first Human Torch <t>wasn't human</t>", "img": "mc1.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "The first Human Torch <t>wasn't human</t>", "img": "mc1.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "An android that <t>burst into flames</t>", "sub": "Carl Burgos created him for Marvel Comics #1 (Oct. 1939), the first comic from Timely, the company that became Marvel. Scientist Phineas Horton built him, and he caught fire when exposed to air. In 1961, Stan Lee and Jack Kirby gave the name and powers to Johnny Storm of the Fantastic Four.", "img": "burgos.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Which Human Torch <t>wins</t>?", "sub": "The 1939 android original, or Johnny Storm of the Fantastic Four?", "img": "ff-cosplay.jpg", "pos": "100% 30%"}
+ ]
+}
