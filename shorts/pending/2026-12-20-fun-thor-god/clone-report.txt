@@ -1,0 +1,14 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 21 s; narration: 268 s for 38.9 s of audio
+voice match vs his reference: clone 0.943; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-4.00 miss 0%: Thor only exists because Stan Lee wanted someone stronger than the Hulk.
+  line 2 4.30-9.22 miss 0%: After the Hulk, Lee asked himself how you make someone stronger than the strongest person.
+  line 3 9.52-14.33 miss 0%: His answer, in his memoir Excelsior, don't make him human, make him a god.
+  line 4 14.63-20.71 miss 22%: Thor debuted in Journey into Mystery number 83 in August 1962, drawn by Jack Kirby.
+  line 5 21.01-26.05 miss 0%: Lee went with the Norse gods because he felt people knew them less than the Greek and Roman ones.
+  line 6 26.35-31.60 miss 0%: 60-plus years later, Chris Hemsworth is still swinging the hammer in Avengers Doomsday.
+  line 7 31.90-38.91 miss 5%: So settle it. Thor or Hulk who stronger? Tell me in the comments and follow for more Marvel news.
+total for standard: 289 s
+

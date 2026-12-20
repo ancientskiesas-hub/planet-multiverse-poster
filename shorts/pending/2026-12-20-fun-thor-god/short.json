@@ -3,16 +3,105 @@
   "follow_text": "Follow for more Marvel news",
   "vo_start": 0.25,
   "beats": [
-    {"type": "opener", "left": "inverse-jim83.jpeg", "right": "inverse-jim112.webp", "left_pos": "50% 45%", "right_pos": "70% 60%", "badge": "VS", "pill": "FUN FACT", "headline": "Thor was made a god to <t>top the Hulk</t>", "line": 1},
-    {"type": "text", "img": "inverse-jim112.webp", "fit": "contain", "pill": "THE PROBLEM", "headline": "Stronger than <t>the strongest?</t>", "sub": "After the Hulk, Stan Lee asked himself how to top the strongest person.", "line": 2},
-    {"type": "text", "img": "jc-thor4.webp", "fit": "cover", "pos": "70% 30%", "pill": "STAN LEE", "headline": "\"Make him <t>a god</t>\"", "sub": "\"Don't make him human, make him a god.\" (Excelsior!)", "line": 3},
-    {"type": "text", "img": "inverse-jim83.jpeg", "fit": "contain", "pill": "THE DEBUT", "headline": "Journey into Mystery <t>#83</t>", "sub": "August 1962. Plotted by Lee, scripted by Larry Lieber, drawn by Jack Kirby.", "line": 4},
-    {"type": "text", "img": "jc-thor4.webp", "fit": "cover", "pos": "70% 30%", "pill": "WHY NORSE", "headline": "The gods people <t>knew less</t>", "sub": "Lee felt the Norse gods were less familiar than the Greek and Roman ones.", "line": 5},
-    {"type": "text", "img": "cb-thor.jpg", "fit": "cover", "pos": "55% 30%", "pill": "60+ YEARS LATER", "headline": "Still swinging in <t>Doomsday</t>", "sub": "Chris Hemsworth is back as Thor in Avengers: Doomsday.", "line": 6},
-    {"type": "poll", "img": "inverse-jim112.webp", "fit": "contain", "pill": "YOUR TURN", "question": "Thor or Hulk: <t>who's stronger?</t>", "options": ["⚡ Thor", "💚 Hulk"], "colors": ["#2ee0c4", "#ff4d5a"], "line": 7}
+    {
+      "type": "opener",
+      "left": "inverse-jim83.jpeg",
+      "right": "inverse-jim112.webp",
+      "left_pos": "50% 45%",
+      "right_pos": "70% 60%",
+      "badge": "VS",
+      "pill": "FUN FACT",
+      "headline": "Thor was made a god to <t>top the Hulk</t>",
+      "line": 1,
+      "dur": 4.55
+    },
+    {
+      "type": "text",
+      "img": "inverse-jim112.webp",
+      "fit": "contain",
+      "pill": "THE PROBLEM",
+      "headline": "Stronger than <t>the strongest?</t>",
+      "sub": "After the Hulk, Stan Lee asked himself how to top the strongest person.",
+      "line": 2,
+      "dur": 5.22
+    },
+    {
+      "type": "text",
+      "img": "jc-thor4.webp",
+      "fit": "cover",
+      "pos": "70% 30%",
+      "pill": "STAN LEE",
+      "headline": "\"Make him <t>a god</t>\"",
+      "sub": "\"Don't make him human, make him a god.\" (Excelsior!)",
+      "line": 3,
+      "dur": 5.11
+    },
+    {
+      "type": "text",
+      "img": "inverse-jim83.jpeg",
+      "fit": "contain",
+      "pill": "THE DEBUT",
+      "headline": "Journey into Mystery <t>#83</t>",
+      "sub": "August 1962. Plotted by Lee, scripted by Larry Lieber, drawn by Jack Kirby.",
+      "line": 4,
+      "dur": 6.38
+    },
+    {
+      "type": "text",
+      "img": "jc-thor4.webp",
+      "fit": "cover",
+      "pos": "70% 30%",
+      "pill": "WHY NORSE",
+      "headline": "The gods people <t>knew less</t>",
+      "sub": "Lee felt the Norse gods were less familiar than the Greek and Roman ones.",
+      "line": 5,
+      "dur": 5.34
+    },
+    {
+      "type": "text",
+      "img": "cb-thor.jpg",
+      "fit": "cover",
+      "pos": "55% 30%",
+      "pill": "60+ YEARS LATER",
+      "headline": "Still swinging in <t>Doomsday</t>",
+      "sub": "Chris Hemsworth is back as Thor in Avengers: Doomsday.",
+      "line": 6,
+      "dur": 5.55
+    },
+    {
+      "type": "poll",
+      "img": "inverse-jim112.webp",
+      "fit": "contain",
+      "pill": "YOUR TURN",
+      "question": "Thor or Hulk: <t>who's stronger?</t>",
+      "options": [
+        "⚡ Thor",
+        "💚 Hulk"
+      ],
+      "colors": [
+        "#2ee0c4",
+        "#ff4d5a"
+      ],
+      "line": 7,
+      "dur": 7.81
+    }
   ],
   "yt_title": "Stan Lee Made Thor a God Just to Top the Hulk",
   "yt_description": "Fun fact: Thor only exists because Stan Lee wanted someone stronger than the Hulk. After creating the Hulk, Lee asked himself how you make someone stronger than the strongest person. His answer, in his memoir Excelsior!: \"Don't make him human, make him a god.\"\n\nThor debuted in Journey into Mystery #83 (August 1962), plotted by Lee, scripted by his brother Larry Lieber and drawn by Jack Kirby. Lee went with the Norse gods because he felt people knew them less than the Greek and Roman ones. Sixty-plus years later, Chris Hemsworth is still swinging the hammer in Avengers: Doomsday.\n\nThor or Hulk: who's stronger? Tell me in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Stan Lee's Excelsior!, The JC (Washington Post interview), Inverse\n\n#shorts #Thor #Hulk #StanLee #JackKirby #MarvelComics #AvengersDoomsday #Marvel #MCU",
-  "yt_tags": ["Thor", "Thor origin", "Stan Lee", "Thor vs Hulk", "Hulk", "Jack Kirby", "Journey into Mystery 83", "Marvel fun facts", "Chris Hemsworth", "Avengers Doomsday", "Marvel", "MCU"],
-  "reel_caption": "Fun fact: Thor only exists because Stan Lee wanted someone stronger than the Hulk. ⚡\n\nIn his memoir Excelsior!, Lee says his answer was: \"Don't make him human, make him a god.\" Thor debuted in Journey into Mystery #83 (Aug. 1962), plotted by Lee, scripted by Larry Lieber and drawn by Jack Kirby. Lee picked the Norse gods because he felt people knew them less than the Greek and Roman ones.\n\nSixty-plus years later, Chris Hemsworth is still swinging the hammer in Avengers: Doomsday.\n\nThor or Hulk: who's stronger? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: Stan Lee's Excelsior!, The JC, Inverse\n\n#Thor #Hulk #StanLee #JackKirby #MarvelComics #ChrisHemsworth #AvengersDoomsday #Marvel #MCU #ComicBookFacts"
+  "yt_tags": [
+    "Thor",
+    "Thor origin",
+    "Stan Lee",
+    "Thor vs Hulk",
+    "Hulk",
+    "Jack Kirby",
+    "Journey into Mystery 83",
+    "Marvel fun facts",
+    "Chris Hemsworth",
+    "Avengers Doomsday",
+    "Marvel",
+    "MCU"
+  ],
+  "reel_caption": "Fun fact: Thor only exists because Stan Lee wanted someone stronger than the Hulk. ⚡\n\nIn his memoir Excelsior!, Lee says his answer was: \"Don't make him human, make him a god.\" Thor debuted in Journey into Mystery #83 (Aug. 1962), plotted by Lee, scripted by Larry Lieber and drawn by Jack Kirby. Lee picked the Norse gods because he felt people knew them less than the Greek and Roman ones.\n\nSixty-plus years later, Chris Hemsworth is still swinging the hammer in Avengers: Doomsday.\n\nThor or Hulk: who's stronger? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: Stan Lee's Excelsior!, The JC, Inverse\n\n#Thor #Hulk #StanLee #JackKirby #MarvelComics #ChrisHemsworth #AvengersDoomsday #Marvel #MCU #ComicBookFacts",
+  "voiceover": "vo-standard.wav"
 }

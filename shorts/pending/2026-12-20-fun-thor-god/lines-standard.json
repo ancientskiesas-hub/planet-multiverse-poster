@@ -1,0 +1,58 @@
+[
+ {
+  "line": 1,
+  "text": "Thor only exists because Stan Lee wanted someone stronger than the Hulk.",
+  "start": 0.0,
+  "end": 4.0,
+  "heard": "Thor only exists because Stan Lee wanted someone stronger than the Hulk.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 2,
+  "text": "After the Hulk, Lee asked himself how you make someone stronger than the strongest person.",
+  "start": 4.3,
+  "end": 9.22,
+  "heard": "After the Hulk, Lee asked himself how you make someone stronger than the strongest person.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 3,
+  "text": "His answer, in his memoir Excelsior: don't make him human, make him a god.",
+  "start": 9.52,
+  "end": 14.33,
+  "heard": "His answer, in his memoir Excelsior, don't make him human, make him a god.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 4,
+  "text": "Thor debuted in Journey into Mystery number eighty-three, in August nineteen sixty-two, drawn by Jack Kirby.",
+  "start": 14.63,
+  "end": 20.71,
+  "heard": "Thor debuted in Journey into Mystery number 83 in August 1962, drawn by Jack Kirby.",
+  "word_miss": 0.22
+ },
+ {
+  "line": 5,
+  "text": "Lee went with the Norse gods because he felt people knew them less than the Greek and Roman ones.",
+  "start": 21.01,
+  "end": 26.05,
+  "heard": "Lee went with the Norse gods because he felt people knew them less than the Greek and Roman ones.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 6,
+  "text": "Sixty-plus years later, Chris Hemsworth is still swinging the hammer in Avengers Doomsday.",
+  "start": 26.35,
+  "end": 31.6,
+  "heard": "60-plus years later, Chris Hemsworth is still swinging the hammer in Avengers Doomsday.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 7,
+  "text": "So settle it. Thor or Hulk, who's stronger? Tell me in the comments, and follow for more Marvel news.",
+  "start": 31.9,
+  "end": 38.91,
+  "heard": "So settle it. Thor or Hulk who stronger? Tell me in the comments and follow for more Marvel news.",
+  "word_miss": 0.05
+ }
+]
