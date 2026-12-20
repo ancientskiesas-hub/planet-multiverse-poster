@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun fact", "headline": "Marvel tested Cap's return <t>with a fake</t>", "img": "st114c.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Fun fact", "headline": "Marvel tested Cap's return <t>with a fake</t>", "img": "st114c.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "Readers said yes: <t>Cap lives again</t>", "sub": "In Strange Tales #114 (1963), Stan Lee and Jack Kirby had \"Captain America\" fight the Human Torch, but he turned out to be the villain the Acrobat in disguise. A closing note admitted the story was a test to see if readers wanted Cap back. The real Cap returned in Avengers #4 (March 1964), revived after decades frozen in ice.", "img": "av4b.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Best Cap <t>comeback</t> ever?", "sub": "The 1964 thaw in Avengers #4, or Steve Rogers' return in Avengers: Doomsday?", "img": "cosplay1.jpg", "pos": "50% 25%"}
+ ]
+}
