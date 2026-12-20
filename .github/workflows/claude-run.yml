@@ -39,6 +39,24 @@ jobs:
           python -m playwright install --with-deps chromium
           git config user.name "Claude"
           git config user.email "noreply@anthropic.com"
+      - name: Check the Anthropic API key
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PM_MODEL: ${{ vars.PM_MODEL || 'claude-sonnet-5-5' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          # One tiny request; prints only the API's error type and message, never the key.
+          code=$(curl -sS -o /tmp/api.json -w '%{http_code}' https://api.anthropic.com/v1/messages \
+            -H "x-api-key: $ANTHROPIC_API_KEY" -H "anthropic-version: 2023-06-01" -H "content-type: application/json" \
+            -d "{\"model\":\"$PM_MODEL\",\"max_tokens\":5,\"messages\":[{\"role\":\"user\",\"content\":\"hi\"}]}")
+          echo "API check: HTTP $code (key length ${#ANTHROPIC_API_KEY})"
+          if [ "$code" != "200" ]; then
+            msg=$(python -c "import json;d=json.load(open('/tmp/api.json'));e=d.get('error',{});print(e.get('type',''),'-',e.get('message',''))" 2>/dev/null || echo "no error body")
+            echo "API error: $msg"
+            python tools/telegram.py notify "⚠️ Anthropic API key check failed (HTTP $code): $msg" || true
+            exit 1
+          fi
       - uses: anthropics/claude-code-action@v1
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
