@@ -1,0 +1,9 @@
+nerdist-og.webp https://cdn.nerdist.com/wp-content/uploads/2025/02/05154522/Sam-Wilson-as-Captain-America-1.webp
+nerdist-first.webp https://cdn.nerdist.com/wp-content/uploads/2025/02/05151431/The-Falcon-First-Appearance.webp
+nerdist-early.webp https://cdn.nerdist.com/wp-content/uploads/2025/02/05152237/The-Falcon-early-appearance.webp
+nerdist-covers.webp https://cdn.nerdist.com/wp-content/uploads/2025/02/05151221/Captain-America-and-the-Falcon-covers.webp
+bc-cap117.jpg https://bleedingcool.com/wp-content/uploads/2022/09/captain-america-117.jpg
+bc-cap117a.jpg https://bleedingcool.com/wp-content/uploads/2022/09/captain-america-117-a.jpg
+disney-og.jpg https://thewaltdisneycompany.com/app/uploads/2025/02/1920_ECA8010_MP01_v0001_WR_r709.091179_R2.jpg
+disney-sam.jpg https://thewaltdisneycompany.com/app/uploads/2025/02/1920_WHO3960_TRL_comp_UPP_v0023.1035.jpg
+sc-falcon.jpg https://townsquare.media/site/442/files/2021/04/falcon-cap-4.jpg
