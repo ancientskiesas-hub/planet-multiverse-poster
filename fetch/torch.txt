@@ -1,0 +1,6 @@
+api1.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize&generator=images&gimlimit=50&titles=Human_Torch_(android)
+api2.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize&generator=images&gimlimit=50&titles=Human_Torch
+api3.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize&generator=images&gimlimit=50&titles=Vision_(Marvel_Comics)
+api4.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize&generator=images&gimlimit=50&titles=Fantastic_Four
+nerd-cover.jpg https://cdn.nerdist.com/wp-content/uploads/2022/10/31155636/Marvel-Comics-1-cover.jpg
+nerd-torch.jpg https://cdn.nerdist.com/wp-content/uploads/2022/10/31154001/Human-Torch-logo-1940s.jpg
