@@ -1,0 +1,5 @@
+cb-doom.jpg https://comicbook.com/wp-content/uploads/sites/4/2026/12/secret-wars-doom.jpg
+gz-throne.jpg https://gizmodo.com/app/uploads/2026/12/Doctor-Doom-Doomsday-throne.jpg
+gz-cap.jpg https://gizmodo.com/app/uploads/2026/12/Captain-America-Doomsday-Instagram.jpg
+gz-thor.jpg https://gizmodo.com/app/uploads/2026/12/Thor-Doomsday-Instagram.jpg
+gz-antman.jpg https://gizmodo.com/app/uploads/2026/12/Ant-Man-Doomsday-Instagram.jpg
