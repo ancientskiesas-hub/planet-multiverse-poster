@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "MCU", "headline": "Feige has Marvel mapped out <t>through 2042</t>", "img": "feige-wsj.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "MCU", "headline": "Feige has Marvel mapped out <t>through 2042</t>", "img": "feige-wsj.jpg", "fit": "contain"},
+  {"pill": "What happened", "headline": "\"Our gift and <t>our curse</t>\"", "sub": "Per a Wall Street Journal interview, Kevin Feige says Doomsday starts a reset and Marvel's release plans now run to 2042, a decade past what was revealed before. On interconnected movies: \"The interconnectivity of our movies is our gift and our curse.\"", "img": "feige-nycc.jpg", "fit": "contain"},
+  {"pill": "What's next", "headline": "Secret Wars: <t>Dec 17, 2027</t>", "sub": "Reports say Secret Wars is still set for December 17, 2027, with production starting in January. Marvel's X-Men reboot, directed by Jake Schreier, is set for May 2028.", "img": "sw-logo.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Does a <t>reset</t> excite you?", "sub": "Fresh start or too much to lose? Tell us below.", "img": "doom.jpg", "pos": "50% 30%"}
+ ]
+}
