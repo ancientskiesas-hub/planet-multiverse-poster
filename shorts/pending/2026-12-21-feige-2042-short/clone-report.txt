@@ -1,0 +1,13 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 27 s; narration: 805 s for 38.8 s of audio
+voice match vs his reference: clone 0.942; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-4.39 miss 14%: Kevin Feige says Marvel's plans now run all the way to 2042.
+  line 2 4.69-14.45 miss 0%: In a Wall Street Journal interview, he said, Avengers Doomsday starts a reset for the MCU, and release plans now go a decade past what was revealed before.
+  line 3 14.75-21.04 miss 0%: On connected movies he said, quote, the interconnectivity of our movies is our gift and our curse.
+  line 4 21.34-27.41 miss 19%: Secret Wars is still reported for December 17, 2027, with production starting in January.
+  line 5 27.71-32.51 miss 13%: The X-Men reboot from director Jake Schreier is set for May 2028.
+  line 6 32.81-38.82 miss 0%: Does a reset excite you or is there too much to lose? Tell me in the comments and follow for more Marvel news.
+total for standard: 833 s
+

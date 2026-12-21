@@ -12,7 +12,8 @@
       "badge": "2042",
       "pill": "MCU",
       "headline": "Marvel is planned through <t>2042</t>",
-      "line": 1
+      "line": 1,
+      "dur": 4.94
     },
     {
       "type": "text",
@@ -22,7 +23,8 @@
       "pill": "THE RESET",
       "headline": "Doomsday starts a <t>reset</t>",
       "sub": "Per Feige in the Wall Street Journal.",
-      "line": 2
+      "line": 2,
+      "dur": 10.06
     },
     {
       "type": "text",
@@ -32,7 +34,8 @@
       "pill": "FEIGE SAYS",
       "headline": "\"Our gift and <t>our curse</t>\"",
       "sub": "On interconnected movies.",
-      "line": 3
+      "line": 3,
+      "dur": 6.59
     },
     {
       "type": "text",
@@ -41,7 +44,8 @@
       "pill": "REPORTED",
       "headline": "Secret Wars: <t>Dec 17, 2027</t>",
       "sub": "Production reportedly starts in January.",
-      "line": 4
+      "line": 4,
+      "dur": 6.37
     },
     {
       "type": "text",
@@ -51,7 +55,8 @@
       "pill": "WHAT'S NEXT",
       "headline": "X-Men reboot: <t>May 2028</t>",
       "sub": "Directed by Jake Schreier.",
-      "line": 5
+      "line": 5,
+      "dur": 5.1
     },
     {
       "type": "poll",
@@ -68,7 +73,8 @@
         "#2ee0c4",
         "#ff4d5a"
       ],
-      "line": 6
+      "line": 6,
+      "dur": 6.81
     }
   ],
   "yt_title": "Feige Says Marvel Is Planned Through 2042",
@@ -84,5 +90,6 @@
     "Marvel",
     "MCU"
   ],
-  "reel_caption": "Marvel is planning all the way to 2042. 👀\n\nPer a Wall Street Journal interview, Kevin Feige says Avengers: Doomsday starts a reset for the MCU, and release plans now run a decade past what was revealed before. \"The interconnectivity of our movies is our gift and our curse.\"\n\nSecret Wars is still reported for Dec 17, 2027, and the X-Men reboot is set for May 2028.\n\nDoes a reset excite you, or is there too much to lose? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: AV Club, Murphy's Multiverse (citing the WSJ)\n\n#KevinFeige #AvengersDoomsday #SecretWars #XMen #Marvel #MCU #MarvelStudios"
+  "reel_caption": "Marvel is planning all the way to 2042. 👀\n\nPer a Wall Street Journal interview, Kevin Feige says Avengers: Doomsday starts a reset for the MCU, and release plans now run a decade past what was revealed before. \"The interconnectivity of our movies is our gift and our curse.\"\n\nSecret Wars is still reported for Dec 17, 2027, and the X-Men reboot is set for May 2028.\n\nDoes a reset excite you, or is there too much to lose? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: AV Club, Murphy's Multiverse (citing the WSJ)\n\n#KevinFeige #AvengersDoomsday #SecretWars #XMen #Marvel #MCU #MarvelStudios",
+  "voiceover": "vo-standard.wav"
 }
