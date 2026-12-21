@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "MCU", "headline": "Marvel's Instagram accounts <t>hail God Emperor Doom</t>", "img": "throne.jpg", "pos": "50% 25%"},
+ "slides": [
+  {"pill": "MCU", "headline": "Marvel's Instagram <t>hails Doom</t>", "img": "throne.jpg", "pos": "50% 25%"},
+  {"pill": "What happened", "headline": "\"All hail <t>God Emperor Doom</t>\"", "sub": "Per Gizmodo, Marvel's character Instagram accounts (Captain America, Black Widow, Deadpool, Wolverine, X-Men and more) wiped their posts and now show that bio with the location \"Battleworld.\"", "img": "cap-ig.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "Thor and Loki: <t>Valhalla</t>", "sub": "Thor and Loki's accounts list \"Valhalla\" as their location, and Ant-Man's bio reads \"Always eat your cake, don't put it off.\" Gizmodo says the Avengers, Guardians, Eternals and Spider-Man accounts weren't changed. Marvel hasn't commented.", "img": "thor-ig.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Ready for <t>Battleworld</t>?", "sub": "Secret Wars is set for Dec 17, 2027. Tell us below.", "img": "doom.jpg", "pos": "50% 30%"}
+ ]
+}
