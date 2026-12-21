@@ -1,0 +1,88 @@
+{
+  "pill": "MCU",
+  "follow_text": "Follow for more Marvel news",
+  "vo_start": 0.25,
+  "beats": [
+    {
+      "type": "opener",
+      "left": "feige-nycc.jpg",
+      "right": "doom.jpg",
+      "left_pos": "50% 35%",
+      "right_pos": "50% 30%",
+      "badge": "2042",
+      "pill": "MCU",
+      "headline": "Marvel is planned through <t>2042</t>",
+      "line": 1
+    },
+    {
+      "type": "text",
+      "img": "doom.jpg",
+      "fit": "cover",
+      "pos": "50% 30%",
+      "pill": "THE RESET",
+      "headline": "Doomsday starts a <t>reset</t>",
+      "sub": "Per Feige in the Wall Street Journal.",
+      "line": 2
+    },
+    {
+      "type": "text",
+      "img": "feige-nycc.jpg",
+      "fit": "cover",
+      "pos": "50% 30%",
+      "pill": "FEIGE SAYS",
+      "headline": "\"Our gift and <t>our curse</t>\"",
+      "sub": "On interconnected movies.",
+      "line": 3
+    },
+    {
+      "type": "text",
+      "img": "sw-logo.jpg",
+      "fit": "contain",
+      "pill": "REPORTED",
+      "headline": "Secret Wars: <t>Dec 17, 2027</t>",
+      "sub": "Production reportedly starts in January.",
+      "line": 4
+    },
+    {
+      "type": "text",
+      "img": "doom.jpg",
+      "fit": "cover",
+      "pos": "30% 40%",
+      "pill": "WHAT'S NEXT",
+      "headline": "X-Men reboot: <t>May 2028</t>",
+      "sub": "Directed by Jake Schreier.",
+      "line": 5
+    },
+    {
+      "type": "poll",
+      "img": "feige-nycc.jpg",
+      "fit": "cover",
+      "pos": "50% 30%",
+      "pill": "YOUR TURN",
+      "question": "Does a <t>reset</t> excite you?",
+      "options": [
+        "✅ Yes",
+        "❌ Too much to lose"
+      ],
+      "colors": [
+        "#2ee0c4",
+        "#ff4d5a"
+      ],
+      "line": 6
+    }
+  ],
+  "yt_title": "Feige Says Marvel Is Planned Through 2042",
+  "yt_description": "Kevin Feige says Avengers: Doomsday kicks off a reset for the MCU, and Marvel's release plans now run all the way to 2042, a decade longer than previously revealed, per a Wall Street Journal interview. On the connected-universe model, Feige said: \"The interconnectivity of our movies is our gift and our curse.\"\n\nSecret Wars is still reported for December 17, 2027, with production starting in January, and the X-Men reboot from director Jake Schreier is set for May 2028.\n\nDoes a reset excite you, or is there too much to lose? Tell me in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: AV Club, Murphy's Multiverse (citing the Wall Street Journal)\n\n#shorts #KevinFeige #AvengersDoomsday #SecretWars #XMen #Marvel #MCU #MarvelStudios",
+  "yt_tags": [
+    "Kevin Feige",
+    "Marvel 2042",
+    "MCU reset",
+    "Avengers Doomsday",
+    "Secret Wars",
+    "X-Men reboot",
+    "Marvel Studios",
+    "Marvel",
+    "MCU"
+  ],
+  "reel_caption": "Marvel is planning all the way to 2042. 👀\n\nPer a Wall Street Journal interview, Kevin Feige says Avengers: Doomsday starts a reset for the MCU, and release plans now run a decade past what was revealed before. \"The interconnectivity of our movies is our gift and our curse.\"\n\nSecret Wars is still reported for Dec 17, 2027, and the X-Men reboot is set for May 2028.\n\nDoes a reset excite you, or is there too much to lose? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: AV Club, Murphy's Multiverse (citing the WSJ)\n\n#KevinFeige #AvengersDoomsday #SecretWars #XMen #Marvel #MCU #MarvelStudios"
+}
