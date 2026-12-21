@@ -1,0 +1,13 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 20 s; narration: 310 s for 33.4 s of audio
+voice match vs his reference: clone 0.945; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-5.52 miss 0%: Tom Holland says the re-edit of Spider-Man brand new day was quote horrendous.
+  line 2 5.82-10.65 miss 0%: He told his brother Sam on Grill the Guest that test screenings led to re-edits.
+  line 3 10.95-14.34 miss 0%: He said the film went through, quote, 10, 12 different edits.
+  line 4 14.64-20.69 miss 5%: He first wanted to go back to the earlier cut, but director Destin Daniel Kretin talked him through the studio's ideas.
+  line 5 20.99-28.56 miss 21%: The movie still holds 90% on Rotten Tomatoes and about $2.5 billion worldwide per screen rant.
+  line 6 28.86-33.37 miss 0%: Did the edits help? Tell me in the comments and follow for more Marvel news.
+total for standard: 331 s
+

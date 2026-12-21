@@ -1,0 +1,50 @@
+[
+ {
+  "line": 1,
+  "text": "Tom Holland says the re-edit of Spider-Man: Brand New Day was, quote, horrendous.",
+  "start": 0.0,
+  "end": 5.52,
+  "heard": "Tom Holland says the re-edit of Spider-Man brand new day was quote horrendous.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 2,
+  "text": "He told his brother Sam on Grill the Guest that test screenings led to re-edits.",
+  "start": 5.82,
+  "end": 10.65,
+  "heard": "He told his brother Sam on Grill the Guest that test screenings led to re-edits.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 3,
+  "text": "He said the film went through, quote, ten, twelve different edits.",
+  "start": 10.95,
+  "end": 14.34,
+  "heard": "He said the film went through, quote, 10, 12 different edits.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 4,
+  "text": "He first wanted to go back to the earlier cut, but director Destin Daniel Cretton talked him through the studio's ideas.",
+  "start": 14.64,
+  "end": 20.69,
+  "heard": "He first wanted to go back to the earlier cut, but director Destin Daniel Kretin talked him through the studio's ideas.",
+  "word_miss": 0.05
+ },
+ {
+  "line": 5,
+  "text": "The movie still holds ninety percent on Rotten Tomatoes and about two point five billion dollars worldwide, per ScreenRant.",
+  "start": 20.99,
+  "end": 28.56,
+  "heard": "The movie still holds 90% on Rotten Tomatoes and about $2.5 billion worldwide per screen rant.",
+  "word_miss": 0.21
+ },
+ {
+  "line": 6,
+  "text": "Did the edits help? Tell me in the comments, and follow for more Marvel news.",
+  "start": 28.86,
+  "end": 33.37,
+  "heard": "Did the edits help? Tell me in the comments and follow for more Marvel news.",
+  "word_miss": 0.0
+ }
+]
