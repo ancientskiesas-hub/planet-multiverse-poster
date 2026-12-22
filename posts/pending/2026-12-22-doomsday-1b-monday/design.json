@@ -1,0 +1,8 @@
+{
+ "x": {"pill":"Avengers: Doomsday","headline":"Doomsday <t>crosses $1 billion</t> worldwide","img":"doom-stairs.jpg","pos":"50% 40%"},
+ "slides": [
+  {"pill":"Avengers: Doomsday","headline":"<t>$1 BILLION</t> and counting","sub":"Doomsday crosses the milestone","img":"doom-stairs.jpg","pos":"50% 40%"},
+  {"pill":"What happened","headline":"A <t>$47M Monday</t> in the U.S.","sub":"Per Deadline, Avengers: Doomsday crossed $1 billion worldwide after a record U.S. Monday of about $47 million (early estimate). The film opened to $977.5M globally, including $365.3M domestic, a record, over the weekend.","img":"doom-teaser.jpg","fit":"contain"},
+  {"pill":"Your turn","headline":"Seen it <t>yet</t>?","sub":"Going back for a second watch? Tell us below.","img":"doom-poster.jpg","fit":"contain"}
+ ]
+}
