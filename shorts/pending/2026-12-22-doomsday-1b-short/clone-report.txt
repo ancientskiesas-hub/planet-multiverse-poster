@@ -1,0 +1,13 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 30 s; narration: 528 s for 30.4 s of audio
+voice match vs his reference: clone 0.942; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-3.94 miss 12%: Avengers Doomsday just crossed $1 billion worldwide.
+  line 2 4.24-9.52 miss 6%: Deadline says it got there after a record U.S. Monday of about $47 million.
+  line 3 9.82-14.30 miss 14%: It opened to $977.5 million globally last weekend.
+  line 4 14.60-19.60 miss 6%: that included $365.3 million in the U.S., a record opening.
+  line 5 19.90-23.58 miss 0%: The Monday number is an early estimate, so it could still change.
+  line 6 23.88-30.41 miss 0%: Have you seen it yet, or are you going back for a second watch? Tell me in the comments, and follow for more Marvel News.
+total for standard: 559 s
+

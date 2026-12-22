@@ -1,0 +1,50 @@
+[
+ {
+  "line": 1,
+  "text": "Avengers Doomsday just crossed one billion dollars worldwide.",
+  "start": 0.0,
+  "end": 3.94,
+  "heard": "Avengers Doomsday just crossed $1 billion worldwide.",
+  "word_miss": 0.12
+ },
+ {
+  "line": 2,
+  "text": "Deadline says it got there after a record U.S. Monday of about forty-seven million dollars.",
+  "start": 4.24,
+  "end": 9.52,
+  "heard": "Deadline says it got there after a record U.S. Monday of about $47 million.",
+  "word_miss": 0.06
+ },
+ {
+  "line": 3,
+  "text": "It opened to nine hundred seventy-seven point five million dollars globally last weekend.",
+  "start": 9.82,
+  "end": 14.3,
+  "heard": "It opened to $977.5 million globally last weekend.",
+  "word_miss": 0.14
+ },
+ {
+  "line": 4,
+  "text": "That included three hundred sixty-five point three million in the U.S., a record opening.",
+  "start": 14.6,
+  "end": 19.6,
+  "heard": "that included $365.3 million in the U.S., a record opening.",
+  "word_miss": 0.06
+ },
+ {
+  "line": 5,
+  "text": "The Monday number is an early estimate, so it could still change.",
+  "start": 19.9,
+  "end": 23.58,
+  "heard": "The Monday number is an early estimate, so it could still change.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 6,
+  "text": "Have you seen it yet, or are you going back for a second watch? Tell me in the comments, and follow for more Marvel news.",
+  "start": 23.88,
+  "end": 30.41,
+  "heard": "Have you seen it yet, or are you going back for a second watch? Tell me in the comments, and follow for more Marvel News.",
+  "word_miss": 0.0
+ }
+]
