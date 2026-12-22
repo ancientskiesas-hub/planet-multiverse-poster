@@ -1,92 +1,93 @@
 {
-  "pill": "MCU",
-  "follow_text": "Follow for more Marvel news",
-  "vo_start": 0.25,
-  "beats": [
-    {
-      "type": "opener",
-      "left": "throne.jpg",
-      "right": "doom.jpg",
-      "left_pos": "50% 25%",
-      "right_pos": "50% 30%",
-      "badge": "DOOM",
-      "pill": "MCU",
-      "headline": "Marvel's Instagram <t>hails Doom</t>",
-      "line": 1,
-      "dur": 3.23
-    },
-    {
-      "type": "text",
-      "img": "cap-ig.jpg",
-      "fit": "contain",
-      "pill": "WHAT HAPPENED",
-      "headline": "\"All hail <t>God Emperor Doom</t>\"",
-      "sub": "Character accounts wiped their posts. Location: Battleworld.",
-      "line": 2,
-      "dur": 8.64
-    },
-    {
-      "type": "text",
-      "img": "cap-ig.jpg",
-      "fit": "contain",
-      "pill": "THE BIO",
-      "headline": "Bios now read <t>Doom</t>",
-      "sub": "Via Gizmodo.",
-      "line": 3,
-      "dur": 6.31
-    },
-    {
-      "type": "text",
-      "img": "thor-ig.jpg",
-      "fit": "contain",
-      "pill": "THE DETAILS",
-      "headline": "Thor and Loki: <t>Valhalla</t>",
-      "sub": "Ant-Man: \"Always eat your cake, don't put it off.\"",
-      "line": 4,
-      "dur": 8.3
-    },
-    {
-      "type": "text",
-      "img": "doom.jpg",
-      "fit": "cover",
-      "pos": "50% 30%",
-      "pill": "NOT ALL CHANGED",
-      "headline": "Avengers, Spider-Man <t>untouched</t>",
-      "sub": "Marvel hasn't commented.",
-      "line": 5,
-      "dur": 10.86
-    },
-    {
-      "type": "poll",
-      "img": "throne.jpg",
-      "fit": "cover",
-      "pos": "50% 25%",
-      "pill": "YOUR TURN",
-      "question": "Ready for <t>Battleworld</t>?",
-      "options": [
-        "✅ Yes",
-        "😬 Not yet"
-      ],
-      "colors": [
-        "#2ee0c4",
-        "#ff4d5a"
-      ],
-      "line": 6,
-      "dur": 5.61
-    }
-  ],
-  "yt_title": "Marvel's Instagram Just Hailed God Emperor Doom",
-  "yt_description": "Marvel's character Instagram accounts have been wiped and taken over by Doom. Per Gizmodo, accounts for Captain America, Black Widow, Deadpool, Wolverine, the X-Men and more cleared their posts, and their bios now read \"ALL HAIL GOD EMPEROR DOOM\" with the location set to Battleworld. Thor and Loki's accounts list Valhalla, and Ant-Man's bio reads \"Always eat your cake, don't put it off.\"\n\nGizmodo says the Avengers, Guardians of the Galaxy, Eternals and Spider-Man accounts weren't changed, and Marvel hasn't commented. Avengers: Secret Wars is set for December 17, 2027.\n\nAre you ready for Battleworld? Tell me in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Gizmodo, ComicBook.com\n\n#shorts #DoctorDoom #Battleworld #SecretWars #AvengersDoomsday #Marvel #MCU #MarvelStudios",
-  "yt_tags": [
-    "Doctor Doom",
-    "Battleworld",
-    "Secret Wars",
-    "Avengers Doomsday",
-    "Marvel Instagram",
-    "Marvel Studios",
-    "Marvel",
-    "MCU"
-  ],
-  "reel_caption": "Marvel's Instagram just got taken over by Doom. 👑\n\nPer Gizmodo, accounts for Captain America, Black Widow, Deadpool, Wolverine, the X-Men and more wiped their posts and now read \"ALL HAIL GOD EMPEROR DOOM\" with the location Battleworld. Thor and Loki's accounts say Valhalla. Marvel hasn't commented. Secret Wars is set for Dec 17, 2027.\n\nAre you ready for Battleworld? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: Gizmodo, ComicBook.com\n\n#DoctorDoom #Battleworld #SecretWars #AvengersDoomsday #Marvel #MCU #MarvelStudios",
-  "voiceover": "vo-standard.wav"
+ "pill": "MCU",
+ "follow_text": "Follow for more Marvel news",
+ "vo_start": 0.25,
+ "beats": [
+  {
+   "type": "opener",
+   "left": "throne.jpg",
+   "right": "doom.jpg",
+   "left_pos": "50% 25%",
+   "right_pos": "50% 30%",
+   "badge": "DOOM",
+   "pill": "MCU",
+   "headline": "Marvel's Instagram <t>hails Doom</t>",
+   "line": 1,
+   "dur": 3.23
+  },
+  {
+   "type": "text",
+   "img": "cap-ig.jpg",
+   "fit": "contain",
+   "pill": "WHAT HAPPENED",
+   "headline": "\"All hail <t>God Emperor Doom</t>\"",
+   "sub": "Character accounts wiped their posts. Location: Battleworld.",
+   "line": 2,
+   "dur": 8.64
+  },
+  {
+   "type": "text",
+   "img": "cap-ig.jpg",
+   "fit": "contain",
+   "pill": "THE BIO",
+   "headline": "Bios now read <t>Doom</t>",
+   "sub": "Via Gizmodo.",
+   "line": 3,
+   "dur": 6.31
+  },
+  {
+   "type": "text",
+   "img": "thor-ig.jpg",
+   "fit": "contain",
+   "pill": "THE DETAILS",
+   "headline": "Thor and Loki: <t>Valhalla</t>",
+   "sub": "Ant-Man: \"Always eat your cake, don't put it off.\"",
+   "line": 4,
+   "dur": 8.3
+  },
+  {
+   "type": "text",
+   "img": "doom.jpg",
+   "fit": "cover",
+   "pos": "50% 30%",
+   "pill": "NOT ALL CHANGED",
+   "headline": "Avengers, Spider-Man <t>untouched</t>",
+   "sub": "Marvel hasn't commented.",
+   "line": 5,
+   "dur": 10.86
+  },
+  {
+   "type": "poll",
+   "img": "throne.jpg",
+   "fit": "cover",
+   "pos": "50% 25%",
+   "pill": "YOUR TURN",
+   "question": "Ready for <t>Battleworld</t>?",
+   "options": [
+    "✅ Yes",
+    "😬 Not yet"
+   ],
+   "colors": [
+    "#2ee0c4",
+    "#ff4d5a"
+   ],
+   "line": 6,
+   "dur": 5.61
+  }
+ ],
+ "yt_title": "Marvel's Instagram Just Hailed God Emperor Doom",
+ "yt_description": "Marvel's character Instagram accounts have been wiped and taken over by Doom. Per Gizmodo, accounts for Captain America, Black Widow, Deadpool, Wolverine, the X-Men and more cleared their posts, and their bios now read \"ALL HAIL GOD EMPEROR DOOM\" with the location set to Battleworld. Thor and Loki's accounts list Valhalla, and Ant-Man's bio reads \"Always eat your cake, don't put it off.\"\n\nGizmodo says the Avengers, Guardians of the Galaxy, Eternals and Spider-Man accounts weren't changed, and Marvel hasn't commented. Avengers: Secret Wars is set for December 17, 2027.\n\nAre you ready for Battleworld? Tell me in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Gizmodo, ComicBook.com\n\n#shorts #DoctorDoom #Battleworld #SecretWars #AvengersDoomsday #Marvel #MCU #MarvelStudios",
+ "yt_tags": [
+  "Doctor Doom",
+  "Battleworld",
+  "Secret Wars",
+  "Avengers Doomsday",
+  "Marvel Instagram",
+  "Marvel Studios",
+  "Marvel",
+  "MCU"
+ ],
+ "reel_caption": "Marvel's Instagram just got taken over by Doom. 👑\n\nPer Gizmodo, accounts for Captain America, Black Widow, Deadpool, Wolverine, the X-Men and more wiped their posts and now read \"ALL HAIL GOD EMPEROR DOOM\" with the location Battleworld. Thor and Loki's accounts say Valhalla. Marvel hasn't commented. Secret Wars is set for Dec 17, 2027.\n\nAre you ready for Battleworld? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: Gizmodo, ComicBook.com\n\n#DoctorDoom #Battleworld #SecretWars #AvengersDoomsday #Marvel #MCU #MarvelStudios",
+ "voiceover": "vo-standard.wav",
+ "offered": "2026-12-22T17:04:26Z"
 }
