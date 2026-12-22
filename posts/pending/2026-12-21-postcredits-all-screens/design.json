@@ -1,0 +1,38 @@
+{
+ "x": {
+  "pill": "Avengers: Doomsday",
+  "headline": "Doomsday's end-credits scene <t>is coming to every screen</t>",
+  "img": "doom-cb.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Avengers: Doomsday",
+   "headline": "Disney <t>reverses course</t> on the end-credits scene",
+   "sub": "No longer Infinity Vision only",
+   "img": "doom-hood.jpg",
+   "pos": "50% 30%"
+  },
+  {
+   "pill": "What happened",
+   "headline": "Standard screens <t>can play it now</t>",
+   "sub": "Per Deadline, Disney told exhibitors the post-credit scene is now available to program on non-Infinity Vision screens. The keys will be sent unencrypted. Theaters had reportedly dealt with customers demanding refunds.",
+   "img": "joblo-og.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "The <t>backlash</t> was loud",
+   "sub": "Disney had confirmed the scene was Infinity Vision only, about 5,500 premium screens. Deadline reports more than 65% of Doomsday's opening-weekend domestic gross came from standard screenings. Check your theater's showtimes: it's up to each one to program it.",
+   "img": "yahoo-lead.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Did you <t>miss the scene</t>?",
+   "sub": "Will you go back to catch it? Tell us below.",
+   "img": "doom-cb.jpg",
+   "fit": "contain"
+  }
+ ]
+}
