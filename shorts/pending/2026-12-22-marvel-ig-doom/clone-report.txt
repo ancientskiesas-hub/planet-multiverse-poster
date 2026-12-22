@@ -1,0 +1,13 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 27 s; narration: 745 s for 41.9 s of audio
+voice match vs his reference: clone 0.938; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-2.68 miss 0%: Did Dr. Doom just take over Marvel's Instagram?
+  line 2 2.98-11.32 miss 5%: her gizmodo, Marvel's character accounts, including Captain America, Black Widow, Deadpool, Wolverine, and the X-Men, wiped their posts.
+  line 3 11.62-17.63 miss 0%: Their bios now read, quote, all hail God-Emperor Doom with the location set to Battleworld.
+  line 4 17.93-25.93 miss 0%: Thor and Loki's accounts say, Valhalla instead. And Ant-Man's bio reads, always eat your cake, don't put it off.
+  line 5 26.23-36.80 miss 11%: The Avengers, Guardians of the Galaxy, Eternals and Spider-Man accounts weren't changed and Marvel hasn't commented. Secret Wars is set for December 17, 2027.
+  line 6 37.09-41.90 miss 0%: Are you ready for Battleworld? Tell me in the comments and follow for more Marvel News.
+total for standard: 773 s
+
