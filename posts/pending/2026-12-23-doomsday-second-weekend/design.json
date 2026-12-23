@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Avengers: Doomsday",
+  "headline": "Second weekend <t>forecast</t>",
+  "img": "scoop-hero.png",
+  "pos": "50% 40%"
+ },
+ "slides": [
+  {
+   "pill": "Avengers: Doomsday",
+   "headline": "Weekend two <t>forecast</t>",
+   "sub": "Projections: $116M to $150M, depending on the source",
+   "img": "scoop-hero.png",
+   "pos": "50% 40%"
+  },
+  {
+   "pill": "The forecasts",
+   "headline": "Forecasters <t>disagree</t>",
+   "sub": "Variety's projection, as reported by The Disney Scoop, is $116M to $127M for Doomsday's second weekend. Boxoffice Pro forecasts $140M to $150M, expecting about a 60% drop. Both follow the record $365M opening. These are projections, not results.",
+   "img": "doom-stairs.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Where does it <t>land</t>?",
+   "sub": "Closer to $116M or $150M? Tell us below.",
+   "img": "doom-poster.jpg",
+   "fit": "contain"
+  }
+ ]
+}
