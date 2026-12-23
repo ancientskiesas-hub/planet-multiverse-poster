@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "MCU", "headline": "Russo: Doomsday's cut <t>is the director's cut</t>", "img": "doom.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "MCU", "headline": "Russo: Doomsday's cut <t>is the director's cut</t>", "img": "doom.jpg", "pos": "50% 30%"},
+  {"pill": "What happened", "headline": "\"This is <t>our director's cut</t>\"", "sub": "Asked by CBR about a possible Avengers: Doomsday director's cut, Joe Russo said: \"This is our director's cut. This is the director's cut.\" He added: \"Every cut we've ever released of any Marvel film we have made is our director's cut.\"", "img": "russo.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Want a <t>longer cut</t>?", "sub": "Would you watch an extended Doomsday anyway? Tell us below.", "img": "beast.jpg", "pos": "40% 40%"}
+ ]
+}
