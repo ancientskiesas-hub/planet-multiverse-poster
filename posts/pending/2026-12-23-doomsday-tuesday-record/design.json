@@ -1,0 +1,8 @@
+{
+ "x": {"pill":"Avengers: Doomsday","headline":"Biggest Tuesday <t>ever</t>","img":"cs-hero.jpg","pos":"50% 40%"},
+ "slides": [
+  {"pill":"Avengers: Doomsday","headline":"Biggest <t>Tuesday</t> in box office history","sub":"Doomsday earns about $43.5M","img":"doom-teaser.jpg","pos":"50% 40%"},
+  {"pill":"What happened","headline":"<t>$43.5M</t> beats Brand New Day","sub":"Per Deadline, Avengers: Doomsday took in about $43.5M on Tuesday, Dec. 22 (early estimate). ComingSoon reports that's the biggest Tuesday in domestic box office history, topping Spider-Man: Brand New Day's $42M on Aug. 4.","img":"heroes-ship.jpg","fit":"contain"},
+  {"pill":"Your turn","headline":"Second <t>watch</t>?","sub":"Have you gone back for another look? Tell us below.","img":"doom-poster.jpg","fit":"contain"}
+ ]
+}
