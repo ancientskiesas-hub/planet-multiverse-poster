@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "REPORT", "headline": "Holland's Spider-Man <t>in Secret Wars?</t>", "img": "holland.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "REPORT", "headline": "Holland's Spider-Man <t>in Secret Wars?</t>", "img": "holland.jpg", "pos": "50% 30%"},
+  {"pill": "The details", "headline": "\"It <t>certainly looks</t> like Holland's suit\"", "sub": "Asked by Collider about the Spider-Man suit among Doom's captives in Doomsday, the Russos said: \"I mean, it certainly looks like Tom Holland's Spider suit.\" They didn't confirm his involvement. Collider reports its sources say Holland will play a role in Secret Wars.", "img": "infinity.jpg", "fit": "contain"},
+  {"pill": "Not official yet", "headline": "Secret Wars <t>starts shooting in January</t>", "sub": "Marvel hasn't confirmed Holland's return. Collider says the Russos start shooting Secret Wars in London in January. It opens December 17, 2027.", "img": "sw-doom.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Holland in Secret Wars: <t>yes or no?</t>", "sub": "Is that Spidey in Doom's vault? Tell us below.", "img": "reunion.jpg", "fit": "contain"}
+ ]
+}
