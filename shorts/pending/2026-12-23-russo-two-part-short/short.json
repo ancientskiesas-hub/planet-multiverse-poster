@@ -1,0 +1,86 @@
+{
+  "pill": "DOOMSDAY",
+  "follow_text": "Follow for more Marvel news",
+  "vo_start": 0.25,
+  "beats": [
+    {
+      "type": "opener",
+      "left": "doom.jpg",
+      "right": "russo.jpg",
+      "left_pos": "40% 30%",
+      "right_pos": "50% 30%",
+      "badge": "×2",
+      "pill": "DOOMSDAY",
+      "headline": "Doom is a <t>two-part story</t>",
+      "line": 1
+    },
+    {
+      "type": "text",
+      "img": "russo.jpg",
+      "fit": "contain",
+      "pill": "THE QUOTE",
+      "headline": "\"It's a <t>two-part story</t>\"",
+      "sub": "Joe Russo, to The New York Times.",
+      "line": 2
+    },
+    {
+      "type": "text",
+      "img": "doom.jpg",
+      "fit": "cover",
+      "pos": "40% 30%",
+      "pill": "THE PAYOFF",
+      "headline": "Payoff in the <t>next movie</t>",
+      "sub": "\"We'll see the payoff in the next movie.\"",
+      "line": 3
+    },
+    {
+      "type": "text",
+      "img": "throne.jpg",
+      "fit": "cover",
+      "pos": "50% 50%",
+      "pill": "ANTHONY RUSSO",
+      "headline": "Unpacking Doom over <t>two movies</t>",
+      "sub": "\"Over the course of two movies.\"",
+      "line": 4
+    },
+    {
+      "type": "text",
+      "img": "doom.jpg",
+      "fit": "contain",
+      "pill": "THE CASTING",
+      "headline": "A <t>Stark</t> in the mix",
+      "sub": "Joe Russo on casting Robert Downey Jr.",
+      "line": 5
+    },
+    {
+      "type": "poll",
+      "img": "throne.jpg",
+      "fit": "cover",
+      "pos": "50% 50%",
+      "pill": "YOUR TURN",
+      "question": "Will <t>Secret Wars</t> pay it off?",
+      "options": [
+        "👑 Yes",
+        "🤔 Not sure"
+      ],
+      "colors": [
+        "#2ee0c4",
+        "#ff4d5a"
+      ],
+      "line": 6
+    }
+  ],
+  "yt_title": "Russo: Doctor Doom Is a Two-Part Story",
+  "yt_description": "Joe Russo says Avengers: Doomsday is only half of Doctor Doom's story. He told The New York Times: \"It's a two-part story. We'll see the payoff in the next movie.\"\n\nAnthony Russo said they are \"unpacking Doom over the course of two movies.\" On casting Robert Downey Jr. as Doom, Joe said: \"we thought it was compelling that if Downey was going to play Doom, that there would be a Stark in the mix.\"\n\nWill Secret Wars pay it all off? Tell me in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: GamesRadar, Gizmodo (quoting The New York Times)\n\n#shorts #AvengersDoomsday #SecretWars #DoctorDoom #RussoBrothers #Marvel #MCU #MarvelStudios #MCUnews",
+  "yt_tags": [
+    "Avengers Doomsday",
+    "Doctor Doom",
+    "Russo Brothers",
+    "Secret Wars",
+    "Robert Downey Jr",
+    "Marvel Studios",
+    "Marvel",
+    "MCU"
+  ],
+  "reel_caption": "The Russos say Doomsday is only half of Doom's story! 👑\n\nJoe Russo told The New York Times: \"It's a two-part story. We'll see the payoff in the next movie.\" Anthony Russo said they're \"unpacking Doom over the course of two movies.\"\n\nWill Secret Wars pay it all off? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: GamesRadar, Gizmodo (quoting The New York Times)\n\n#AvengersDoomsday #SecretWars #DoctorDoom #RussoBrothers #Marvel #MCU #MarvelStudios #MCUnews"
+}
