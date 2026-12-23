@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "MCU", "headline": "Russo: Doom is <t>a two-part story</t>", "img": "doom.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "MCU", "headline": "Russo: Doom is <t>a two-part story</t>", "img": "doom.jpg", "pos": "50% 30%"},
+  {"pill": "What happened", "headline": "\"We'll see the <t>payoff</t> in the next movie\"", "sub": "Joe Russo told The New York Times: \"It's a two-part story.\" Anthony Russo said they are \"unpacking Doom over the course of two movies.\" Joe on RDJ's casting: \"we thought it was compelling that if Downey was going to play Doom, that there would be a Stark in the mix.\"", "img": "russo.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Will <t>Secret Wars</t> pay it off?", "sub": "Secret Wars is aimed at Dec 17, 2027. Tell us your Doom theory below.", "img": "throne.jpg", "pos": "50% 50%"}
+ ]
+}
