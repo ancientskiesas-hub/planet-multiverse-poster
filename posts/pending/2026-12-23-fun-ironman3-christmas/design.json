@@ -1,0 +1,32 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Iron Man 3 is a <t>Christmas</t> movie",
+  "img": "cb.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Iron Man 3 is a <t>Christmas</t> movie",
+   "img": "cb.jpg",
+   "pos": "50% 30%",
+   "fit": "contain"
+  },
+  {
+   "pill": "Behind the scenes",
+   "headline": "It <t>wasn't</t> Shane Black's idea",
+   "sub": "Per Empire, Black first had no plan to make it a Christmas movie and relented after co-writer Drew Pearce lobbied him. He said he went along \"largely because of the Christmas Carol aspect\": Tony loses his support and is adrift in Mid-America.",
+   "img": "cs.png",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Is it a <t>Christmas</t> movie?",
+   "sub": "Iron Man 3 or another Marvel Christmas pick? Tell us below. Happy holidays from Planet Multiverse.",
+   "img": "cbm.jpg",
+   "pos": "50% 30%",
+   "fit": "contain"
+  }
+ ]
+}
