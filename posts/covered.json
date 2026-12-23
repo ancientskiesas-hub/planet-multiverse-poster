@@ -3888,8 +3888,9 @@
   "slug": "2026-12-23-doomsday-second-weekend",
   "title": "Doomsday second-weekend forecasts: Variety $116-127M vs Boxoffice Pro $140-150M",
   "source_url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/",
-  "status": "offered",
+  "status": "approved",
   "date": "2026-12-23",
-  "offered": "2026-12-23T21:36:36Z"
+  "offered": "2026-12-23T21:36:36Z",
+  "auto_approved": "2026-12-23T22:08:36Z"
  }
 ]
