@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fan Debate", "headline": "Who's a <t>variant</t> of whom?", "img": "doom.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Fan Debate", "headline": "Who's a <t>variant</t> of whom?", "img": "doom.jpg", "pos": "50% 30%"},
+  {"pill": "The debate", "headline": "Thor sees a <t>Stark</t> face", "sub": "Spoilers. Anthony Russo told the NYT that when Doom's mask comes off, Thor sees \"something that feels like Stark to him.\" Joe Russo: \"The question becomes 'Who's a variant of whom?' But we don't want to give too much away.\" Kevin Feige earlier said Doom is not a Stark variant.", "img": "russo.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Is Doom a <t>Stark</t> variant?", "sub": "Yes, no, or something weirder? Tell us your theory below. Secret Wars is aimed at Dec 17, 2027.", "img": "throne.jpg", "pos": "50% 50%"}
+ ]
+}
