@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "MCU", "headline": "Feige: Marvel will be <t>simple again</t>", "img": "feige-doomsday.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "MCU", "headline": "Feige: Marvel will be <t>simple again</t>", "img": "feige-doomsday.jpg", "fit": "contain"},
+  {"pill": "What happened", "headline": "\"A <t>singular universe</t>\"", "sub": "On Cleo Abram's Huge Conversations podcast, Kevin Feige said that after Doomsday and Secret Wars, things will \"simplify down to a singular universe where all choices have consequences.\"", "img": "feige-nycc.jpg", "fit": "contain"},
+  {"pill": "What's next", "headline": "Secret Wars is <t>next year's only film</t>", "sub": "\"The only movie we have next year is Secret Wars,\" Feige said. It's set for December 17, 2027. The 2028 slate (X-Men, Ghost Rider, Black Panther III) is set in the post-Secret Wars universe.", "img": "sw-logo.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "One universe: <t>yes or no?</t>", "sub": "Is a simpler MCU what you want? Tell us below.", "img": "doom.jpg", "pos": "50% 30%"}
+ ]
+}
