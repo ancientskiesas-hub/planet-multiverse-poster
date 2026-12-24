@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Santa Claus is a <t>mutant</t> in Marvel", "img": "cover.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Santa Claus is a <t>mutant</t> in Marvel", "img": "cover.jpg", "fit": "contain"},
+  {"pill": "Comics history", "headline": "The X-Men met <t>Kris Kringle</t>", "sub": "Marvel Holiday Special (1991) by Scott Lobdell and Dave Cockrum: Cerebro locates the most powerful mutant ever registered, and the X-Men find Santa. He turns the Brotherhood of Evil Mutants into toys and teleports the X-Men away. Source: ComicBook.com, Wikipedia, GamesRadar.", "img": "panel.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Best Marvel <t>Christmas</t> story?", "sub": "Santa, Hawkeye, Iron Man 3 or Marvel Team-Up #1? Tell us below. Merry Christmas Eve from Planet Multiverse.", "img": "xmen-team.png", "fit": "contain"}
+ ]
+}
