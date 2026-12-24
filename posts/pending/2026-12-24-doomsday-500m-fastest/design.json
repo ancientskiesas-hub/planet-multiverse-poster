@@ -1,0 +1,8 @@
+{
+ "x": {"pill":"Avengers: Doomsday","headline":"Fastest to <t>$500M</t>","img":"thor.jpg","pos":"50% 30%"},
+ "slides": [
+  {"pill":"Avengers: Doomsday","headline":"Fastest to <t>$500M</t> domestic","sub":"Ties Spider-Man: Brand New Day","img":"doom-teaser.jpg","pos":"50% 40%"},
+  {"pill":"What happened","headline":"<t>$38.8M</t> Wednesday, a record","sub":"Per Deadline, Doomsday made an estimated $38.8M on Wednesday, Dec. 23, the biggest non-opening Wednesday ever, topping The Force Awakens' $38M. That puts its domestic total at about $494.9M, crossing $500M today and tying Brand New Day for the fastest ever. ComicBookMovie reports about $39M and $495M.","img":"heroes-ship.jpg","fit":"contain"},
+  {"pill":"Your turn","headline":"Second <t>weekend</t>?","sub":"Deadline sees $110M to $150M this weekend. Where does it land? Tell us below.","img":"doom-poster.jpg","fit":"contain"}
+ ]
+}
