@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Daredevil's red suit wasn't the <t>original</t>", "img": "dd1.jpg", "pos": "50% 30%", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Daredevil's red suit wasn't the <t>original</t>", "img": "dd1.jpg", "pos": "50% 30%", "fit": "contain"},
+  {"pill": "Comics history", "headline": "He started in <t>yellow</t>", "sub": "Daredevil #1 (cover dated April 1964) was written by Stan Lee and drawn by Bill Everett. Matt Murdock's first costume was yellow-based. Marvel says it was made from his father's old boxing robes. Source: Marvel.com, 13th Dimension.", "img": "dd1int.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Red by issue <t>#7</t>", "sub": "By Daredevil #7 (1965), he wore the all-red suit, shown here against Namor. Yellow or red: which Daredevil costume is best?", "img": "dd7.jpg", "fit": "contain"}
+ ]
+}
