@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Rocket Raccoon is named after a <t>Beatles</t> song", "img": "cover.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Rocket Raccoon is named after a <t>Beatles</t> song", "img": "cover.jpg", "fit": "contain"},
+  {"pill": "Comics history", "headline": "\"Like the <t>Beatles</t> song?\"", "sub": "Rocket debuted in Marvel Preview #7 (1976), created by Bill Mantlo and Keith Giffen. His name was inspired by the Beatles' 1968 song \"Rocky Raccoon.\" Marvel even winked at it in a 2021 Spider-Man comic. Source: ScreenRant, Wikipedia.", "img": "panel.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Best <t>Rocket</t> moment?", "sub": "From the 1976 comics to the Guardians movies. What's yours? Tell us below.", "img": "groot.jpg", "fit": "contain"}
+ ]
+}
