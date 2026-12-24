@@ -1,0 +1,85 @@
+{
+  "pill": "DOOMSDAY",
+  "follow_text": "Follow for more Marvel news",
+  "vo_start": 0.25,
+  "beats": [
+    {
+      "type": "opener",
+      "left": "doom-teaser.jpg",
+      "right": "thor.jpg",
+      "left_pos": "50% 40%",
+      "right_pos": "50% 30%",
+      "badge": "$500M",
+      "pill": "DOOMSDAY",
+      "headline": "Fastest to <t>$500M</t>?",
+      "line": 1
+    },
+    {
+      "type": "text",
+      "img": "doom-poster.jpg",
+      "fit": "contain",
+      "pill": "WHAT HAPPENED",
+      "headline": "A record <t>$38.8M</t> Wednesday",
+      "sub": "Estimate, per Deadline.",
+      "line": 2
+    },
+    {
+      "type": "text",
+      "img": "heroes-ship.jpg",
+      "fit": "cover",
+      "pos": "50% 40%",
+      "pill": "THE RECORD",
+      "headline": "Biggest non-opening <t>Wednesday</t> ever",
+      "sub": "Tops The Force Awakens' $38M.",
+      "line": 3
+    },
+    {
+      "type": "text",
+      "img": "doom-teaser.jpg",
+      "fit": "contain",
+      "pill": "DOMESTIC",
+      "headline": "About <t>$495M</t> and counting",
+      "sub": "Crosses $500M today, tying Brand New Day.",
+      "line": 4
+    },
+    {
+      "type": "text",
+      "img": "thor.jpg",
+      "fit": "cover",
+      "pos": "50% 30%",
+      "pill": "WHAT'S NEXT",
+      "headline": "Second weekend: <t>$110M-$150M</t>",
+      "sub": "Deadline's forecast.",
+      "line": 5
+    },
+    {
+      "type": "poll",
+      "img": "doom-poster.jpg",
+      "fit": "cover",
+      "pos": "50% 30%",
+      "pill": "YOUR TURN",
+      "question": "Second <t>weekend</t> lands...",
+      "options": [
+        "📉 Under $130M",
+        "📈 $130M or more"
+      ],
+      "colors": [
+        "#ff4d5a",
+        "#2ee0c4"
+      ],
+      "line": 6
+    }
+  ],
+  "yt_title": "Doomsday Ties the Fastest Ever to $500M",
+  "yt_description": "Avengers: Doomsday is crossing $500 million domestic today, tying Spider-Man: Brand New Day as the fastest film ever to get there, per Deadline.\n\nThe film made an estimated $38.8 million on Wednesday, Dec. 23, the biggest non-opening Wednesday ever, topping The Force Awakens' $38 million. That puts its domestic total at about $494.9 million. ComicBookMovie reports about $39 million for the day and $495 million total. Deadline forecasts a second weekend of $110 million to $150 million.\n\nWhere does the second weekend land? Tell me in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Deadline, ComicBookMovie\n\n#shorts #Marvel #AvengersDoomsday #BoxOffice #MCU #MarvelStudios #MCUnews",
+  "yt_tags": [
+    "Avengers Doomsday",
+    "Box office",
+    "Marvel",
+    "MCU",
+    "Spider-Man Brand New Day",
+    "Marvel Studios",
+    "$500 million"
+  ],
+  "reel_caption": "Avengers: Doomsday is flying past $500M! 💥\n\nPer Deadline, it made an estimated $38.8 million on Wednesday, Dec. 23, the biggest non-opening Wednesday ever (The Force Awakens made $38 million). The domestic total is about $494.9 million, and it crosses $500 million today, tying Spider-Man: Brand New Day as the fastest ever. Deadline forecasts a second weekend of $110M to $150M.\n\nWhere does it land? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: Deadline, ComicBookMovie\n\n#Marvel #MCU #AvengersDoomsday #BoxOffice #MarvelStudios #MCUnews"
+}
