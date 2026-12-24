@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "MARVEL RIVALS", "headline": "Rivals gets a <t>Christmas update</t>", "img": "gift.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Marvel Rivals", "headline": "Rivals' <t>Christmas update</t> is here", "img": "gift.jpg", "pos": "50% 30%"},
+  {"pill": "The details", "headline": "Three new <t>winter skins</t>", "sub": "Iron Man's New Arctic Armor, Emma Frost's Frostbite Femme and Invisible Woman's Manhattan Mirage arrive Dec 24 at 9:00 UTC. A Winter Gift event runs through Dec 31: open the Times Square tree once a day, up to 3 times, for Units and the free Cool-Headed emote.", "img": "skins.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Which skin are <t>you grabbing</t>?", "sub": "Tell us below.", "img": "emma.jpg", "fit": "contain"}
+ ]
+}
