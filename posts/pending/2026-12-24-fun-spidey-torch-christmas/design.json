@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Spider-Man's team-up series began with <t>Christmas</t>", "img": "cover.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Spider-Man's team-up series began with <t>Christmas</t>", "img": "cover.jpg", "fit": "contain"},
+  {"pill": "Comics history", "headline": "A <t>Christmas Eve</t> showdown with Sandman", "sub": "Marvel Team-Up #1 (March 1972) pairs Spider-Man and the Human Torch against the Sandman. Per CBR, Sandman asks to see his mother on Christmas Eve, and the heroes let him. Spider-Man hands over a present he bought for Gwen Stacy. Written by Roy Thomas, art by Ross Andru and Mike Esposito.", "img": "grabbag.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Best Marvel <t>Christmas</t> story?", "sub": "Marvel Team-Up #1, Hawkeye, Iron Man 3 or something else? Tell us below. Merry Christmas Eve from Planet Multiverse.", "img": "doomsday.jpg", "pos": "50% 40%", "fit": "contain"}
+ ]
+}
