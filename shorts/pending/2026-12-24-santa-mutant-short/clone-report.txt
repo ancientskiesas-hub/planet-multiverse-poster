@@ -1,0 +1,13 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 21 s; narration: 341 s for 29.2 s of audio
+voice match vs his reference: clone 0.946; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-3.08 miss 0%: Did you know Santa Claus is a mutant in Marvel Comics?
+  line 2 3.38-7.65 miss 31%: It comes from the first Marvel holiday special back in 1991.
+  line 3 7.95-14.99 miss 5%: In the X-Men story by Scott Lobdell and Dave Cochram, Cerebro finds the most powerful mutant ever registered.
+  line 4 15.29-18.04 miss 0%: The X-Men track him down and it's Santa Claus.
+  line 5 18.34-23.33 miss 0%: He turns the Brotherhood of Evil Mutants into toys, then teleports the X-Men away.
+  line 6 23.63-29.20 miss 0%: What's the best Marvel Christmas story? Tell me in the comments and follow for more Marvel news.
+total for standard: 362 s
+
