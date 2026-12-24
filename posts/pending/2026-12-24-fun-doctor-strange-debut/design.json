@@ -1,0 +1,32 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Doctor Strange debuted <t>quietly</t>, without fanfare",
+  "img": "cover.jpg",
+  "pos": "60% 30%",
+  "fit": "contain"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Doctor Strange debuted <t>quietly</t>, without fanfare",
+   "img": "cover.jpg",
+   "pos": "60% 30%",
+   "fit": "contain"
+  },
+  {
+   "pill": "Comics history",
+   "headline": "Strange Tales <t>#110</t>, 1963",
+   "sub": "Stan Lee and Steve Ditko introduced the Sorcerer Supreme in Master of Black Magic. It was not an origin story: Strange entered a man's nightmares and faced the dream villain Nightmare, with help from the Ancient One. Source: TV Insider, Marvel.com.",
+   "img": "st110.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Best <t>Doctor Strange</t> moment?",
+   "sub": "His debut foe was Nightmare. Baron Mordo came next, in issue #111. Comics or movies? Tell us below.",
+   "img": "nightmare.jpg",
+   "fit": "contain"
+  }
+ ]
+}
