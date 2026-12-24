@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Wolverine was meant to be Marvel's <t>Canadian</t> hero", "img": "hulk181.jpg", "pos": "50% 30%", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Wolverine was meant to be Marvel's <t>Canadian</t> hero", "img": "hulk181.jpg", "pos": "50% 30%", "fit": "contain"},
+  {"pill": "Comics history", "headline": "Hulk <t>#181</t>, 1974", "sub": "Roy Thomas wanted a Canadian superhero. Len Wein wrote him and John Romita designed the look and claws. A cameo came in the last panel of #180. Source: CBR, ComicBook.com, SlashFilm.", "img": "comicbook.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Best <t>Wolverine</t> moment?", "sub": "Hulk #181 first put him up against the Hulk. Comics or movies? Tell us below.", "img": "slashfilm.jpg", "fit": "contain"}
+ ]
+}
