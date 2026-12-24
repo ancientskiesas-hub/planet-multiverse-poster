@@ -1,0 +1,6 @@
+sr-og.jpg https://static0.srcdn.com/wordpress/wp-content/uploads/2021/01/Rocket-Raccoon-2.jpg
+sr-spidey.jpg https://static0.srcdn.com/wordpress/wp-content/uploads/2021/01/Spider-Man-Rocket-3-Vertical-TLDR.jpg
+asc-pilot.jpg https://theasc.com/wp-content/uploads/2026/04/Guardians-3-Rocket-piloting-ship.jpg
+asc-rocket.jpg https://theasc.com/wp-content/uploads/2026/04/Guardians-3-Rocket.jpg
+asc-groot.jpg https://theasc.com/wp-content/uploads/2026/04/Guardians-Rocket-and-Groot.jpg
+cbr-rocket.jpg https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/02/guardians-of-the-galaxy-vol-3-rocket-raccoon.jpg
