@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Feige's first Marvel-world job: teaching <t>email</t>", "img": "x-logo.jpg", "pos": "50% 50%", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Feige's start: teaching <t>email</t>", "img": "x-logo.jpg", "pos": "50% 50%", "fit": "contain"},
+  {"pill": "Behind the scenes", "headline": "Then came <t>X-Men</t>", "sub": "Before Marvel Studios, Kevin Feige was an assistant to producer Lauren Shuler Donner. On You've Got Mail (1998), he taught the cast how to use email. She then made him associate producer on X-Men (2000). Source: SlashFilm, Den of Geek.", "img": "xmen1-cover.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "From email to <t>Doomsday</t>", "sub": "The assistant who taught email now runs Marvel Studios. Best Marvel Studios call he's made?", "img": "cyclops.jpg", "fit": "contain"}
+ ]
+}
