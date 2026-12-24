@@ -1,0 +1,50 @@
+[
+ {
+  "line": 1,
+  "text": "Did Avengers: Doomsday just tie the fastest run to five hundred million dollars?",
+  "start": 0.0,
+  "end": 4.94,
+  "heard": "Did Avengers Doomsday just tie the fastest run to $500 million?",
+  "word_miss": 0.08
+ },
+ {
+  "line": 2,
+  "text": "Per Deadline, it made an estimated thirty-eight point eight million dollars on Wednesday, December twenty-third.",
+  "start": 5.24,
+  "end": 11.23,
+  "heard": "per deadline, it made an estimated $38.8 million on Wednesday, December 23.",
+  "word_miss": 0.18
+ },
+ {
+  "line": 3,
+  "text": "That's the biggest non-opening Wednesday ever, topping The Force Awakens' thirty-eight million.",
+  "start": 11.53,
+  "end": 17.06,
+  "heard": "That's the biggest non-opening Wednesday ever, topping The Force Awakens 38 million.",
+  "word_miss": 0.07
+ },
+ {
+  "line": 4,
+  "text": "It puts the domestic total at about four hundred ninety-five million, and it crosses five hundred million today, tying Spider-Man: Brand New Day.",
+  "start": 17.36,
+  "end": 26.1,
+  "heard": "It puts the domestic total at about $495 million, and it crosses $500 million today, tying Spider-Man brand new day.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 5,
+  "text": "Deadline sees a second weekend of one hundred ten to one hundred fifty million dollars.",
+  "start": 26.4,
+  "end": 31.45,
+  "heard": "Deadline sees a second weekend of $110 to $150 million.",
+  "word_miss": 0.07
+ },
+ {
+  "line": 6,
+  "text": "Where does it land? Tell me in the comments, and follow for more Marvel news.",
+  "start": 31.75,
+  "end": 35.91,
+  "heard": "Where does it land? Tell me in the comments and follow for more Marvel News.",
+  "word_miss": 0.0
+ }
+]

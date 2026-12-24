@@ -1,0 +1,13 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 21 s; narration: 385 s for 35.9 s of audio
+voice match vs his reference: clone 0.941; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-4.94 miss 8%: Did Avengers Doomsday just tie the fastest run to $500 million?
+  line 2 5.24-11.23 miss 18%: per deadline, it made an estimated $38.8 million on Wednesday, December 23.
+  line 3 11.53-17.06 miss 7%: That's the biggest non-opening Wednesday ever, topping The Force Awakens 38 million.
+  line 4 17.36-26.10 miss 0%: It puts the domestic total at about $495 million, and it crosses $500 million today, tying Spider-Man brand new day.
+  line 5 26.40-31.45 miss 7%: Deadline sees a second weekend of $110 to $150 million.
+  line 6 31.75-35.91 miss 0%: Where does it land? Tell me in the comments and follow for more Marvel News.
+total for standard: 406 s
+
