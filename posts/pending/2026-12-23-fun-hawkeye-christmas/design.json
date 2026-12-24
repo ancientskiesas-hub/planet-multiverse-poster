@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Hawkeye was Marvel's first <t>holiday</t> show", "img": "party.jpeg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Hawkeye was Marvel's first <t>holiday</t> show", "img": "ice.jpeg", "pos": "50% 30%"},
+  {"pill": "Behind the scenes", "headline": "\"A hundred percent a <t>Christmas</t> show\"", "sub": "Marvel.com says the 2021 Disney+ series is set in New York City a week before Christmas. Kevin Feige told the site: \"I think there's no debating it.\" It premiered Nov. 24, 2021.", "img": "dog.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Best Marvel <t>Christmas</t> story?", "sub": "Hawkeye, Iron Man 3 or something else? Tell us below. Merry Christmas Eve from Planet Multiverse.", "img": "party.jpeg", "pos": "50% 30%", "fit": "contain"}
+ ]
+}
