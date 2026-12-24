@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "The original Secret Wars was made to sell <t>toys</t>", "img": "cover1.jpg", "pos": "50% 30%", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "The original Secret Wars was made to sell <t>toys</t>", "img": "cover1.jpg", "pos": "50% 30%", "fit": "contain"},
+  {"pill": "Behind the scenes", "headline": "Mattel wanted a <t>comic</t>", "sub": "In 1984 Mattel wanted a Marvel toy line, and it wanted a comic to support it. Marvel editor-in-chief Jim Shooter wrote the 12-issue Secret Wars, with issue #1 cover-dated May 1984. Source: Gizmodo, Nerdist, Wikipedia.", "img": "title.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "From toy ad to <t>Marvel legend</t>", "sub": "Secret Wars is now one of Marvel's most famous stories. Are you ready to see Secret Wars on the big screen? Tell us below.", "img": "art.jpg", "fit": "contain"}
+ ]
+}
