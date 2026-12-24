@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Black Widow started as an <t>Iron Man</t> villain", "img": "cover.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Black Widow started as an <t>Iron Man</t> villain", "img": "cover.jpg", "pos": "50% 30%"},
+  {"pill": "Comics history", "headline": "Her first target: <t>Tony Stark</t>", "sub": "Natasha debuted in Tales of Suspense #52, created by Stan Lee, Don Rico and Don Heck. She began as a Soviet spy opposing Iron Man, not as a hero. Source: Marvel.com, ComicBook.com.", "img": "tos52.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Best <t>Black Widow</t> moment?", "sub": "From a Soviet spy to an Avenger. What's yours? Tell us below.", "img": "tos57.jpg", "fit": "contain"}
+ ]
+}
