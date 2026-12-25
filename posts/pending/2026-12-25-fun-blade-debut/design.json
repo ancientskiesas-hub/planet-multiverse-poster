@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Blade debuted in a <t>Dracula</t> comic", "img": "lead.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Blade debuted in a <t>Dracula</t> comic", "img": "lead.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "He <t>saved</t> a couple from vampires", "sub": "Blade first appeared in Tomb of Dracula #10 (July 1973), created by Marv Wolfman and Gene Colan. He rescued a couple from three vampires, then went after Dracula himself. Source: Marvel, Den of Geek.", "img": "attack.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Comics Blade or <t>Wesley Snipes</t>?", "sub": "Green jacket and yellow goggles, or the 1998 Daywalker. Which wins?", "img": "panel.jpg", "fit": "contain"}
+ ]
+}
