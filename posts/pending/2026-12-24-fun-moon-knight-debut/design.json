@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Moon Knight <t>started as</t> a villain",
+  "img": "lead.jpg",
+  "fit": "contain"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Moon Knight <t>started as</t> a villain",
+   "img": "lead.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "Hired to <t>take down</t> Werewolf by Night",
+   "sub": "Moon Knight debuted in Werewolf by Night #32 (1975), created by Doug Moench and Don Perlin. He was the muscle hired to capture Jack Russell, then refused the payment and freed him. Source: Marvel, Nerdist.",
+   "img": "bloody.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Comics or <t>Disney+</t> Moon Knight?",
+   "sub": "From hired muscle to hero. Which version wins?",
+   "img": "og.jpg",
+   "fit": "contain"
+  }
+ ]
+}
