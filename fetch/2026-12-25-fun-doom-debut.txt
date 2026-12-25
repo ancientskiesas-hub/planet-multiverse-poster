@@ -1,0 +1,4 @@
+cover.jpg https://cdn.nerdist.com/wp-content/uploads/2024/07/29155022/Doom-first-appearance.jpg
+mask.jpg https://cdn.nerdist.com/wp-content/uploads/2024/07/29151011/Doom-gets-his-mask.jpg
+promo.webp https://cdn.nerdist.com/wp-content/uploads/2026/11/17114122/Doctor-Doom-Doomsday-Promo.webp
+trailer.webp https://cdn.nerdist.com/wp-content/uploads/2026/07/20064612/Avengers-Doomsday-trailer-Doctor-Doom-2.webp
