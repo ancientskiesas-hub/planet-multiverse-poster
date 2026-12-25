@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Wanda and Pietro began as <t>villains</t>", "img": "wanda-classic.jpg", "pos": "45% 25%"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Wanda and Pietro began as <t>villains</t>", "img": "wanda-classic.jpg", "pos": "45% 25%"},
+  {"pill": "Comics history", "headline": "Magneto's <t>Brotherhood</t> came first", "sub": "Scarlet Witch and Quicksilver debuted in X-Men #4 (1964, Stan Lee and Jack Kirby) as members of the Brotherhood of Evil Mutants. By Avengers #16 (1965) they had joined Captain America's \"three former criminals\" team. Source: Marvel.com, ComicBook.com.", "img": "magneto-cb.png", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Best <t>redemption arc</t> in Marvel?", "sub": "Wanda went from Magneto's Brotherhood to Avenger. Who has come furthest?", "img": "wanda-mom.jpg", "fit": "contain"}
+ ]
+}
