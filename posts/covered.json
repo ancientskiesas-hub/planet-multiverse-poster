@@ -4145,5 +4145,12 @@
   "status": "skipped",
   "date": "2026-12-25",
   "note": "not offered: Wikipedia/Comic Vine fetches blocked this run, so no second source and no hi-res images; retry later"
+ },
+ {
+  "slug": "2026-12-25-doomsday-christmas-eve-24m",
+  "title": "Archynewsy citing Variety/Deadline: Doomsday $24.2M Christmas Eve, ~$519M domestic (not offered: only one aggregator, Variety/Deadline unread; actuals due Sunday)",
+  "source_url": "https://www.archynewsy.com/avengers-doomsday-earns-24-2-million-christmas-eve/",
+  "status": "skipped",
+  "date": "2026-12-25"
  }
 ]
