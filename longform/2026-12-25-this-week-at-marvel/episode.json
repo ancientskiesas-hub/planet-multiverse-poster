@@ -1,0 +1,418 @@
+{
+ "show": "This Week at <t>Marvel</t>",
+ "dates": "Dec 19 to 25, 2026",
+ "tail": 7,
+ "caption_fixes": [
+  [
+   "one hundred seventy five million dollars",
+   "$175 million"
+  ],
+  [
+   "one hundred sixty nine point eight million",
+   "$169.8 million"
+  ],
+  [
+   "three hundred sixty five million dollars",
+   "$365 million"
+  ],
+  [
+   "three hundred sixty million",
+   "$360 million"
+  ],
+  [
+   "about forty seven million dollars",
+   "about $47 million"
+  ],
+  [
+   "one billion dollars",
+   "$1 billion"
+  ],
+  [
+   "about forty three and a half million",
+   "about $43.5 million"
+  ],
+  [
+   "almost thirty nine million",
+   "almost $39 million"
+  ],
+  [
+   "five hundred million",
+   "$500 million"
+  ],
+  [
+   "A plus",
+   "A+"
+  ],
+  [
+   "all time",
+   "all-time"
+  ],
+  [
+   "two part",
+   "two-part"
+  ],
+  [
+   "twenty forty two",
+   "2042"
+  ],
+  [
+   "December seventeenth, twenty twenty seven",
+   "December 17, 2027"
+  ],
+  [
+   "December thirty first",
+   "December 31"
+  ],
+  [
+   "ten or twelve",
+   "10 or 12"
+  ]
+ ],
+ "beats": [
+  {
+   "line": 1,
+   "type": "hook",
+   "img": "doom-teaser.jpg",
+   "pos": "50% 40%",
+   "pill": "Avengers: Doomsday",
+   "headline": "The <t>biggest</t> U.S. opening ever, then <t>more records</t>"
+  },
+  {
+   "line": 2,
+   "type": "title",
+   "img": "doom-stairs.jpg",
+   "pos": "50% 45%"
+  },
+  {
+   "line": 3,
+   "type": "rundown",
+   "img": "throne-room.jpg",
+   "items": [
+    "The record weekend",
+    "Records all week",
+    "The post-credits fix",
+    "Doom takes over Instagram",
+    "The Russos on Doom",
+    "Feige's big plan",
+    "Holland and Secret Wars",
+    "Marvel Rivals at Christmas"
+   ]
+  },
+  {
+   "line": 4,
+   "type": "story",
+   "n": 1,
+   "img": "thor.jpg",
+   "pos": "50% 30%",
+   "pill": "Box office",
+   "headline": "<t>$175M+</t> on day one"
+  },
+  {
+   "line": 5,
+   "type": "detail",
+   "img": "cs-hero.jpg",
+   "pos": "50% 40%",
+   "header": "Biggest <t>opening day</t>",
+   "facts": [
+    [
+     "Avengers: Doomsday",
+     "$175M+"
+    ],
+    [
+     "Spider-Man: Brand New Day",
+     "$169.8M"
+    ]
+   ],
+   "source": "Deadline, Dec 19"
+  },
+  {
+   "line": 6,
+   "type": "story",
+   "n": 2,
+   "img": "team-shield.jpg",
+   "pos": "50% 35%",
+   "pill": "Box office",
+   "headline": "<t>$365M</t>, the biggest U.S. opening ever"
+  },
+  {
+   "line": 7,
+   "type": "detail",
+   "img": "heroes-ship.jpg",
+   "pos": "50% 40%",
+   "header": "The record <t>weekend</t>",
+   "facts": [
+    [
+     "Avengers: Doomsday (U.S.)",
+     "$365M"
+    ],
+    [
+     "Brand New Day (U.S.)",
+     "$360M"
+    ],
+    [
+     "Doomsday worldwide",
+     "about $975M"
+    ],
+    [
+     "Only Endgame opened bigger",
+     "worldwide"
+    ]
+   ],
+   "source": "Variety, The Hollywood Reporter"
+  },
+  {
+   "line": 8,
+   "type": "detail",
+   "img": "cb-thor.jpg",
+   "pos": "50% 30%",
+   "header": "Audience <t>grade</t>",
+   "stat": [
+    "B",
+    "CinemaScore, the first Avengers film below an A"
+   ],
+   "source": "CinemaScore, via Deadline"
+  },
+  {
+   "line": 9,
+   "type": "story",
+   "n": 3,
+   "img": "doom-hood.jpg",
+   "pos": "50% 35%",
+   "pill": "Box office",
+   "headline": "<t>$1 billion</t> worldwide"
+  },
+  {
+   "line": 10,
+   "type": "detail",
+   "img": "cast-photocall.jpg",
+   "pos": "50% 35%",
+   "header": "Records <t>every day</t>",
+   "facts": [
+    [
+     "Monday",
+     "about $47M"
+    ],
+    [
+     "Tuesday",
+     "about $43.5M, best Tuesday ever"
+    ],
+    [
+     "Wednesday",
+     "about $38.8M, a record"
+    ]
+   ],
+   "source": "Deadline, ComingSoon"
+  },
+  {
+   "line": 12,
+   "type": "detail",
+   "img": "doom-cb.jpg",
+   "pos": "50% 35%",
+   "header": "Next stop <t>$500M</t>",
+   "note": [
+    "Christmas Eve",
+    "On track to tie Brand New Day as the fastest movie to $500M in the U.S."
+   ],
+   "source": "Deadline, ComicBookMovie"
+  },
+  {
+   "line": 13,
+   "type": "story",
+   "n": 4,
+   "img": "throne.jpg",
+   "pos": "50% 30%",
+   "pill": "Avengers: Doomsday",
+   "headline": "The end-credits scene <t>comes to every screen</t>"
+  },
+  {
+   "line": 14,
+   "type": "detail",
+   "img": "doom-poster.jpg",
+   "fit": "contain",
+   "header": "Disney <t>reverses course</t>",
+   "note": [
+    "No longer Infinity Vision only",
+    "Theaters can now play the scene on regular screens too."
+   ],
+   "source": "Deadline, GamesRadar"
+  },
+  {
+   "line": 15,
+   "type": "story",
+   "n": 5,
+   "img": "doom-stairs.jpg",
+   "pos": "50% 45%",
+   "pill": "MCU",
+   "headline": "Marvel's Instagram <t>hails Doom</t>"
+  },
+  {
+   "line": 16,
+   "type": "detail",
+   "img": "cap-ig.jpg",
+   "fit": "contain",
+   "header": "All hail <t>Doom</t>",
+   "facts": [
+    [
+     "Bio",
+     "All hail God Emperor Doom"
+    ],
+    [
+     "Location",
+     "Battleworld"
+    ],
+    [
+     "Thor and Loki",
+     "Valhalla"
+    ]
+   ],
+   "source": "Gizmodo, Khaleej Times"
+  },
+  {
+   "line": 17,
+   "type": "story",
+   "n": 6,
+   "img": "doom.jpg",
+   "pos": "50% 30%",
+   "pill": "MCU",
+   "headline": "Russos: Doom is <t>a two-part story</t>"
+  },
+  {
+   "line": 18,
+   "type": "detail",
+   "img": "russo.jpg",
+   "pos": "50% 30%",
+   "header": "No <t>longer cut</t>",
+   "quotes": [
+    [
+     "This is our director's cut.",
+     "Joe Russo"
+    ]
+   ],
+   "source": "CBR, GamesRadar"
+  },
+  {
+   "line": 19,
+   "type": "story",
+   "n": 7,
+   "img": "feige-wsj.jpg",
+   "fit": "contain",
+   "pill": "MCU",
+   "headline": "Feige's plan runs <t>to 2042</t>"
+  },
+  {
+   "line": 20,
+   "type": "detail",
+   "img": "feige-nycc.jpg",
+   "pos": "50% 30%",
+   "header": "A <t>singular</t> universe",
+   "quotes": [
+    [
+     "Simplify down to a singular universe where all choices have consequences.",
+     "Kevin Feige"
+    ]
+   ],
+   "source": "Huge Conversations, via TheWrap, Gizmodo"
+  },
+  {
+   "line": 21,
+   "type": "detail",
+   "img": "sw-logo.jpg",
+   "fit": "contain",
+   "header": "Next <t>year</t>",
+   "facts": [
+    [
+     "Marvel's only 2027 movie",
+     "Secret Wars"
+    ],
+    [
+     "Release date",
+     "Dec 17, 2027"
+    ]
+   ],
+   "source": "Huge Conversations, AV Club"
+  },
+  {
+   "line": 22,
+   "type": "story",
+   "n": 8,
+   "img": "holland.jpg",
+   "pos": "40% 30%",
+   "pill": "Report",
+   "headline": "Holland <t>in Secret Wars?</t>"
+  },
+  {
+   "line": 23,
+   "type": "detail",
+   "img": "infinity.jpg",
+   "pos": "50% 40%",
+   "header": "Not <t>confirmed</t>",
+   "quotes": [
+    [
+     "It certainly looks like Tom Holland's Spider suit.",
+     "The Russos, to Collider"
+    ]
+   ],
+   "source": "Collider"
+  },
+  {
+   "line": 24,
+   "type": "detail",
+   "img": "holland2.jpg",
+   "pos": "60% 35%",
+   "header": "Brand New Day's <t>edits</t>",
+   "quotes": [
+    [
+     "They re-edited the movie, and it was horrendous.",
+     "Tom Holland"
+    ]
+   ],
+   "source": "Grill the Guest, via GamesRadar, AV Club"
+  },
+  {
+   "line": 25,
+   "type": "story",
+   "n": 9,
+   "img": "gift.jpg",
+   "pos": "50% 30%",
+   "pill": "Marvel Rivals",
+   "headline": "Rivals gets a <t>Christmas update</t>"
+  },
+  {
+   "line": 26,
+   "type": "detail",
+   "img": "emma.jpg",
+   "pos": "60% 35%",
+   "header": "Winter <t>costumes</t>",
+   "source": "Marvel Rivals patch notes, Beebom",
+   "facts": [
+    [
+     "Iron Man",
+     "New Arctic Armor"
+    ],
+    [
+     "Emma Frost",
+     "Frostbite Femme"
+    ],
+    [
+     "Invisible Woman",
+     "Manhattan Mirage"
+    ],
+    [
+     "Winter Gift event",
+     "to Dec 31"
+    ]
+   ]
+  },
+  {
+   "line": 27,
+   "type": "outro",
+   "img": "doom-teaser.jpg",
+   "question": "Can Doomsday catch <t>Endgame</t>?"
+  },
+  {
+   "line": 28,
+   "type": "end",
+   "img": "throne-room.jpg"
+  }
+ ]
+}
