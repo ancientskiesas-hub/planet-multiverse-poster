@@ -1,0 +1,13 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 21 s; narration: 203 s for 27.1 s of audio
+voice match vs his reference: clone 0.939; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-5.13 miss 0%: Did you know Marvel drew Nick Fury to look like Samuel L Jackson before he was ever cast?
+  line 2 5.43-10.76 miss 12%: Writer Mark Miller and artist Brian Hitch did it in The Ultimates back in 2002.
+  line 3 11.06-12.10 miss 0%: They never asked him.
+  line 4 12.40-18.31 miss 0%: Jackson found the comic, and he debuted as Fury in the Iron Man post-credits scene in 2008.
+  line 5 18.61-20.17 miss 0%: Comic Face Movie Career
+  line 6 20.47-27.06 miss 0%: So who owns Nick Fury, the comic, or Jackson? Tell me in the comments and follow for more Marvel News.
+total for standard: 224 s
+
