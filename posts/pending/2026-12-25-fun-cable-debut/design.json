@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Cable's first appearance was as a <t>baby</t>",
+  "img": "cable-c.jpg",
+  "fit": "contain"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Cable's first appearance was as a <t>baby</t>",
+   "img": "cable-c.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "Baby Nathan, then <t>Cable</t>",
+   "sub": "The adult Cable debuted in New Mutants #87 (1990), created by Louise Simonson and Rob Liefeld. He had already appeared as the infant Nathan Summers in Uncanny X-Men #201. Source: Marvel.com, Comic Vine.",
+   "img": "nm87-p6.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Cable in the <t>MCU</t>?",
+   "sub": "Would you want to see him on screen? Tell us below.",
+   "img": "cable-c.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  }
+ ]
+}
