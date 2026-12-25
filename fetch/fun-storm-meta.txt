@@ -1,2 +1,0 @@
-storm.json https://en.wikipedia.org/api/rest_v1/page/summary/Storm_(Marvel_Comics)
-gsx.json https://en.wikipedia.org/api/rest_v1/page/summary/Giant-Size_X-Men
