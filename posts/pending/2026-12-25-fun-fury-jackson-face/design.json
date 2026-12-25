@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Marvel drew Fury as <t>Samuel L. Jackson</t> first", "img": "side.png", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Marvel drew Fury as <t>Samuel L. Jackson</t> first", "img": "side.png", "fit": "contain"},
+  {"pill": "The details", "headline": "He found out in a <t>comic shop</t>", "sub": "Mark Millar and Bryan Hitch gave Nick Fury Jackson's look in The Ultimates (2002) without asking his permission. Jackson saw it, called his agent, and was cast as Fury in Iron Man (2008). Source: SlashFilm, Looper.", "img": "slash.jpg", "fit": "contain", "lowres_ok": true},
+  {"pill": "Your turn", "headline": "Best <t>Nick Fury</t> moment in the MCU?", "sub": "Comic face, movie career. Drop your pick below.", "img": "looper.jpg", "fit": "contain", "lowres_ok": true}
+ ]
+}
