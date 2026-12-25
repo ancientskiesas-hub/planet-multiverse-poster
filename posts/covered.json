@@ -4137,5 +4137,13 @@
   "title": "FUN FACT: Storm debuted in Giant-Size X-Men #1 (May 1975, Wein/Cockrum), Marvel.com + Wikipedia (not offered: only ~250px Wikipedia art available, no hi-res image; retry later with better images)",
   "status": "skipped",
   "date": "2026-12-25"
+ },
+ {
+  "slug": "2026-12-25-fun-deadpool-debut",
+  "title": "FUN FACT: Deadpool debuted in New Mutants #98 (Feb 1991, Nicieza/Liefeld), hired by Tolliver to hit Cable (Marvel.com only)",
+  "source_url": "https://www.marvel.com/comics/issue/10441/new-mutants-1983-98",
+  "status": "skipped",
+  "date": "2026-12-25",
+  "note": "not offered: Wikipedia/Comic Vine fetches blocked this run, so no second source and no hi-res images; retry later"
  }
 ]
