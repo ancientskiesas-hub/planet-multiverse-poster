@@ -1,0 +1,50 @@
+[
+ {
+  "line": 1,
+  "text": "Did you know Doctor Doom's origin took two years to tell?",
+  "start": 0.0,
+  "end": 3.61,
+  "heard": "Did you know Dr. Doom's origin took two years to tell?",
+  "word_miss": 0.0
+ },
+ {
+  "line": 2,
+  "text": "He first showed up in Fantastic Four number five, with a cover date of July nineteen sixty-two.",
+  "start": 3.91,
+  "end": 9.49,
+  "heard": "He first showed up in Fantastic Four Number Five with a cover date of July 1962.",
+  "word_miss": 0.22
+ },
+ {
+  "line": 3,
+  "text": "Stan Lee and Jack Kirby created him.",
+  "start": 9.79,
+  "end": 12.06,
+  "heard": "Stan Lee and Jack Kirby created him.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 4,
+  "text": "But his origin story didn't come until Fantastic Four Annual number two, in nineteen sixty-four.",
+  "start": 12.36,
+  "end": 18.48,
+  "heard": "But his origin story didn't come until Fantastic Four, annual number two in 1964.",
+  "word_miss": 0.25
+ },
+ {
+  "line": 5,
+  "text": "Debut first, origin later. Now Doom is front and center in Avengers: Doomsday.",
+  "start": 18.78,
+  "end": 24.07,
+  "heard": "Debut first, origin later. Now Doom is front and center in Avengers Doomsday.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 6,
+  "text": "So who's the better Doom, the comics or Doomsday? Tell me in the comments, and follow for more Marvel news.",
+  "start": 24.37,
+  "end": 30.66,
+  "heard": "So who's the better Doom the comics or doomsday? Tell me in the comments and follow for more Marvel news.",
+  "word_miss": 0.0
+ }
+]

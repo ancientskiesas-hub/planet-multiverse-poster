@@ -1,0 +1,13 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 26 s; narration: 559 s for 30.7 s of audio
+voice match vs his reference: clone 0.940; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-3.61 miss 0%: Did you know Dr. Doom's origin took two years to tell?
+  line 2 3.91-9.49 miss 22%: He first showed up in Fantastic Four Number Five with a cover date of July 1962.
+  line 3 9.79-12.06 miss 0%: Stan Lee and Jack Kirby created him.
+  line 4 12.36-18.48 miss 25%: But his origin story didn't come until Fantastic Four, annual number two in 1964.
+  line 5 18.78-24.07 miss 0%: Debut first, origin later. Now Doom is front and center in Avengers Doomsday.
+  line 6 24.37-30.66 miss 0%: So who's the better Doom the comics or doomsday? Tell me in the comments and follow for more Marvel news.
+total for standard: 585 s
+
