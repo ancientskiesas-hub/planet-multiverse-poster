@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Namor was in Marvel's <t>very first</t> comic", "img": "mc1-cover.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Namor was in Marvel's <t>very first</t> comic", "img": "mc1-cover.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "Marvel Comics #1, <t>1939</t>", "sub": "Created by writer-artist Bill Everett, the undersea antihero Namor the Sub-Mariner appeared in Marvel Comics #1 (cover dated October 1939), the first comic from Timely, with the Human Torch. Marvel calls him the very first Marvel character ever. Source: Marvel.com, Nerdist.", "img": "namor-1939.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Namor's <t>next</t> move?", "sub": "Should he be a hero or a villain in the MCU? Tell us below.", "img": "mc1-featured.jpg", "fit": "contain"}
+ ]
+}
