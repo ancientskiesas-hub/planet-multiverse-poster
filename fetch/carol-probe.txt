@@ -1,5 +1,0 @@
-cd.json https://en.wikipedia.org/w/api.php?action=query&titles=Carol_Danvers&prop=pageimages&piprop=original&format=json
-cd2.json https://en.wikipedia.org/w/api.php?action=query&generator=images&titles=Carol_Danvers&gimlimit=60&prop=imageinfo&iiprop=url|size&format=json
-m1.html https://marvel.com/articles/comics/today-in-marvel-history-ms-marvel-1
-m2.html https://www.marvel.com/articles/comics/captain-marvel-s-10-definitive-issues
-m3.html https://www.marvel.com/articles/comics/read-life-of-carol-danvers-captain-marvel
