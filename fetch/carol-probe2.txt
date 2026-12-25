@@ -1,5 +1,0 @@
-a1.html https://www.gamesradar.com/captain-marvel-comics
-a2.html https://www.cbr.com/captain-marvel-carol-danvers-comic-origins/
-a3.html https://comicvine.gamespot.com/app.php/ms-marvel/29-21561/
-w1.json https://en.wikipedia.org/w/api.php?action=query&generator=images&titles=Captain_Marvel_(film)|Ms._Marvel&gimlimit=80&prop=imageinfo&iiprop=url|size&format=json
-w2.json https://en.wikipedia.org/w/api.php?action=query&generator=images&titles=Captain_Marvel_(Marvel_Comics)|The_Marvels&gimlimit=80&prop=imageinfo&iiprop=url|size&format=json
