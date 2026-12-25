@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Doom's <t>origin</t> took two years", "img": "cover.jpg", "fit": "contain"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Doom's <t>origin</t> took two years", "img": "cover.jpg", "fit": "contain"},
+  {"pill": "The details", "headline": "Debut first, <t>origin</t> later", "sub": "Doctor Doom first appeared in Fantastic Four #5 (cover date July 1962), created by Stan Lee and Jack Kirby. His origin wasn't told until Fantastic Four Annual #2 in 1964. Source: Wikipedia, Nerdist.", "img": "mask.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Best Doom: <t>comics</t> or Doomsday?", "sub": "Kirby's 1962 original or the MCU's new Emperor. Which wins?", "img": "promo.jpg", "fit": "contain"}
+ ]
+}
