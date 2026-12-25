@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Carol began as a <t>security chief</t>",
+  "img": "comic.jpg",
+  "fit": "contain"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Carol began as a <t>security chief</t>",
+   "img": "comic.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "Air Force first, <t>hero</t> later",
+   "sub": "Carol Danvers debuted in Marvel Super-Heroes #13 (cover date March 1968) by Roy Thomas and Gene Colan, as security chief of a military base. Ms. Marvel #1 came in 1977, and she took the Captain Marvel name in 2012. Source: Wikipedia, Marvel.com.",
+   "img": "wax.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Best <t>Carol</t> era?",
+   "sub": "Ms. Marvel, Binary or Captain Marvel. Which one is yours?",
+   "img": "nasm.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  }
+ ]
+}
