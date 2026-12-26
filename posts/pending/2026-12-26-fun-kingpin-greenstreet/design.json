@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Kingpin began as a <t>Spider&#8209;Man</t> foe", "img": "kingpin-art.jpg", "fit": "contain", "lowres_ok": true},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Kingpin began as a <t>Spider&#8209;Man</t> foe", "img": "kingpin-art.jpg", "fit": "contain", "lowres_ok": true},
+  {"pill": "The details", "headline": "Created in <t>Amazing Spider-Man #50</t>", "sub": "Stan Lee and John Romita Sr. created the Kingpin as a Spider-Man villain. Frank Miller later moved him to Daredevil. John Romita Jr. has said his father based the look on actor Sydney Greenstreet (pictured). Source: SlashFilm, Wikipedia.", "img": "greenstreet.jpg", "fit": "contain", "lowres_ok": true},
+  {"pill": "Your turn", "headline": "Best <t>Kingpin</t>?", "sub": "Comics, Daredevil or Born Again? Tell us below.", "img": "setphoto.jpg", "fit": "contain"}
+ ]
+}
