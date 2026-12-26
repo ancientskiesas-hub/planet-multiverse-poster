@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Cap decked <t>Hitler</t> on his very first cover",
+  "img": "cover.png",
+  "fit": "contain"
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Cap decked <t>Hitler</t> on his very first cover",
+   "img": "cover.png",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "Captain America Comics <t>#1</t>, March 1941",
+   "sub": "Joe Simon and Jack Kirby's hero debuted from Timely Comics with Cap punching Adolf Hitler on the cover, about a year before the U.S. entered WWII. Source: Marvel.com, Wikipedia, We Are The Mighty.",
+   "img": "punch.png",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Best <t>Cap</t> moment ever?",
+   "sub": "Comics or MCU? Tell us below.",
+   "img": "team-shield.jpg",
+   "fit": "contain"
+  }
+ ]
+}
