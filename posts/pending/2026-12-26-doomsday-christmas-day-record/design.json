@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Box office",
+  "headline": "Doomsday's Christmas Day: <t>$38.6M</t>, second-best ever",
+  "img": "doom-art.jpg",
+  "pos": "50% 30%"
+ },
+ "slides": [
+  {
+   "pill": "Box office",
+   "headline": "<t>$38.6M</t> on Christmas Day",
+   "img": "doom-art.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "Second-best Christmas Day <t>ever</t>",
+   "sub": "Avengers: Doomsday grossed an estimated $38.6M on Friday, behind only Star Wars: The Force Awakens' $49.3M in 2015, per Deadline and Forbes. Jumanji: Open World took $25.8M for second place on the holiday.",
+   "img": "logo.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Where does it finish: <t>$2 billion</t>?",
+   "sub": "Deadline projects a $120M-$125M second weekend. Early estimates, final numbers are still to come.",
+   "img": "team-shield.jpg",
+   "fit": "contain"
+  }
+ ]
+}
