@@ -1,0 +1,13 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 28 s; narration: 293 s for 29.8 s of audio
+voice match vs his reference: clone 0.936; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-3.15 miss 0%: Did you know the vision was built to destroy the Avengers?
+  line 2 3.45-11.13 miss 19%: Ultron created the android for exactly that, and he debuted in Avengers number 57 back in October 1968.
+  line 3 11.43-14.55 miss 0%: Roy Thomas wrote it, and John Buscema drew it.
+  line 4 14.85-18.92 miss 0%: but Vision turned on his creator, helped beat him, and joined the team.
+  line 5 19.22-20.92 miss 0%: From Weapon to Avenger.
+  line 6 21.22-29.77 miss 0%: So what's the best Vision era, the comics, WandaVision, or the MCU films? Tell me in the comments and follow for more Marvel News.
+total for standard: 321 s
+

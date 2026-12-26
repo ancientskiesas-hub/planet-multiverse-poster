@@ -1,0 +1,50 @@
+[
+ {
+  "line": 1,
+  "text": "Did you know the Vision was built to destroy the Avengers?",
+  "start": 0.0,
+  "end": 3.15,
+  "heard": "Did you know the vision was built to destroy the Avengers?",
+  "word_miss": 0.0
+ },
+ {
+  "line": 2,
+  "text": "Ultron created the android for exactly that, and he debuted in Avengers number fifty-seven, back in October, nineteen sixty-eight.",
+  "start": 3.45,
+  "end": 11.13,
+  "heard": "Ultron created the android for exactly that, and he debuted in Avengers number 57 back in October 1968.",
+  "word_miss": 0.19
+ },
+ {
+  "line": 3,
+  "text": "Roy Thomas wrote it, and John Buscema drew it.",
+  "start": 11.43,
+  "end": 14.55,
+  "heard": "Roy Thomas wrote it, and John Buscema drew it.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 4,
+  "text": "But Vision turned on his creator, helped beat him, and joined the team.",
+  "start": 14.85,
+  "end": 18.92,
+  "heard": "but Vision turned on his creator, helped beat him, and joined the team.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 5,
+  "text": "From weapon to Avenger.",
+  "start": 19.22,
+  "end": 20.92,
+  "heard": "From Weapon to Avenger.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 6,
+  "text": "So what's the best Vision era, the comics, WandaVision, or the MCU films? Tell me in the comments, and follow for more Marvel news.",
+  "start": 21.22,
+  "end": 29.77,
+  "heard": "So what's the best Vision era, the comics, WandaVision, or the MCU films? Tell me in the comments and follow for more Marvel News.",
+  "word_miss": 0.0
+ }
+]
