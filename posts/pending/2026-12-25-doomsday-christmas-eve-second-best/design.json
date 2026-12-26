@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Avengers: Doomsday", "headline": "Second-best Christmas Eve <t>ever</t>", "img": "scoop-hero.png", "pos": "50% 40%"},
+ "slides": [
+  {"pill": "Avengers: Doomsday", "headline": "Second-best Christmas Eve <t>ever</t>", "sub": "About $24M on Dec. 24", "img": "scoop-hero.png", "pos": "50% 40%"},
+  {"pill": "The numbers", "headline": "Over <t>$519M</t> in seven days", "sub": "Doomsday led the domestic box office on Christmas Eve with roughly $24 million, per Deadline and Filmofilia's tally, putting its seven-day U.S. and Canada total above $519 million. Only a Star Wars film has had a bigger Christmas Eve, per Inquisitr.", "img": "doom-stairs.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Christmas Day <t>next</t>", "sub": "Will Doomsday keep the record pace? Tell us below.", "img": "doom-poster.jpg", "fit": "contain"}
+ ]
+}
