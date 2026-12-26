@@ -1,0 +1,42 @@
+[
+ {
+  "line": 1,
+  "text": "Before the Avengers, before Spider-Man, who was the very first Marvel character?",
+  "start": 0.0,
+  "end": 5.52,
+  "heard": "before the Avengers, before Spider-Man, who was the very first Marvel character.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 2,
+  "text": "It's Namor the Sub-Mariner, created by writer and artist Bill Everett.",
+  "start": 5.82,
+  "end": 9.93,
+  "heard": "It's Namor the Submariner, created by writer and artist Bill Everett.",
+  "word_miss": 0.17
+ },
+ {
+  "line": 3,
+  "text": "He appeared in Marvel Comics number one, cover dated October nineteen thirty-nine, from Timely, alongside the Human Torch.",
+  "start": 10.23,
+  "end": 17.41,
+  "heard": "He appeared in Marvel Comics number one, cover dated October 1939, from Timely alongside the Human Torch.",
+  "word_miss": 0.21
+ },
+ {
+  "line": 4,
+  "text": "Marvel itself calls him the very first Marvel character ever.",
+  "start": 17.71,
+  "end": 21.56,
+  "heard": "Marvel itself calls him the very first Marvel character ever.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 5,
+  "text": "So should Namor be a hero or a villain in the MCU? Tell me in the comments, and follow for more Marvel news.",
+  "start": 21.86,
+  "end": 28.54,
+  "heard": "So should Namor be a hero or a villain in the MCU? Tell me in the comments and follow for more Marvel News.",
+  "word_miss": 0.0
+ }
+]
