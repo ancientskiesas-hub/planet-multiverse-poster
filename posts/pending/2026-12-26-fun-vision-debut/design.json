@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "The Vision was built to <t>destroy</t> the Avengers", "img": "vision-cover.jpg"},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "The Vision was built to <t>destroy</t> the Avengers", "img": "vision-cover.jpg"},
+  {"pill": "The details", "headline": "Avengers #57, <t>1968</t>", "sub": "Vision debuted in Avengers #57 (cover dated October 1968) by Roy Thomas and John Buscema. Ultron created the android to destroy the team, but Vision turned on his creator, helped beat him and joined the Avengers. Source: ComicBook.com, Wikipedia.", "img": "vision-rain.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Best <t>Vision</t> era?", "sub": "Comics, WandaVision or the MCU films? Tell us below.", "img": "vision-fullcover.jpg", "fit": "contain"}
+ ]
+}
