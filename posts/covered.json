@@ -4379,8 +4379,9 @@
   "slug": "2026-12-27-doomsday-1-5b",
   "title": "Doomsday passes $1.5B worldwide (~$1.54B), 5th-biggest MCU film, passing The Avengers $1.52B (ScreenRant, Totally the Bomb citing AP/Deadline estimates)",
   "source_url": "https://screenrant.com/avengers-doomsday-box-office-week-2-global-result/",
-  "status": "offered",
+  "status": "approved",
   "date": "2026-12-27",
-  "offered": "2026-12-27T22:35:37Z"
+  "offered": "2026-12-27T22:35:37Z",
+  "auto_approved": "2026-12-27T23:06:47Z"
  }
 ]
