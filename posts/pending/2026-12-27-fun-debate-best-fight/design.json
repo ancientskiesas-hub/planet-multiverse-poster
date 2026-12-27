@@ -1,0 +1,8 @@
+{
+ "x": {"pill":"Fan Debate","headline":"Best <t>MCU fight</t> ever?","img":"avengers-cast.jpg","fit":"contain"},
+ "slides": [
+  {"pill":"Fan Debate","headline":"Best <t>MCU fight</t> ever?","img":"endgame.jpg","fit":"contain","lowres_ok":true},
+  {"pill":"The debate","headline":"Endgame keeps <t>winning</t> the lists","sub":"Digital Trends and Den of Geek both rank Endgame's final stand at No. 1. Den of Geek puts Infinity War's Titan fight 2nd and the Battle of New York 3rd, while Digital Trends has Civil War 4th.","img":"avengers-cast.jpg","fit":"contain"},
+  {"pill":"Your turn","headline":"Which one is <t>yours</t>?","sub":"Endgame, Titan, Battle of New York or the Civil War airport? Tell us below.","img":"wrap-avengers.jpg","fit":"contain"}
+ ]
+}
