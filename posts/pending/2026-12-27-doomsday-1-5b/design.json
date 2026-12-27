@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Box office", "headline": "Doomsday passes <t>$1.5 billion</t> worldwide", "img": "sr-cyclops.jpg", "pos": "50% 30%"},
+ "slides": [
+  {"pill": "Box office", "headline": "<t>$1.5 billion</t> in 12 days", "img": "sr-cyclops.jpg", "pos": "50% 30%"},
+  {"pill": "The details", "headline": "Now the <t>5th-biggest</t> MCU movie", "sub": "Avengers: Doomsday is at about $1.54B worldwide, passing 2012's The Avengers ($1.52B), per ScreenRant. Domestic is about $637M, ahead of Endgame's 10-day pace.", "img": "doom-art.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Can it reach <t>$2 billion</t>?", "sub": "Early Sunday estimates, final numbers are still to come.", "img": "team-shield.jpg", "fit": "contain"}
+ ]
+}
