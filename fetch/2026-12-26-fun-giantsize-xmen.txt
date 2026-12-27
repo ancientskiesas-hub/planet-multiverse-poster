@@ -1,5 +1,0 @@
-cover.png https://comicsalliance.com/site/622/files/2016/04/giantsize_cover.png?w=980&q=75
-featured.png https://townsquare.media/site/622/files/2016/04/giantsize_featured2.png
-wolverine.png https://comicsalliance.com/site/622/files/2016/04/giantsize_wolverine.png?w=980&q=75
-krakoa.png https://comicsalliance.com/site/622/files/2016/04/giantsize_krakoafight.png?w=980&q=75
-founders.png https://comicsalliance.com/site/622/files/2016/04/giantsize_founders.png?w=980&q=75
