@@ -1,0 +1,8 @@
+{
+ "x": {"pill":"Fun Fact","headline":"Iron Man's first armor wasn't <t>red</t> and gold","img":"cbr-header.jpg","fit":"contain"},
+ "slides": [
+  {"pill":"Fun Fact","headline":"Iron Man's first armor wasn't <t>red</t> and gold","img":"cbr-header.jpg","fit":"contain"},
+  {"pill":"The details","headline":"Gray first, <t>gold</t> next","sub":"Iron Man debuted in Tales of Suspense #39 in bulky gray armor. In #40, Tony painted it gold, reportedly to look less frightening. Source: Marvel.com, CBR, SlashFilm.","img":"gold-armor.jpg","fit":"contain"},
+  {"pill":"Your turn","headline":"Best <t>Iron Man</t> armor ever?","sub":"Gray, gold or red and gold? Tell us below.","img":"slash-og.jpg","fit":"contain"}
+ ]
+}
