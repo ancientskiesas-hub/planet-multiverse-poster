@@ -1,80 +1,81 @@
 {
-  "pill": "FUN FACT",
-  "follow_text": "Follow for more Marvel news",
-  "vo_start": 0.25,
-  "yt_title": "Iron Man's First Armor Wasn't Red and Gold",
-  "yt_description": "Fun fact: Iron Man's first armor wasn't red and gold.\n\nHe debuted in Tales of Suspense #39 in bulky gray armor. In issue #40, Tony painted it gold, reportedly to look less frightening. The red and gold look we know came after that.\n\nWhich armor wins, the original gray or red and gold? Tell me in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Marvel.com, CBR, SlashFilm\n\n#shorts #Marvel #IronMan #TonyStark #TalesOfSuspense #MarvelComics #MCU #ComicHistory",
-  "yt_tags": [
-    "Iron Man",
-    "Tony Stark",
-    "Tales of Suspense",
-    "Iron Man armor",
-    "Marvel",
-    "Fun fact",
-    "Marvel comics"
-  ],
-  "reel_caption": "Fun fact: Iron Man's first armor wasn't red and gold. 🤖\n\nHe debuted in Tales of Suspense #39 in bulky gray armor. In issue #40, Tony painted it gold, reportedly to look less frightening. The red and gold look we know came after that.\n\nWhich armor wins, the original gray or red and gold? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: Marvel.com, CBR, SlashFilm\n\n#IronMan #TonyStark #TalesOfSuspense #Marvel #MCU #MarvelComics #ComicHistory",
-  "voiceover": "vo-standard.wav",
-  "beats": [
-    {
-      "type": "opener",
-      "left": "cbr-header.jpg",
-      "right": "slash-og.jpg",
-      "left_pos": "50% 50%",
-      "right_pos": "50% 30%",
-      "badge": "VS",
-      "pill": "FUN FACT",
-      "headline": "Iron Man's first armor wasn't <t>red</t> and gold",
-      "line": 1,
-      "dur": 3.75
-    },
-    {
-      "type": "text",
-      "img": "cbr-header.jpg",
-      "fit": "contain",
-      "pill": "THE DEBUT",
-      "headline": "<t>Gray</t> armor first",
-      "sub": "Tales of Suspense #39: bulky gray armor.",
-      "line": 2,
-      "dur": 5.53
-    },
-    {
-      "type": "text",
-      "img": "gold-armor.jpg",
-      "fit": "contain",
-      "pill": "THE CHANGE",
-      "headline": "Then Tony went <t>gold</t>",
-      "sub": "In #40, reportedly to look less frightening.",
-      "line": 3,
-      "dur": 5.17
-    },
-    {
-      "type": "text",
-      "img": "slash-og.jpg",
-      "fit": "cover",
-      "pos": "50% 30%",
-      "pill": "THE LOOK",
-      "headline": "Red and gold <t>came later</t>",
-      "sub": "Gray, then gold, then the classic look.",
-      "line": 4,
-      "dur": 5.7
-    },
-    {
-      "type": "poll",
-      "img": "cbr-header.jpg",
-      "fit": "contain",
-      "pill": "YOUR TURN",
-      "question": "Best <t>armor?</t>",
-      "options": [
-        "🩶 Original gray",
-        "🔴 Red & gold"
-      ],
-      "colors": [
-        "#9aa4b2",
-        "#ff4d5a"
-      ],
-      "line": 5,
-      "dur": 6.85
-    }
-  ]
+ "pill": "FUN FACT",
+ "follow_text": "Follow for more Marvel news",
+ "vo_start": 0.25,
+ "yt_title": "Iron Man's First Armor Wasn't Red and Gold",
+ "yt_description": "Fun fact: Iron Man's first armor wasn't red and gold.\n\nHe debuted in Tales of Suspense #39 in bulky gray armor. In issue #40, Tony painted it gold, reportedly to look less frightening. The red and gold look we know came after that.\n\nWhich armor wins, the original gray or red and gold? Tell me in the comments, and follow Planet Multiverse for daily Marvel news.\n\nSource: Marvel.com, CBR, SlashFilm\n\n#shorts #Marvel #IronMan #TonyStark #TalesOfSuspense #MarvelComics #MCU #ComicHistory",
+ "yt_tags": [
+  "Iron Man",
+  "Tony Stark",
+  "Tales of Suspense",
+  "Iron Man armor",
+  "Marvel",
+  "Fun fact",
+  "Marvel comics"
+ ],
+ "reel_caption": "Fun fact: Iron Man's first armor wasn't red and gold. 🤖\n\nHe debuted in Tales of Suspense #39 in bulky gray armor. In issue #40, Tony painted it gold, reportedly to look less frightening. The red and gold look we know came after that.\n\nWhich armor wins, the original gray or red and gold? Tell me in the comments 👇, and follow Planet Multiverse for daily Marvel news.\n\nSource: Marvel.com, CBR, SlashFilm\n\n#IronMan #TonyStark #TalesOfSuspense #Marvel #MCU #MarvelComics #ComicHistory",
+ "voiceover": "vo-standard.wav",
+ "beats": [
+  {
+   "type": "opener",
+   "left": "cbr-header.jpg",
+   "right": "slash-og.jpg",
+   "left_pos": "50% 50%",
+   "right_pos": "50% 30%",
+   "badge": "VS",
+   "pill": "FUN FACT",
+   "headline": "Iron Man's first armor wasn't <t>red</t> and gold",
+   "line": 1,
+   "dur": 3.75
+  },
+  {
+   "type": "text",
+   "img": "cbr-header.jpg",
+   "fit": "contain",
+   "pill": "THE DEBUT",
+   "headline": "<t>Gray</t> armor first",
+   "sub": "Tales of Suspense #39: bulky gray armor.",
+   "line": 2,
+   "dur": 5.53
+  },
+  {
+   "type": "text",
+   "img": "gold-armor.jpg",
+   "fit": "contain",
+   "pill": "THE CHANGE",
+   "headline": "Then Tony went <t>gold</t>",
+   "sub": "In #40, reportedly to look less frightening.",
+   "line": 3,
+   "dur": 5.17
+  },
+  {
+   "type": "text",
+   "img": "slash-og.jpg",
+   "fit": "cover",
+   "pos": "50% 30%",
+   "pill": "THE LOOK",
+   "headline": "Red and gold <t>came later</t>",
+   "sub": "Gray, then gold, then the classic look.",
+   "line": 4,
+   "dur": 5.7
+  },
+  {
+   "type": "poll",
+   "img": "cbr-header.jpg",
+   "fit": "contain",
+   "pill": "YOUR TURN",
+   "question": "Best <t>armor?</t>",
+   "options": [
+    "🩶 Original gray",
+    "🔴 Red & gold"
+   ],
+   "colors": [
+    "#9aa4b2",
+    "#ff4d5a"
+   ],
+   "line": 5,
+   "dur": 6.85
+  }
+ ],
+ "offered": "2026-12-27T19:56:54Z"
 }
