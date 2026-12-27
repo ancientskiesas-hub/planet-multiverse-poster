@@ -1,0 +1,12 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 22 s; narration: 253 s for 28.8 s of audio
+voice match vs his reference: clone 0.939; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-3.58 miss 0%: Did you know Ultron's first appearance had him hiding under a hood?
+  line 2 3.88-12.35 miss 25%: It was Avengers No. 54, cover dated July 1968, by writer Roy Thomas and artist John Buscema.
+  line 3 12.65-16.27 miss 9%: Ultron showed up as a robed villain called the Crimson Cowell.
+  line 4 16.57-21.36 miss 7%: The cow was soon revealed to be a robot built by founding Avenger Hank Pym.
+  line 5 21.66-28.77 miss 0%: So what's the best Ultron story, comics or the MCU? Tell me in the comments and follow for more Marvel News.
+total for standard: 276 s
+
