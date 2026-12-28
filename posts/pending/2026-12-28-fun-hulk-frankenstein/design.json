@@ -1,0 +1,8 @@
+{
+ "x": {"pill":"Fun Fact","headline":"The Hulk was Stan Lee's <t>homage to Frankenstein</t>","img":"cover1.jpg","fit":"contain"},
+ "slides": [
+  {"pill":"Fun Fact","headline":"The Hulk was Stan Lee's <t>homage to Frankenstein</t>","img":"cover1.jpg","fit":"contain"},
+  {"pill":"The details","headline":"\"A good-looking <t>Frankenstein</t>\"","sub":"Lee wrote that the Hulk \"was my own personal homage to Frankenstein,\" with Jekyll and Hyde mixed in. Jack Kirby said: \"I thought the Hulk might be a good-looking Frankenstein.\" Incredible Hulk #1 is cover-dated May 1962. Via SlashFilm, Marvel.com.","img":"frank.jpg","fit":"contain"},
+  {"pill":"Your turn","headline":"Man, monster, <t>or both?</t>","sub":"The first cover asked: \"Is he man or monster or... is he both?\" Which Hulk is your favorite? Tell us below.","img":"cover5.jpg","fit":"contain"}
+ ]
+}
