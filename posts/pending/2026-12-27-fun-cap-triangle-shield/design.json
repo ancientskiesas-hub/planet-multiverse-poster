@@ -1,0 +1,8 @@
+{
+ "x": {"pill":"Fun Fact","headline":"Cap's shield started out <t>triangular</t>","img":"cover1.jpg","fit":"contain"},
+ "slides": [
+  {"pill":"Fun Fact","headline":"Cap's shield started out <t>triangular</t>","img":"cover1.jpg","fit":"contain"},
+  {"pill":"The details","headline":"Why it went <t>round</t>","sub":"Captain America Comics #1 (March 1941) gave Cap a triangular shield. Rival publisher MLJ complained it looked too much like the chest emblem of its hero, The Shield, so the round shield debuted in issue #2. Source: Wikipedia, Kleefeld on Comics.","img":"panel.jpg","fit":"contain"},
+  {"pill":"Your turn","headline":"Round or <t>triangle</t>?","sub":"Which Cap shield looks best? Tell us below.","img":"page.jpg","fit":"contain"}
+ ]
+}
