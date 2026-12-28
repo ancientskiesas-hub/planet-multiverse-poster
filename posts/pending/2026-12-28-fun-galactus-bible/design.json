@@ -1,0 +1,8 @@
+{
+ "x": {"pill":"Fun Fact","headline":"Kirby <t>went to the Bible</t> for Galactus","img":"cover1.jpg","fit":"contain"},
+ "slides": [
+  {"pill":"Fun Fact","headline":"Kirby <t>went to the Bible</t> for Galactus","img":"cover1.jpg","fit":"contain"},
+  {"pill":"The details","headline":"\"I came up with <t>Galactus</t>\"","sub":"Galactus debuted in Fantastic Four #48, \"The Coming of Galactus!\" (cover date March 1966, Stan Lee and Jack Kirby). Kirby said: \"For some reason, I went to the Bible and I came up with Galactus.\" Lee wrote in 1993 that he'd not be evil, just (don't laugh!) hungry. Via SlashFilm, Popverse.","img":"page.jpg","fit":"contain"},
+  {"pill":"Your turn","headline":"Issue #49 was <t>\"If This Be Doomsday!\"</t>","sub":"Yes, really: the next issue (April 1966). Which cosmic threat should the MCU tackle next? Tell us below.","img":"panel.jpg","fit":"contain"}
+ ]
+}
