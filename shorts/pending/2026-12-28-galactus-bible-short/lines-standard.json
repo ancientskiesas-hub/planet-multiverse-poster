@@ -1,0 +1,50 @@
+[
+ {
+  "line": 1,
+  "text": "Did you know Galactus came from the Bible?",
+  "start": 0.0,
+  "end": 2.25,
+  "heard": "Did you know Galactus came from the Bible?",
+  "word_miss": 0.0
+ },
+ {
+  "line": 2,
+  "text": "Jack Kirby said it himself, in the nineteen eighty-seven documentary Masters of Comic Book Art: \"For some reason, I went to the Bible and I came up with Galactus.\"",
+  "start": 2.55,
+  "end": 11.6,
+  "heard": "Jack Kirby said it himself, in the 1987 documentary Masters of Comic Book Art, For some reason I went to the Bible and I came up with Galactus.",
+  "word_miss": 0.13
+ },
+ {
+  "line": 3,
+  "text": "He debuted in Fantastic Four number forty-eight, cover dated March nineteen sixty-six, by Stan Lee and Jack Kirby.",
+  "start": 11.9,
+  "end": 18.87,
+  "heard": "He debuted in Fantastic Four number 48, cover-dated March 1966 by Stan Lee and Jack Kirby.",
+  "word_miss": 0.2
+ },
+ {
+  "line": 4,
+  "text": "Lee later wrote that the idea was to make him not a really evil person. He'd just be hungry.",
+  "start": 19.17,
+  "end": 23.86,
+  "heard": "Lee later wrote that the idea was to make him not a really evil person, he'd just be hungry.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 5,
+  "text": "And the very next issue was titled \"If This Be Doomsday!\"",
+  "start": 24.16,
+  "end": 28.08,
+  "heard": "and the very next issue was titled, If This Be Doomsday.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 6,
+  "text": "So which cosmic threat should the MCU tackle next? Tell me in the comments, and follow for more Marvel news.",
+  "start": 28.38,
+  "end": 34.81,
+  "heard": "So which cosmic threat should the MCU tackle next? Tell me in the comments, and follow for more Marvel News.",
+  "word_miss": 0.0
+ }
+]
