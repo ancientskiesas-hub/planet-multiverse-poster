@@ -1,0 +1,8 @@
+{
+ "x": {"pill":"Fun Fact","headline":"Bradley Cooper isn't <t>Rocket</t> on set","img":"cover1.jpg","fit":"contain"},
+ "slides": [
+  {"pill":"Fun Fact","headline":"Bradley Cooper isn't <t>Rocket</t> on set","img":"cover1.jpg","fit":"contain"},
+  {"pill":"The details","headline":"Meet the <t>motion reference</t> actor","sub":"Cooper voices Rocket, but Sean Gunn performs him on set. James Gunn: \"Sean Gunn is not a stand-in. He is a motion reference actor.\" Everything Sean does as Rocket is filmed. Source: CinemaBlend, MPA.","img":"page.jpg","fit":"contain"},
+  {"pill":"Your turn","headline":"Who's your <t>Rocket</t>?","sub":"Cooper's voice or Sean's performance? Tell us below.","img":"panel.jpg","fit":"contain"}
+ ]
+}
