@@ -1,0 +1,31 @@
+{
+ "x": {
+  "pill": "Fun Fact",
+  "headline": "Ghost Rider's first ride: <t>a devil's deal</t>",
+  "img": "cover.jpg",
+  "fit": "contain",
+  "size": 56
+ },
+ "slides": [
+  {
+   "pill": "Fun Fact",
+   "headline": "Ghost Rider's first ride: <t>a deal with the devil</t>",
+   "img": "cover.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "The details",
+   "headline": "Born in <t>Marvel Spotlight #5</t>",
+   "sub": "Johnny Blaze debuted in Marvel Spotlight #5, cover-dated August 1972, written by Gary Friedrich with art by Mike Ploog. He's a motorcycle stuntman who makes a deal with the devil. Via Marvel.com, GoCollect.",
+   "img": "crash.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Gosling's <t>Ghost Rider</t> is coming",
+   "sub": "Ryan Gosling is set to play the Spirit of Vengeance in the MCU. Nicolas Cage or Gosling: who's your Ghost Rider?",
+   "img": "jump.jpg",
+   "fit": "contain"
+  }
+ ]
+}
