@@ -27,7 +27,8 @@
       "badge": "#5",
       "pill": "FUN FACT",
       "headline": "Ghost Rider's first ride: <t>a devil's deal</t>",
-      "line": 1
+      "line": 1,
+      "dur": 4.57
     },
     {
       "type": "text",
@@ -36,7 +37,8 @@
       "pill": "THE DEBUT",
       "headline": "Marvel Spotlight <t>#5</t>",
       "sub": "Cover-dated August 1972. Written by Gary Friedrich, art by Mike Ploog.",
-      "line": 2
+      "line": 2,
+      "dur": 8.16
     },
     {
       "type": "text",
@@ -45,7 +47,8 @@
       "pill": "JOHNNY BLAZE",
       "headline": "A stuntman's <t>devil's deal</t>",
       "sub": "He becomes the Spirit of Vengeance.",
-      "line": 3
+      "line": 3,
+      "dur": 5.37
     },
     {
       "type": "text",
@@ -53,7 +56,8 @@
       "fit": "contain",
       "pill": "ON SCREEN",
       "headline": "Nicolas Cage: <t>2007 and 2011</t>",
-      "line": 4
+      "line": 4,
+      "dur": 5.3
     },
     {
       "type": "text",
@@ -62,7 +66,8 @@
       "pill": "MCU",
       "headline": "Ryan <t>Gosling</t> is set to play him",
       "sub": "Ghost Rider film dated July 28, 2028.",
-      "line": 5
+      "line": 5,
+      "dur": 6.96
     },
     {
       "type": "poll",
@@ -79,7 +84,8 @@
         "#ff4d5a",
         "#2ee0c4"
       ],
-      "line": 6
+      "line": 6,
+      "dur": 6.79
     }
   ]
 }

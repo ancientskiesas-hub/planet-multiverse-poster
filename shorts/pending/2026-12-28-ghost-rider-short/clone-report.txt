@@ -1,0 +1,13 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 26 s; narration: 684 s for 36.1 s of audio
+voice match vs his reference: clone 0.946; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-4.02 miss 0%: Did you know Ghost Rider's first ride started with a deal with the devil?
+  line 2 4.32-12.18 miss 22%: Johnny Blaze debuted in Marvel Spotlight number 5, cover dated August 1972. Gary Friedrich wrote it, with art by Mike Plogg.
+  line 3 12.48-17.55 miss 0%: He's a motorcycle stuntman who makes a deal with the devil and becomes the spirit of vengeance.
+  line 4 17.85-22.85 miss 7%: Nicholas Cage played Johnny Blaze in 2007 and again in 2011.
+  line 5 23.15-29.81 miss 22%: Now Ryan Gosling is set to play him in the MCU with a ghostwriter film dated July 28, 2028.
+  line 6 30.11-36.10 miss 5%: So who's your ghost writer, cage or Gosling? Tell me in the comments and follow for more Marvel news.
+total for standard: 710 s
+

@@ -1,0 +1,50 @@
+[
+ {
+  "line": 1,
+  "text": "Did you know Ghost Rider's first ride started with a deal with the devil?",
+  "start": 0.0,
+  "end": 4.02,
+  "heard": "Did you know Ghost Rider's first ride started with a deal with the devil?",
+  "word_miss": 0.0
+ },
+ {
+  "line": 2,
+  "text": "Johnny Blaze debuted in Marvel Spotlight number five, cover dated August nineteen seventy-two. Gary Friedrich wrote it, with art by Mike Ploog.",
+  "start": 4.32,
+  "end": 12.18,
+  "heard": "Johnny Blaze debuted in Marvel Spotlight number 5, cover dated August 1972. Gary Friedrich wrote it, with art by Mike Plogg.",
+  "word_miss": 0.22
+ },
+ {
+  "line": 3,
+  "text": "He's a motorcycle stuntman who makes a deal with the devil, and becomes the Spirit of Vengeance.",
+  "start": 12.48,
+  "end": 17.55,
+  "heard": "He's a motorcycle stuntman who makes a deal with the devil and becomes the spirit of vengeance.",
+  "word_miss": 0.0
+ },
+ {
+  "line": 4,
+  "text": "Nicolas Cage played Johnny Blaze in two thousand seven, and again in two thousand eleven.",
+  "start": 17.85,
+  "end": 22.85,
+  "heard": "Nicholas Cage played Johnny Blaze in 2007 and again in 2011.",
+  "word_miss": 0.07
+ },
+ {
+  "line": 5,
+  "text": "Now Ryan Gosling is set to play him in the MCU, with a Ghost Rider film dated July twenty-eighth, twenty twenty-eight.",
+  "start": 23.15,
+  "end": 29.81,
+  "heard": "Now Ryan Gosling is set to play him in the MCU with a ghostwriter film dated July 28, 2028.",
+  "word_miss": 0.22
+ },
+ {
+  "line": 6,
+  "text": "So who's your Ghost Rider, Cage or Gosling? Tell me in the comments, and follow for more Marvel news.",
+  "start": 30.11,
+  "end": 36.1,
+  "heard": "So who's your ghost writer, cage or Gosling? Tell me in the comments and follow for more Marvel news.",
+  "word_miss": 0.05
+ }
+]
