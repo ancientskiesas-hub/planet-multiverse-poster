@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fan Debate", "headline": "2026's Marvel showdown: <t>Doomsday</t> or <t>Brand New Day?</t>", "img": "doom.jpg", "size": 56},
+ "slides": [
+  {"pill": "Fan Debate", "headline": "Doomsday or <t>Brand New Day?</t>", "img": "doom.jpg"},
+  {"pill": "The numbers", "headline": "Two <t>huge</t> Marvel hits in one year", "sub": "Spider-Man: Brand New Day is the highest-grossing film of 2026 so far, per The AV Club and Hypebeast. Avengers: Doomsday has passed $1.5 billion worldwide as of Dec. 27, per ComicBookMovie and Bam Smack Pow.", "img": "bnd.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Which was the <t>better movie?</t>", "sub": "Doomsday or Brand New Day: pick one and tell us why in the comments.", "img": "poster.jpg", "fit": "contain"}
+ ]
+}
