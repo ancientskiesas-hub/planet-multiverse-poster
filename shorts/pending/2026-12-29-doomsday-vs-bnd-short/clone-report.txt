@@ -1,0 +1,12 @@
+Reference: assets/voice/matthew-ref.wav 13.35-31.4 s (Matthew's own recording)
+
+== standard ==
+model load (incl. download): 20 s; narration: 415 s for 36.2 s of audio
+voice match vs his reference: clone 0.941; his own other lines 0.965 (1.0 = same)
+  line 1 0.00-4.90 miss 0%: Doomsday or brand new day, which was the better Marvel movie of 2026?
+  line 2 5.20-9.33 miss 0%: Marvel had two giants this year, and both are still making headlines.
+  line 3 9.63-17.67 miss 9%: Spider-Man, Brand New Day, is the highest grossing film of 2026 so far, according to the AV Club and Hypebeast.
+  line 4 17.97-27.74 miss 36%: Avengers. Doomsday has passed $1.5 billion worldwide as of December 27, according to comic book movie and BAM! smackpow.
+  line 5 28.04-36.18 miss 0%: So box office aside, which one was the better movie, doomsday, or brand new day? Tell me in the comments and follow for more Marvel News.
+total for standard: 435 s
+

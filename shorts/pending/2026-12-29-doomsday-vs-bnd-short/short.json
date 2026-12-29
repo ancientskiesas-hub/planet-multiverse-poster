@@ -26,7 +26,8 @@
       "badge": "VS",
       "pill": "FAN DEBATE",
       "headline": "Doomsday <t>or</t> Brand New Day?",
-      "line": 1
+      "line": 1,
+      "dur": 5.45
     },
     {
       "type": "text",
@@ -36,7 +37,8 @@
       "pill": "2026",
       "headline": "Two Marvel <t>giants</t>",
       "sub": "Both still making headlines.",
-      "line": 2
+      "line": 2,
+      "dur": 4.43
     },
     {
       "type": "text",
@@ -45,7 +47,8 @@
       "pill": "BRAND NEW DAY",
       "headline": "Top-grossing film of <t>2026</t> so far",
       "sub": "Per The AV Club and Hypebeast.",
-      "line": 3
+      "line": 3,
+      "dur": 8.34
     },
     {
       "type": "text",
@@ -54,7 +57,8 @@
       "pill": "DOOMSDAY",
       "headline": "Past <t>$1.5 billion</t> worldwide",
       "sub": "As of Dec. 27, per ComicBookMovie and Bam Smack Pow.",
-      "line": 4
+      "line": 4,
+      "dur": 10.07
     },
     {
       "type": "poll",
@@ -71,7 +75,8 @@
         "#2ee0c4",
         "#ff4d5a"
       ],
-      "line": 5
+      "line": 5,
+      "dur": 8.94
     }
   ]
 }
