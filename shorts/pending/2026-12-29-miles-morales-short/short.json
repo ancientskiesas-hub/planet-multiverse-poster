@@ -27,7 +27,8 @@
       "badge": "#4",
       "pill": "FUN FACT",
       "headline": "Miles Morales debuted <t>after Peter's death</t>",
-      "line": 1
+      "line": 1,
+      "dur": 5.71
     },
     {
       "type": "text",
@@ -36,7 +37,8 @@
       "pill": "THE DEBUT",
       "headline": "Ultimate Fallout <t>#4</t>",
       "sub": "Released August 3, 2011.",
-      "line": 2
+      "line": 2,
+      "dur": 4.77
     },
     {
       "type": "text",
@@ -45,7 +47,8 @@
       "pill": "CREATORS",
       "headline": "Bendis and <t>Pichelli</t>",
       "sub": "Written by Brian Michael Bendis, art by Sara Pichelli.",
-      "line": 3
+      "line": 3,
+      "dur": 3.79
     },
     {
       "type": "text",
@@ -53,7 +56,8 @@
       "fit": "contain",
       "pill": "ON SCREEN",
       "headline": "Beyond the Spider-Verse: <t>June 18, 2027</t>",
-      "line": 4
+      "line": 4,
+      "dur": 6.91
     },
     {
       "type": "poll",
@@ -70,7 +74,8 @@
         "#ff4d5a",
         "#2ee0c4"
       ],
-      "line": 5
+      "line": 5,
+      "dur": 7.79
     }
   ]
 }
