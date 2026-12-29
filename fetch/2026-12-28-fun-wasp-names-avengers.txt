@@ -1,3 +1,0 @@
-wasp-images.json https://en.wikipedia.org/w/api.php?action=query&titles=Wasp_(character)&generator=images&gimlimit=50&prop=imageinfo&iiprop=url|size&format=json
-tta-images.json https://en.wikipedia.org/w/api.php?action=query&titles=Tales_to_Astonish&generator=images&gimlimit=50&prop=imageinfo&iiprop=url|size&format=json
-av-images.json https://en.wikipedia.org/w/api.php?action=query&titles=Avengers_(comics)&generator=images&gimlimit=50&prop=imageinfo&iiprop=url|size&format=json
