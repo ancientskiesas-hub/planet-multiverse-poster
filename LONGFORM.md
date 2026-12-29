@@ -53,6 +53,10 @@ A scheduled Claude run builds the week's episode and sends it to Matthew to revi
    - Facebook/Instagram text, and a ChatGPT thumbnail prompt in his thumbnail style.
    (Matthew's rules, Dec 18, 2026.) Wait for his yes before any scheduling (future slots, no Sundays).
 
+**Auto-upload unanswered episodes (Matthew, Dec 29, 2026: "if I don't ever reply on the longform just full send and upload").** If Matthew hasn't answered an episode about 1 hour after it was sent, upload it as-is: put `episode.mp4` and `youtube.json` in the folder (next free slot, no Sundays, never in the past; title/description/tags from post-text.txt), push, run the **Upload This Week at Marvel** action, and tell him in one line. If he answers first, do what he says. This replaces "wait for his yes" above.
+
+**Skipped:** the Dec 25 episode (longform/2026-12-25-this-week-at-marvel) was skipped by Matthew on Dec 29, 2026. Never upload it.
+
 ## Posting an episode (YouTube only)
 Only after Matthew says yes to that episode: put `episode.mp4` and `youtube.json` (publish_at in UTC, title, description with hashtags at the end, tags) in its folder, push, then run the **Upload This Week at Marvel** action (`longform-upload.yml`, input `folder`). It uploads private with YouTube's own scheduled time and writes `uploaded.json` (never uploads twice). Until Google audits the app, YouTube may keep API uploads private, so tell Matthew to check the video in YouTube Studio at the slot time and switch it to Public if needed, and that he can add his thumbnail there. First one: the Dec 16 sample, https://youtu.be/9F3H9YGZ1XI, scheduled 7 PM CT Dec 16.
 
