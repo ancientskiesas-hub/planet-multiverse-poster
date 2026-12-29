@@ -1,0 +1,8 @@
+{
+ "x": {"pill": "Fun Fact", "headline": "Miles Morales' debut came <t>after Peter's death</t>", "img": "debut.jpg", "fit": "cover", "pos": "50% 50%", "size": 52},
+ "slides": [
+  {"pill": "Fun Fact", "headline": "Miles Morales' first appearance: <t>Ultimate Fallout #4</t>", "img": "debut.jpg", "fit": "cover", "pos": "50% 50%"},
+  {"pill": "The details", "headline": "Born in <t>August 2011</t>", "sub": "Miles debuted in Ultimate Fallout #4, released August 3, 2011, by writer Brian Michael Bendis and artist Sara Pichelli. It came after Peter Parker's death in the Ultimate Universe. Via Marvel.com, ComicBook.com, Wikipedia.", "img": "cover.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Miles returns <t>June 18, 2027</t>", "sub": "Beyond the Spider-Verse swings into theaters June 18, 2027. What's the best Miles moment so far? 👇", "img": "posters.jpg", "fit": "contain"}
+ ]
+}
