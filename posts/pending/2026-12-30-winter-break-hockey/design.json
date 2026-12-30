@@ -1,0 +1,8 @@
+{
+ "x": {"pill":"New comic","headline":"Marvel's first <t>Avengers vs. X-Men</t> hockey game","img":"cover.jpg","fit":"contain","size":52},
+ "slides": [
+  {"pill":"New comic","headline":"Avengers vs. X-Men… on <t>ice</t>","img":"cover.jpg","fit":"contain"},
+  {"pill":"The details","headline":"Wolverine sets up the <t>big game</t>","sub":"Marvel Winter Break Special 2026 #1 is in shops today. Marvel's synopsis promises \"the world's first Avengers versus X-Men… HOCKEY GAME!\" The one-shot also has Spider-Man on the ice with hockey star Carly \"CJ\" Jackson, who co-writes, plus a Tony Stark New Year's Eve party (via SuperHeroHype, Graphic Policy).","img":"tower.jpg","fit":"contain"},
+  {"pill":"Your turn","headline":"Who wins: <t>Avengers or X-Men?</t>","sub":"In the story, Wolverine is \"actually terrible\" at hockey, per SuperHeroHype. Pick your team in the comments.","img":"toast.jpg","fit":"contain"}
+ ]
+}
