@@ -1,0 +1,6 @@
+cover.jpg https://graphicpolicy.com/wp-content/uploads/2026/12/MARWINTERSPEC2026001_Preview-page-001.jpg
+p2.jpg https://comic-watch.com/wp-content/uploads/2026/12/MARWINTERSPEC2026001_Preview-page-002-scaled.jpg
+p3.jpg https://comic-watch.com/wp-content/uploads/2026/12/MARWINTERSPEC2026001_Preview-page-003-scaled.jpg
+p4.jpg https://comic-watch.com/wp-content/uploads/2026/12/MARWINTERSPEC2026001_Preview-page-004-scaled.jpg
+p5.jpg https://comic-watch.com/wp-content/uploads/2026/12/MARWINTERSPEC2026001_Preview-page-005-scaled.jpg
+cw.png https://comic-watch.com/wp-content/uploads/2026/12/Marvel-Winter-Special.png
