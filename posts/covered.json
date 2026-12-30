@@ -4652,9 +4652,10 @@
   "slug": "2026-12-30-bnd-netflix-extended",
   "title": "Spider-Man: Brand New Day extended cut now streaming on Netflix (Dec 29), 7-10 min extra incl. Doomsday-tied credits scenes",
   "source_url": "https://collider.com/spider-man-brand-new-day-extended-cut-release-date-netflix",
-  "status": "offered",
+  "status": "approved",
   "offered": "2026-12-30T20:37:47Z",
-  "date": "2026-12-30"
+  "date": "2026-12-30",
+  "auto_approved": "2026-12-30T21:09:45Z"
  },
  {
   "slug": "2026-12-30-secretwars-rewrite-rumor",
