@@ -11,16 +11,13 @@ Each story folder holds the images plus a post.json like:
   "ig_caption": "...",
   "x_image": "card.png",
   "fb_image": "card.png",
-  "ig_images": ["slide1.png", "slide2.png", "slide3.png", "slide4.png"],
-  "x_thread": [{"text": "why it matters"}, {"text": "comparison + question?", "image": "ig-2.png"}],  # optional
-  "fb_comments": ["extra fact", "question?"]                                                        # optional
+  "ig_images": ["slide1.png", "slide2.png", "slide3.png", "slide4.png"]
 }
 Any platform whose fields are missing is skipped.
 """
 import json
 import os
 import pathlib
-import random
 import subprocess
 import sys
 import time
@@ -183,58 +180,20 @@ class Bearer(requests.auth.AuthBase):
         return req
 
 
-def x_media(path):
-    with open(path, "rb") as f:
-        up = check(requests.post("https://api.x.com/2/media/upload", auth=Bearer(), files={"media": f},
-                                 data={"media_category": "tweet_image"}, timeout=120), "X media upload")
-    return (up.get("data") or {}).get("id") or up.get("media_id_string")
-
-
-def x_tweet(text, image=None, reply_to=None):
-    body = {"text": text}
-    if image:
-        body["media"] = {"media_ids": [x_media(image)]}
-    if reply_to:
-        body["reply"] = {"in_reply_to_tweet_id": reply_to}
-    return check(requests.post("https://api.x.com/2/tweets", auth=Bearer(), json=body, timeout=60), "X post")["data"]["id"]
-
-
 def post_x(folder, spec):
-    return x_tweet(spec["x_text"], folder / spec["x_image"] if spec.get("x_image") else None)
-
-
-# ---------- Follow-ups under our own posts (Matthew, Dec 30, 2026) ----------
-# The main post is already up and saved in posted.json before these run, so a failure here
-# is only recorded ("x_thread_error" / "fb_comment_error") and never re-posts anything.
-def follow_x(folder, spec, done):
-    prev, ids = done["x"], []
-    try:
-        for part in spec["x_thread"][:4]:
-            time.sleep(random.uniform(20, 40))
-            img = folder / part["image"] if part.get("image") else None
-            prev = x_tweet(part["text"], img if img and img.exists() else None, prev)
-            ids.append(prev)
-    except Exception as e:
-        done["x_thread_error"] = str(e)[:300]
-        print(f"{folder.name}: X thread stopped - {e}", file=sys.stderr)
-    done["x_thread"] = ids
-
-
-def follow_facebook(folder, spec, done):
-    ids = []
-    try:
-        for text in spec["fb_comments"][:3]:
-            time.sleep(random.uniform(20, 40))
-            c = check(requests.post(f"{GRAPH}/{done['facebook']}/comments", data={
-                "message": text, "access_token": os.environ["FB_PAGE_TOKEN"]}, timeout=60), "Facebook comment")
-            ids.append(c["id"])
-    except Exception as e:
-        done["fb_comment_error"] = str(e)[:300]
-        print(f"{folder.name}: Facebook comment failed - {e}", file=sys.stderr)
-    done["fb_comments"] = ids
-
-
-FOLLOWUPS = [("x", "x_thread", follow_x), ("facebook", "fb_comments", follow_facebook)]
+    auth = Bearer()
+    body = {"text": spec["x_text"]}
+    if spec.get("x_image"):
+        with open(folder / spec["x_image"], "rb") as f:
+            up = check(requests.post("https://api.x.com/2/media/upload", auth=auth,
+                                     files={"media": f},
+                                     data={"media_category": "tweet_image"},
+                                     timeout=120), "X media upload")
+        media_id = (up.get("data") or {}).get("id") or up.get("media_id_string")
+        body["media"] = {"media_ids": [media_id]}
+    t = check(requests.post("https://api.x.com/2/tweets", auth=auth, json=body,
+                            timeout=60), "X post")
+    return t["data"]["id"]
 
 
 PLATFORMS = [
@@ -282,11 +241,6 @@ def main():
                 print(f"{folder.name}: {name} FAILED - {e}", file=sys.stderr)
         done_file.write_text(json.dumps(done, indent=2))
         save_progress(folder.name)
-        for name, key, fn in FOLLOWUPS:
-            if spec.get(key) and done.get(name) and key not in done:
-                fn(folder, spec, done)
-                done_file.write_text(json.dumps(done, indent=2))
-                save_progress(folder.name)
     sys.exit(1 if failures else 0)
 
 

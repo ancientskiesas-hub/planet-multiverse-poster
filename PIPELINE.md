@@ -12,14 +12,6 @@ Each hourly run (7:30 AM–9:30 PM Central) does this:
    - **post.json:** `x_text` (no hashtags ever, no links), `fb_text` (hashtags OK), `ig_caption` (hashtags OK), `x_image` and `fb_image` = `x-card.png`, `ig_images` = the ig-N.png files actually rendered. Credit the source in every caption ("via GQ" / "Source: GQ").
    - **Leaks and rumors:** use the pill "LEAK" or "RUMOR" on every card, and say clearly in every caption that it's a leak or rumor.
    - Facts must match the source. Never invent quotes, dates or casting.
-**X threads + our own Facebook comments (Matthew, Dec 30, 2026: "let's start doing that for all posts moving forward"):** every story and fun post gets both, in post.json:
-   - `x_text` = the hook with the X card and the source credit ("via GQ"). Move the question out of it, into the thread.
-   - `x_thread` = 2 replies under our own X post: `{"text": "why it matters: one detail or bit of backstory most fans don't know"}`, then `{"text": "a comparison or extra detail, ending on an easy question", "image": "ig-2.png"}` (use a carousel slide or one of the story's images that adds something; leave `image` out if none does).
-   - `fb_comments` = 2 short comments under our own Facebook post: an extra fact that isn't in `fb_text`, then an easy question that isn't the one already in `fb_text`.
-   - Each X part under 280 characters. No hashtags and no links on X, no links in the Facebook comments, no "1/3" numbering, nothing repeated between parts. Every fact is cross-checked like the story itself; LEAK/RUMOR stays labeled in every part that repeats the claim. If there isn't enough real material for a part, leave it out; never pad.
-   - Show the thread and the Facebook comments with the captions when offering a story. Instagram stays as it is.
-   - post.py sends these 20–40 s apart after the main post is saved, so a failure never re-posts it. Failures are saved in posted.json (`x_thread_error`, `fb_comment_error`). Facebook comments need `pages_manage_engagement` on the Page token (the "Instagram check" action prints whether it's there).
-
 **No death stories (Matthew, Dec 8, 2026):** don't offer obituaries or stories about someone dying (creators, actors, anyone). Matthew doesn't like reporting on deaths. Skip them during the scan and log them in covered.json as skipped.
 **Cross-check every story (Matthew, Dec 4, 2026):** before offering a story, confirm its key facts (who said what, dates, casting, numbers) in at least two independent sources, ideally the original source (the interview, the official post or press release) plus another reputable outlet. Check the publish date too, since search results can surface old articles as new. If a claim can't be confirmed beyond one outlet, either label it clearly (REPORT / RUMOR, naming the outlet) or don't offer it. Only send Matthew what has been checked.
 
