@@ -1,0 +1,30 @@
+{
+ "x": {
+  "pill": "Now streaming",
+  "headline": "Spider-Man: Brand New Day's <t>extended cut</t> is on Netflix",
+  "img": "won.jpg",
+  "size": 52
+ },
+ "slides": [
+  {
+   "pill": "Now streaming",
+   "headline": "Brand New Day's <t>extended cut</t> hit Netflix",
+   "img": "won.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "What's new",
+   "headline": "Up to <t>10 extra minutes</t>",
+   "sub": "Netflix's US release landed Dec. 29, per Collider. The cut adds roughly seven to ten minutes, including new mid- and post-credits scenes that tie into Avengers: Doomsday, plus a restored Claire Temple scene with Rosario Dawson (What's on Netflix).",
+   "img": "shh.jpg",
+   "fit": "contain"
+  },
+  {
+   "pill": "Your turn",
+   "headline": "Watched it <t>yet?</t>",
+   "sub": "The film has made about $2.54 billion worldwide, per The Numbers via Collider. Is the extended cut worth a rewatch? Tell us in the comments.",
+   "img": "collider.jpg",
+   "fit": "contain"
+  }
+ ]
+}
