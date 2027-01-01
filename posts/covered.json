@@ -4865,8 +4865,9 @@
   "slug": "2027-01-01-doom-mode-4dx",
   "title": "Avengers: Doomsday 4DX Doom Mode + Russo commentary via TheaterEars start Jan 1 (Boxoffice Pro, ABC News, AV Club, Collider)",
   "source_url": "https://www.boxofficepro.com/cj-4dplex-unleashes-4dx-doom-mode-experience-for-marvel-studios-avengers-doomsday/",
-  "status": "offered",
+  "status": "approved",
   "offered": "2027-01-01T22:36:50Z",
-  "date": "2027-01-01"
+  "date": "2027-01-01",
+  "auto_approved": "2027-01-01T23:07:42Z"
  }
 ]
