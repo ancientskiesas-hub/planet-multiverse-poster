@@ -1,0 +1,9 @@
+{
+ "x": {"pill": "Starts today", "headline": "Doomsday's <t>Doom Mode</t> hits 4DX", "img": "abc.jpg", "pos": "55% 50%"},
+ "slides": [
+  {"pill": "Starts today", "headline": "Doomsday gets a <t>Doom Mode</t>", "img": "collider.jpg", "pos": "50% 30%"},
+  {"pill": "The details", "headline": "Doom <t>shakes the seats</t>", "sub": "Starting Jan. 1 in select 4DX theaters, effects intensify whenever Doctor Doom is on screen: stronger vibrations, wind, fog, heat, rain and scent, plus a motion pattern built just for him, per CJ 4DPLEX via Boxoffice Pro.", "img": "abc.jpg", "fit": "contain"},
+  {"pill": "Also new", "headline": "The <t>Russos</t> in your earbuds", "sub": "Joe and Anthony Russo's director's commentary is also available in theaters from Jan. 1 through the TheaterEars app, which syncs to showtimes at participating theaters (ABC News, AV Club).", "img": "collider2.jpg", "fit": "contain"},
+  {"pill": "Your turn", "headline": "Seeing it in <t>4DX?</t>", "sub": "Would you try Doom Mode or the commentary? Tell us in the comments.", "img": "cbm.jpg", "fit": "contain"}
+ ]
+}
