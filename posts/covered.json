@@ -4812,5 +4812,11 @@
     "title": "7:30 AM run: nothing pending; searches returned only undated/evergreen roundups; no fresh cross-checked news or fun post",
     "status": "skipped",
     "date": "2027-01-01"
+  },
+  {
+    "slug": "2027-01-01-run-0830am-nothing",
+    "title": "8:30 AM CT run: nothing pending; searches returned only undated/old roundups; no fresh cross-checked news or verifiable fun post",
+    "status": "skipped",
+    "date": "2027-01-01"
   }
 ]
