@@ -4887,5 +4887,11 @@
   "title": "7:30 PM CT run: nothing pending; searches returned only undated/evergreen pages and the same single-source New Year's box office story; no cross-checked news or unused fun post",
   "status": "skipped",
   "date": "2027-01-01"
+ },
+ {
+  "slug": "2027-01-01-run-0830pm-nothing",
+  "title": "8:30 PM CT run: nothing pending; searches returned only undated/evergreen pages and already-covered Doomsday box office items; no fresh cross-checked news or unused fun post",
+  "status": "skipped",
+  "date": "2027-01-01"
  }
 ]
