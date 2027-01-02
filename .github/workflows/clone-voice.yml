@@ -53,7 +53,7 @@ jobs:
           sudo apt-get update -q
           sudo apt-get install -y -q ffmpeg
           pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install chatterbox-tts==0.1.7 faster-whisper soundfile
+          pip install chatterbox-tts==0.1.7 faster-whisper soundfile "av<15"
       - name: Clone voice
         env:
           FOLDER: ${{ inputs.folder }}
