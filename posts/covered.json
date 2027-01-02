@@ -4875,5 +4875,11 @@
   "title": "4:30 PM CT run: nothing pending; searches returned only undated/evergreen roundups; no fresh cross-checked news or unused fun post",
   "status": "skipped",
   "date": "2027-01-01"
+ },
+ {
+  "slug": "2027-01-01-run-0630pm-nothing",
+  "title": "6:30 PM CT run: nothing pending. New Year's weekend box office (Main Street Mouse, Jan 1: $117.6M 2nd weekend, $658.4M domestic via Boxoffice Pro) is single-source and forecast-based; figures differ from other outlets' totals, so not offered. No unused fun post cross-checked this hour.",
+  "status": "skipped",
+  "date": "2027-01-01"
  }
 ]
