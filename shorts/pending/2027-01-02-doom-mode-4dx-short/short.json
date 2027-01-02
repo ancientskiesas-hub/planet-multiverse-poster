@@ -26,7 +26,7 @@
       "pill": "NOW IN THEATERS",
       "headline": "Could you feel <t>Doom</t> shake your seat?",
       "line": 1,
-      "dur": 2.87
+      "dur": 3.02
     },
     {
       "type": "text",
@@ -36,7 +36,7 @@
       "headline": "Doomsday gets a <t>Doom Mode</t>",
       "sub": "Select 4DX theaters, from January 1.",
       "line": 2,
-      "dur": 7.19
+      "dur": 6.75
     },
     {
       "type": "text",
@@ -46,7 +46,7 @@
       "headline": "Effects <t>intensify</t> for Doom",
       "sub": "Vibrations, wind, fog, heat, rain and scent.",
       "line": 3,
-      "dur": 8.75
+      "dur": 8.18
     },
     {
       "type": "text",
@@ -56,7 +56,7 @@
       "headline": "A motion pattern <t>built for Doom</t>",
       "sub": "Per CJ 4DPLEX.",
       "line": 4,
-      "dur": 7.53
+      "dur": 6.52
     },
     {
       "type": "text",
@@ -66,7 +66,7 @@
       "headline": "The <t>Russos</t> in your earbuds",
       "sub": "Director's commentary via TheaterEars.",
       "line": 5,
-      "dur": 7.22
+      "dur": 6.58
     },
     {
       "type": "poll",
@@ -84,7 +84,7 @@
         "#2ee0c4"
       ],
       "line": 6,
-      "dur": 5.59
+      "dur": 5.5
     }
   ],
   "voiceover": "vo-standard.wav"
